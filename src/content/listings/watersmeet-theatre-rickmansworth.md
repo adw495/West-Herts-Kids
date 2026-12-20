@@ -1,5 +1,7 @@
 ---
 name: Watersmeet Theatre
+seoTitle: "Watersmeet Rickmansworth: Peter Pan panto, family shows & cinema"
+seoDescription: "Watersmeet theatre in Rickmansworth: Peter Pan panto 4–31 December 2026, family shows and films in the school holidays, on the High Street (WD3 1EH)."
 summary: Rickmansworth's theatre and cinema on the High Street, with family shows and films in the school holidays and the Christmas pantomime (Peter Pan, 4–31 December 2026).
 categories: [days-out, play-parties]
 towns: [rickmansworth]
