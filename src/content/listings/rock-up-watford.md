@@ -19,6 +19,10 @@ schedule:
   start: '10:00'
   end: '19:30'
   note: Term-time hours; saver climbing day
+- day: thu
+  start: '10:00'
+  end: '19:30'
+  note: Term-time hours
 - day: fri
   start: '10:00'
   end: '19:30'
@@ -28,7 +32,7 @@ schedule:
   end: '20:00'
 - day: sun
   start: '09:30'
-  end: '19:30'
+  end: '19:00'
 priceFrom: 8.95
 priceUnit: session
 priceNote: Soft play £8.95 (ages 8 and under, unlimited play Monday to Friday; under-1s free); Toddler Climb £13.95 (up to 5, mornings); climbing from £12 on term-time Wednesdays (saver price), Starter Climb £19.95 at other times. One adult needed in the arena for every four children aged 12 and under
@@ -44,12 +48,12 @@ phone: 01923 521000
 email: info.watford@rock-up.co.uk
 website: https://www.rock-up.co.uk/locations/watford
 source: provider website (location page and FAQs)
-verified: '2026-10-12'
-lastChanged: '2026-10-12'
+verified: '2026-11-30'
+lastChanged: '2026-11-30'
 checkEvery: 30
 claimed: false
 visit:
-  hours: 'Term time: Mon–Wed 10am–7.30pm; Thu closed; Fri 10am–7.30pm; Sat 9.30am–8pm; Sun 9.30am–7.30pm'
+  hours: 'Term time: Mon–Fri 10am–7.30pm; Sat 9.30am–8pm; Sun 9.30am–7pm'
   parking: Harlequin car parks; Kings Car Park is closest
   station: Watford High Street (walking distance); Watford Junction then bus (e.g. W30 or 10)
   cafe: true
@@ -61,4 +65,4 @@ Rock Up Watford is an indoor adventure centre in atria Watford with **more than 
 
 **Standard climbing is for ages 4 and up**, and **Toddler Climb & Play** tickets suit children up to 5. It also runs NICAS climbing courses (4–5 and 6–12), drop-off Climbing Academy sessions, home-educator climbing, **SEND and autism sessions**, and birthday parties.
 
-It's **closed on Thursdays in term time**. Book online, as arena capacity is limited.
+In term time it opens **every day**, from 10am on weekdays and 9.30am at weekends. Book online, as arena capacity is limited.

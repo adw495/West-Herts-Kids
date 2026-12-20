@@ -15,8 +15,8 @@ venue:
   lon: -0.51985
 website: https://chorleywoodscouts.org/
 source: provider website
-verified: '2026-10-12'
-checkEvery: 30
+verified: '2026-11-30'
+checkEvery: 45
 lastChanged: '2026-10-12'
 claimed: false
 schedule:

@@ -21,8 +21,8 @@ venue:
   lon: -0.49844
 website: https://www.littlekickers.co.uk/en-gb/locations/harrow-pinner-watford-rickmansworth/
 source: provider website
-verified: '2026-10-12'
-checkEvery: 30
+verified: '2026-11-30'
+checkEvery: 45
 lastChanged: '2026-10-12'
 claimed: false
 schedule:

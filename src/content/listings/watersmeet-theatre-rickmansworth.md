@@ -17,7 +17,7 @@ venue:
   lon: -0.46802
 phone: 01923 711063
 website: https://www.watersmeet.co.uk/
-bookingUrl: https://www.watersmeet.co.uk/october-half-term
+bookingUrl: https://www.watersmeet.co.uk/peter-pan
 send: 'yes'
 sendNotes: A relaxed performance of the pantomime (Wednesday 16 December 2026, 4.30pm) with a quiet relaxation room; book it by phone or at the box office to talk through your child's needs. Wheelchair spaces are in Row S, and an essential companion ticket is free with an Access card.
 source: provider website
@@ -29,7 +29,7 @@ visit:
   source: https://www.watersmeet.co.uk/your-visit (checked 26 Oct 2026)
 ---
 
-Watersmeet is Rickmansworth's theatre and cinema, on the High Street (WD3 1EH). Alongside its adult programme it puts on **family shows and films in the school holidays**. October half term 2026 includes a magic show, a science show, a Disney Junior Cinema Club for preschoolers and family films (*Hook* for £1).
+Watersmeet is Rickmansworth's theatre and cinema, on the High Street (WD3 1EH). Alongside its adult programme it puts on **family shows and films in the school holidays**. Its Christmas programme includes the pantomime and Christmas films; check the What's On pages for the latest family shows.
 
 The **Christmas pantomime is Peter Pan, 4–31 December 2026**, with tickets from £13 and concessions for children up to 18. Under-2s go free on an adult's lap. The show runs about 2½ hours with an interval, and Watersmeet says it suits ages 2 and up. There's a **relaxed performance** on Wednesday 16 December at 4.30pm.
 

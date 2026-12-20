@@ -31,9 +31,9 @@ venue:
 phone: 020 8950 3233
 website: https://busheymuseum.org/visit-us/
 source: provider website
-verified: '2026-10-12'
+verified: '2026-11-30'
 lastChanged: '2026-10-12'
-checkEvery: 30
+checkEvery: 45
 claimed: false
 photo:
   src: /images/listings/bushey-museum.webp

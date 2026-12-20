@@ -6,9 +6,9 @@ towns: [rickmansworth]
 ageMin: 3
 ageMax: 14
 season: [holidays]
-priceFrom: 60
+priceFrom: 55
 priceUnit: day
-priceNote: October half term 2026 days were £60 (reduced from £67.50), £275 a week (reduced from £312.50). Early Risers (8am) and Extra Slice (6pm) £7.50 each or £15 both. Accepts Tax-Free Childcare and childcare vouchers.
+priceNote: 2027 camps from £55 a day (shown reduced from £70), £250 a week (reduced from £325); the four-day Easter week starting 29 March 2027 is £195. Early Risers (8am) and Extra Slice (6pm) £7.50 each or £15 both. Accepts Tax-Free Childcare and childcare vouchers.
 venue:
   name: RMS for Girls, Sports Centre
   address: Rickmansworth Park, Rickmansworth
@@ -19,8 +19,8 @@ email: rms@campbeaumont.co.uk
 phone: 01603 851 000
 website: https://www.campbeaumont.co.uk/camps/rms-for-girls/
 source: provider website
-verified: '2026-11-02'
-lastChanged: '2026-11-02'
+verified: '2026-12-14'
+lastChanged: '2026-12-14'
 checkEvery: 30
 claimed: false
 draft: false
@@ -30,4 +30,4 @@ Camp Beaumont runs a holiday day camp at the RMS for Girls sports centre in Rick
 
 Camp opens at 8.30am (arrive by 9.15am) and collection is 4.30pm to 5.30pm, with an 8am drop-off and 6pm pick-up available for £7.50 each. Camp Beaumont is Ofsted registered and accepts Tax-Free Childcare and childcare vouchers.
 
-RMS for Girls isn't among the venues on Camp Beaumont's Winter Camps page (checked 2 November 2026), so the next camp here is likely to be February half term; check the camp page for dates.
+There's no Christmas or February half-term camp at RMS for Girls. When we checked on 14 December 2026, the next dates listed were the Easter holidays (weeks starting 29 March and 5 April 2027), then five summer weeks from 26 July 2027.
