@@ -10,7 +10,9 @@ ageMin: 4
 ageMax: 14
 season:
 - holidays
-priceNote: 'Prices not yet published for 2027. Standard hours 8:30am–5:30pm, with Early and Late Clubs from 8am to 6pm. Sibling discount: £5 off per day per child when booking 10 or more individual days for 2 or more children. Accepts Tax-Free Childcare and childcare vouchers.'
+priceFrom: 47.4
+priceUnit: day
+priceNote: '2027 Easter and summer camps are open for booking, from £47.40 a day with the early booking offer (ends 31 January 2027). Standard hours 8:30am–5:30pm, with Early and Late Clubs from 8am to 6pm. Sibling discount: £5 off per day per child when booking 10 or more individual days for 2 or more children. Accepts Tax-Free Childcare and childcare vouchers.'
 venue:
   name: Watford Grammar School for Girls (Fullerlife Gym entrance)
   address: Watford
@@ -19,8 +21,9 @@ venue:
   lon: -0.39617
 website: https://www.barracudas.co.uk/camps/watford
 source: provider website
-verified: '2026-10-19'
-checkEvery: 60
+verified: '2026-12-14'
+lastChanged: '2026-12-14'
+checkEvery: 30
 claimed: false
 visit:
   hours: "8.30am–5.30pm (drop-off 8.30–9.30am, collection 4.30–5.30pm); early and late clubs extend this to 8am–6pm"

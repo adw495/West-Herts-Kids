@@ -28,11 +28,14 @@ venue:
 priceFrom: 12.5
 website: https://www.babysensory.com/north-harrow/
 source: provider website
-verified: '2026-10-12'
+verified: '2026-11-30'
 checkEvery: 30
-lastChanged: '2026-10-12'
+lastChanged: '2026-11-30'
 claimed: false
+draft: true
 ---
+
+*Hidden 30 Nov 2026: the North Harrow franchise's timetable shows "No classes are currently available" and the page is advertising for a new owner, so no Bushey or Rickmansworth classes are running. Re-check if a new owner publishes a timetable.*
 
 Baby Sensory classes are built around early development for babies aged **0 to 13 months**. Each session mixes baby signing, songs, light shows, bubbles, puppets and sensory play, and is designed to follow your baby's rhythm.
 

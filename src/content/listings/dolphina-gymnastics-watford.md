@@ -15,7 +15,7 @@ priceFrom: 9.5
 priceUnit: session
 priceNote: Pre-school classes £9.50–£10 a session, booked half termly; recreational classes from £11.90 a session, paid termly; plus a £15.50 joining fee and British Gymnastics insurance
 send: 'yes'
-sendNotes: Dedicated SEND sessions are listed on the club website.
+sendNotes: Free SEND stay and play on the last Tuesday of every month (booked on the club website).
 venue:
   name: YMCA Orbital Community Hub
   address: Haines Way, Watford
@@ -24,8 +24,8 @@ venue:
   lon: -0.40007
 website: https://dolphinagymnastics.com/
 source: provider website
-verified: '2026-10-12'
-checkEvery: 30
+verified: '2026-11-30'
+checkEvery: 45
 lastChanged: '2026-10-12'
 claimed: false
 schedule:
