@@ -3,6 +3,7 @@ title: "Fireworks near Watford 2026: bonfire night displays for families"
 seoTitle: "Fireworks near Watford 2026: family bonfire night displays"
 description: "Bonfire night 2026 fireworks near Watford: Cassiobury Park (free), Abbots Langley, Metropolitan Bushey, St Albans and Berkhamsted, with dates, times and prices."
 date: 2026-10-22
+updated: 2026-12-03
 type: guide
 towns: [watford, abbots-langley, bushey]
 categories: [days-out, outdoor-nature]
@@ -26,6 +27,8 @@ events:
   - { name: "St Albans Fireworks Spectacular", start: "2026-11-07T18:00", end: "2026-11-07T20:15", venue: "Verulamium Park", town: "St Albans", url: "https://www.stalbanscathedral.org/event/st-albans-fireworks-spectacular", price: 7.5 }
   - { name: "Berkhamsted Fireworks", start: "2026-11-07T17:30", venue: "Berkhamsted Cricket Club", town: "Berkhamsted", url: "https://www.berkhamsted-tc.gov.uk/council_events/berkhamsted-fireworks/" }
 ---
+
+> **Bonfire night 2026 has finished.** Next up: [Christmas 2026 events, Santa and pantos](/whats-on/christmas-2026-west-herts/), including the Big Skate ice rink in Watford, Santa's grottos and Christmas markets, and [Christmas holiday camps](/whats-on/holiday-camps-watford/).
 
 Bonfire Night falls on Thursday 5 November in 2026, so most displays around Watford are on the weekend either side. Below are the family fireworks displays we've confirmed for 2026 on the organisers' or councils' own websites, nearest first. Times and prices can change, so check the link before you set off.
 

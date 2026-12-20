@@ -1,10 +1,10 @@
 ---
 title: "Holiday camps & clubs in Watford and West Herts (2026)"
 seoTitle: "Christmas holiday camps Watford 2026: dates & prices"
-answer: "Hertfordshire's Christmas holidays run from Monday 21 December 2026 to Friday 1 January 2027. Let's Play in Garston runs Christmas Fun Days on 21–23 December (£29.50, 9am to 4pm), and Rickmansworth Gymnastics Club has sessions on 22 and 23 December. More camps are added as providers publish dates."
+answer: "Hertfordshire's Christmas holidays run from Monday 21 December 2026 to Friday 1 January 2027. Let's Play in Garston runs Christmas Fun Days on 21–23 December (£29.50, 9am to 4pm), FJ Sporting Solutions has a Christmas LEGO Camp on 21 December (£30, 9am to 3pm), and Rickmansworth Gymnastics Club has sessions on 22 and 23 December."
 description: "Christmas 2026 and school holiday camps in Watford, Rickmansworth and Croxley from £25 a day: ages, hours, early drop-off, sibling discounts and Tax-Free Childcare."
 date: 2026-10-07
-updated: 2026-11-10
+updated: 2026-12-20
 type: comparison
 towns: [watford, rickmansworth, croxley-green, chorleywood, kings-langley]
 categories: [holiday-camps, football-sport, gymnastics-trampolining, arts-crafts, dance-drama, stem-coding, outdoor-nature]
@@ -17,11 +17,11 @@ faq:
   - q: "Can my 4-year-old go to a holiday camp?"
     a: "Camp Beaumont takes children from age 3, and Barracudas and Xtra Time from 4. Watford Gymnastics Club and Rickmansworth Gymnastics Club welcome children in Reception, and Perform's holiday courses start at 4. Let's Play starts from Year 1."
   - q: "Are there free holiday camps?"
-    a: "Yes, if your child gets benefits-related free school meals. HAPpy camps are free for eligible children in Reception to Year 11, and the next ones run over Christmas 2026. See the HAPpy section above for dates."
+    a: "Yes, if your child gets benefits-related free school meals. HAPpy camps are free for eligible children in Reception to Year 11. Over Christmas 2026 they run from 21 to 23 December and from 29 to 31 December. Booking codes come through your child's school, so ask the school if you haven't had one."
   - q: "How much do holiday camps cost in Watford?"
     a: "Let's Play at Watford Woodside Leisure Centre is £29.50 for a 9am to 4pm day, Xtra Time's Multi Sports camp is normally £28 a day, and Watford Gymnastics Club charges £35 a day for children aged 5 and over (£25 for Reception). Camp Beaumont in Rickmansworth was showing October half-term days at £57. Prices were last checked on 7 October 2026, so check with the provider before you book."
   - q: "What holiday camps are on over Christmas 2026 near Watford?"
-    a: "Let's Play at Watford Woodside Leisure Centre runs Christmas Fun Days from Monday 21 to Wednesday 23 December 2026 (£29.50 a day, 9am to 4pm). Rickmansworth Gymnastics Club has a Christmas fun session (10am to 2pm, ages 4–16) and a Play Gym for 0 to 4-year-olds on 22 and 23 December. Most other local camps hadn't published Christmas dates when we checked on 10 November 2026."
+    a: "Let's Play at Watford Woodside Leisure Centre runs Christmas Fun Days from Monday 21 to Wednesday 23 December 2026 (£29.50 a day, 9am to 4pm). Rickmansworth Gymnastics Club has a fun session (ages 4–16) and a Play Gym for under-5s on 22 and 23 December. FJ Sporting Solutions has a Christmas LEGO Camp on Monday 21 December (ages 4–16, £30), and HAPpy runs free camps for eligible children on 21–23 and 29–31 December. Checked on 20 December 2026."
   - q: "Do holiday camps in Watford offer sibling discounts?"
     a: "Several do. Barracudas takes £5 a day off per child when you book two or more children for 10 or more days, Let's Play gives siblings 10% off, Perform gives 25% off for siblings, and Xtra Time offers sibling and multi-day discounts."
   - q: "Which holiday camps near Watford have early drop-off?"
@@ -30,19 +30,21 @@ faq:
     a: "Bury Lake Young Mariners at the Rickmansworth Aquadrome runs week-long RYA Youth Sailing Courses in the school holidays for 9 to 16-year-olds, from complete beginners upwards, and nine is a firm minimum. Children aged 7 to 9 can try Junior Days instead."
 ---
 
-School holidays come round quickly, and local camps range from full working-day childcare to short creative workshops. We've checked every camp below on the provider's own website and listed only what each one states about ages, hours, prices and payment. We refresh this page before each holiday. Christmas dates were checked on 10 November 2026; other prices were last checked on 7 October 2026.
+School holidays come round quickly, and local camps range from full working-day childcare to short creative workshops. We've checked every camp below on the provider's own website and listed only what each one states about ages, hours, prices and payment. We refresh this page before each holiday. Christmas dates were checked on 20 December 2026; other prices were last checked on 7 October 2026.
 
 **This holiday:** Hertfordshire schools break up on Friday 18 December and the Christmas holidays run from **Monday 21 December 2026 to Friday 1 January 2027** (see [Herts school term dates 2026–27](/whats-on/herts-school-term-dates-2026-27/)). For pantos, Santa and lights, see [our Christmas 2026 guide](/whats-on/christmas-2026-west-herts/).
 
 ## Christmas 2026 camps
 
-Confirmed on the providers' own websites on 10 November 2026:
+Confirmed on the providers' own websites on 20 December 2026:
 
 - **Let's Play, Watford Woodside Leisure Centre**: Christmas Fun Days from **Monday 21 to Wednesday 23 December 2026**. A standard day is 9am to 4pm for £29.50, and early drop-off from 8am or late pick-up to 5pm cost £3.50 each. [Details](https://www.lets-play.org.uk/locations/watford-woodside-leisure-centre/)
 - **Rickmansworth Gymnastics Club, The Reach sports hall**: a Christmas Holiday Fun Session for 4 to 16-year-olds (10am to 2pm) and a Christmas Play Gym for 0 to 4-year-olds (10am to 11.45am), both on **Tuesday 22 and Wednesday 23 December 2026**, plus an afternoon Play Gym (12.30pm to 1.45pm) on the Tuesday only. You must book and pay in advance; babies under 6 months don't need booking. Prices are shown when you book. [Details](https://rickmansworth-gymnastics.classforkids.io/camps)
-- **HAPpy (for children on benefits-related free school meals, Reception to Year 11)**: the next programme runs in the Christmas holidays, with booking codes due in mid to late November. [Details](https://sportinherts.org.uk/happy)
+- **FJ Sporting Solutions, Langleybury Cricket Club, Hunton Bridge (WD4 8RJ)**: a Christmas LEGO Camp on **Monday 21 December 2026**, 9am to 3pm, for ages 4 to 16. £30 for the day or £15 for a half day; early drop-off from 8am and late pick-up to 4pm are £5 each, and there's parking on site. [Details](https://fj-sporting-solutions.classforkids.io/camp/15)
+- **Xtra Time, Willow Tree Primary School, Watford**: lists a Christmas Multi Sports camp (9am to 4pm) and a Christmas Multi Activity and Arts & Crafts camp (8am to 6pm), but its website doesn't show the dates and its booking form was closed when we checked on 20 December. Email sportscoach@xtratime.co.uk to ask. [Details](https://www.xtratime.co.uk/holiday-camps-all/)
+- **HAPpy (for children on benefits-related free school meals, Reception to Year 11)**: free Christmas camps on **Monday 21 to Wednesday 23 December** and **Tuesday 29 to Thursday 31 December 2026**. HAPpy said booking codes would be shared in mid to late November, so ask your child's school if you haven't had one. [Details](https://sportinherts.org.uk/happy)
 
-We Make Footballers, Watford Gymnastics Club, Xtra Time and the art workshops below hadn't published Christmas dates yet when we checked, and Camp Beaumont's Rickmansworth site isn't among its winter camp venues. Barracudas runs in the Easter and summer holidays only.
+We Make Footballers, Watford Gymnastics Club and Cygnets hadn't published Christmas dates when we checked on 20 December 2026, and Camp Beaumont's Rickmansworth site isn't among its winter camp venues. Barracudas runs in the Easter and summer holidays only.
 
 ## Holiday camps compared
 
@@ -90,7 +92,7 @@ We Make Footballers, Watford Gymnastics Club, Xtra Time and the art workshops be
 
 ## Free and funded places
 
-- **HAPpy (Holiday Activity Programme)**, venues across Hertfordshire. Hertfordshire's Holiday Activities and Food Programme, known locally as HAPpy, offers free camps with physical activity, enrichment, a healthy meal and snacks in the Easter, summer and winter holidays. It's for children in Reception to Year 11 (ages 4–16) who are registered for benefits-related free school meals, and your school sends a booking code up to six weeks before the camps open. Universal infant free school meals don't count on their own. The next programme runs in the Christmas holidays in December 2026, with booking codes due in mid to late November. [Details](https://www.hertfordshire.gov.uk/services/childrens-social-care/news-and-campaigns/happy-holiday-activity-programme.aspx) · [Eligibility and booking](https://sportinherts.org.uk/happy)
+- **HAPpy (Holiday Activity Programme)**, venues across Hertfordshire. Hertfordshire's Holiday Activities and Food Programme, known locally as HAPpy, offers free camps with physical activity, enrichment, a healthy meal and snacks in the Easter, summer and winter holidays. It's for children in Reception to Year 11 (ages 4–16) who are registered for benefits-related free school meals, and your school sends a booking code up to six weeks before the camps open. Universal infant free school meals don't count on their own. The Christmas 2026 camps run from Monday 21 to Wednesday 23 December and from Tuesday 29 to Thursday 31 December; HAPpy said booking codes would be shared in mid to late November, so ask your child's school if you haven't had one. [Details](https://www.hertfordshire.gov.uk/services/childrens-social-care/news-and-campaigns/happy-holiday-activity-programme.aspx) · [Eligibility and booking](https://sportinherts.org.uk/happy)
 
 Planning around the dates? Our [school holiday planner](/whats-on/school-holiday-planner/) lists every Herts holiday to 2028, with rainy-day and free ideas alongside the camps.
 
