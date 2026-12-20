@@ -23,6 +23,8 @@ Weekly log from the Thursday growth review. We look, learn and adapt formats; we
 1. New guide: Fireworks near Watford 2026 (verified on organisers' and councils' pages), with an answer box, FAQ and Event markup, linked from the homepage, holiday planner and Halloween guide.
 2. Christmas 2026 guide: added the newly announced Watford lights switch-on (21 Nov, Pondside) and an answer box, so it stays ahead of Vibe 107.6's old posts.
 
+**Did it work?** (checked 12 Nov; Search Console wasn't reachable from this run, so these use the Monday check's figures for the 28 days to 7 Nov): fireworks guide 148 clicks at position 7.8, the site's top page, from a standing start: **worked** for its season (now passed). Christmas guide 42 clicks at position 6.3, against 28 clicks, 435 impressions, position 6.5 for the 28 days to 31 Oct: the windows overlap and December demand is still building, so **no clear change yet**; re-check with a clean 28-day window.
+
 ## 29 October 2026
 
 | Search | Top domains (in order) | Us |
@@ -73,3 +75,158 @@ Weekly log from the Thursday growth review. We look, learn and adapt formats; we
 3. Xtra Time line in the guide corrected to the venues its own page names (Fullerians in summer, Willow Tree Primary in October half term) and Friday Fun Day price £16.
 
 **Did it work?** (filled in by the review 3–4 weeks later): baseline for /whats-on/holiday-camps-watford/ before the change: 12 clicks, 270 impressions, position 14.5 (Search Console, 28 days to 7 Nov).
+
+## 12 November 2026
+
+| Search | Top domains (in order) | Us |
+|---|---|---|
+| half term activities watford | thebestof, familytraveller (London), vibe1076, eventbrite, thegrove | not seen |
+| christmas events watford 2026 | vibe1076 (9 of the top 10, all old posts), accrue, ents24, watfordcolosseum, skiddle | not seen |
+| what's on watford this weekend kids | kingswayjm.herts.sch.uk (school PDF), watford.gov.uk, tickettailor, eequ, thebestof | not seen |
+| kids party venues watford | tagvenue, chooseyourvenue, flipout, yhangry, watford-gymnastics.classforkids | not seen |
+| holiday camps watford | watford.gov.uk (HAPpy winter news), madsciencehb.classforkids, jotform, pitchup, campbeaumont | not seen |
+| toddler groups watford | happity, mumsguideto, achurchnearyou, eventbrite, clubhubuk | not seen |
+| christmas holiday camps watford 2026 (seasonal) | jotform, watford.gov.uk, super-star-sport-nwl.classforkids, madsciencehb.classforkids, stlukeswatford | not seen |
+
+**Movement since 5 Nov:** watford.gov.uk's "HAPpy winter" article jumped to 1st for "holiday camps watford" (from 4th) and 2nd for the Christmas camps search; pitchup fell from 1st to 4th. discoverireland (Waterford) and roundupweb (USA) dropped out. New: familytraveller (London half term), mumsguideto.co.uk on toddler groups, eequ.org (activity booking) on this weekend, and classforkids camp pages for Mad Science and Super Star Sport. The search tool still returns no westhertskids.co.uk pages at all, so "not seen" is an index gap in this tool.
+
+**Seasonal pages:** still no Christmas 2026 camps round-up for Watford from any competitor; results are single booking pages and council news. Christmas events results are Vibe 107.6 posts from earlier years. No February half term 2027 pages yet.
+
+**Formats:** free, council-run holiday food and activity camps (HAPpy) are what the top results are about this month; booking-platform pages (classforkids) rank with plain dates, times and prices.
+
+**Actions taken:**
+1. Holiday camps guide: added the HAPpy Christmas 2026 dates (21–23 and 29–31 December, from sportinherts.org.uk/happy, checked 12 Nov) to the Christmas section, the HAPpy entry and two FAQ answers; re-checked Let's Play, Rickmansworth Gymnastics and the providers still without Christmas dates.
+
+**Did it work?** (filled in by the review 3–4 weeks later): same page as the 5 Nov action, so judge both together against the 5 Nov baseline (12 clicks, 270 impressions, position 14.5, 28 days to 7 Nov).
+
+## 19 November 2026
+
+| Search | Top domains (in order) | Us |
+|---|---|---|
+| half term activities watford | thebestof, familytraveller (London), vibe1076, eventbrite, thegrove | not seen |
+| christmas events watford 2026 | vibe1076 (old intu-era posts), greatnorthernrail (Christmas in Hertford), accrue, ents24, watfordcolosseum | not seen |
+| what's on watford this weekend kids | kingswayjm.herts.sch.uk (school PDF), watford.gov.uk, tickettailor, eequ, thebestof | not seen |
+| kids party venues watford | tagvenue, chooseyourvenue, flipout, yhangry, watford-gymnastics.classforkids | not seen |
+| holiday camps watford | watford.gov.uk (HAPpy winter news), madsciencehb.classforkids, jotform, pitchup, campbeaumont | not seen |
+| toddler groups watford | happity, mumsguideto, achurchnearyou, eventbrite, clubhubuk | not seen |
+| things to do rickmansworth kids (monthly) | eventbrite, dayoutwiththekids (Rickmansworth listings, Aquadrome), expedia, visitherts, the-gingerbread-house | not seen |
+| santa grotto watford 2026 (seasonal) | vibe1076 (old intu grotto news), eventbrite, flashpackingfamily (Herts Christmas events), visitherts, visitbradford | not seen |
+| february half term 2027 watford (seasonal) | timeoutdoors, weather2travel, savemyexams (2025–26 term dates), skiddle, tickpick | not seen |
+
+**Movement since 12 Nov:** the six tracked searches are unchanged apart from "christmas events watford 2026", where greatnorthernrail.com is new at 2nd and skiddle fell to 8th. Nothing moved 3+ places. The search tool still returns no westhertskids.co.uk pages, even with "westhertskids" in the query, so "not seen" is an index gap in this tool. Brave and Bing results pages can't be fetched (robots), so they weren't checked.
+
+**Seasonal pages:** still no dated Christmas 2026 events or grotto round-up for Watford from any competitor; the nearest is whatsoninwatford's undated Santa page (likely 2024) at about 19th. No February half term 2027 page for Watford exists; the results are generic or out of date.
+
+**Formats:** one section per venue with dates, prices and booking (whatsoninwatford's Santa page) and filterable listings (dayoutwiththekids, tagvenue). Nobody shows a calendar or an answer-first summary.
+
+**Actions taken:**
+1. Christmas 2026 guide: added the newly published Croxley Green lights switch-on and carols (Wed 25 Nov, 5.30pm, from the parish council's events page), Kings Langley's times (3.15pm to 6.15pm, lights at 5pm), and a new answer line that leads with what's still to come. Same Kings Langley update on the Abbots Langley and Kings Langley guide.
+2. Fireworks guide: "has finished" note pointing to the Christmas guides, as the Halloween guide already has.
+
+**Did it work?** (filled in by the review 3–4 weeks later): Search Console wasn't reachable from this run, so the baselines are the latest known figures (28 days to 7 Nov): Christmas guide 42 clicks, position 6.3; fireworks guide 148 clicks, position 7.8 (seasonal, expected to fall). Judge the Christmas guide on clicks and CTR for the 28 days to mid-December against this.
+
+## 26 November 2026
+
+| Search | Top domains (in order) | Us |
+|---|---|---|
+| half term activities watford | eventbrite, thebestof, watford.gov.uk (October trick-or-treat news), thegrove, familytraveller (London) | not seen |
+| christmas events watford 2026 | threerivers.gov.uk (2025 events page), skiddle, watford.gov.uk (Winterfest and lights news), vibe1076 (old posts), greatnorthernrail | not seen |
+| what's on watford this weekend kids | tickettailor, skiddle, eequ, eventbrite, topgolf | not seen |
+| kids party venues watford | tagvenue, flipout, chooseyourvenue, hollywoodbowl, watford-gymnastics.classforkids | not seen |
+| holiday camps watford | jotform, campbeaumont, watford.gov.uk (HAP winter news), eequ, madsciencehb.classforkids | not seen |
+| toddler groups watford | happity, nhs.uk (service listing), mumsguideto, eventbrite, achurchnearyou | not seen |
+| soft play watford (monthly) | nhs.uk (service listing), lovetovisit, happity, flipout, picniq | not seen |
+| hertfordshire term dates 2026/27 (monthly) | hertfordshire.gov.uk, staffordshire.gov.uk (wrong county), featherstonewood.herts.sch.uk, herts.ac.uk, longlands.herts.sch.uk | not seen |
+| christmas holiday activities watford 2026 (seasonal) | skiddle, threerivers.gov.uk (2025 page), visitlondon, watford.gov.uk, vibe1076 | not seen |
+| february half term 2027 hertfordshire (seasonal) | hertfordshire.gov.uk, longlands, ludwick and featherstonewood school term-date pages, savemyexams (2025–26) | not seen |
+| santa grotto watford 2026 (seasonal) | vibe1076 (old intu news), eventbrite, carpenders garden centre, visitbradford, rmg.co.uk | not seen |
+
+**Movement since 19 Nov:** a busier week. Moved 3+ places: eventbrite 4th → 1st and familytraveller 2nd → 5th (half term); vibe1076 1st → 4th (Christmas events); campbeaumont 5th → 2nd and madsciencehb 2nd → 5th (holiday camps); watford.gov.uk 2nd → about 9th (this weekend). New in the top 5: threerivers.gov.uk and skiddle (Christmas), topgolf (this weekend), hollywoodbowl (parties), eequ (camps), nhs.uk service listings (toddler groups, soft play). The search tool still indexes no westhertskids.co.uk pages, and Brave and Bing block fetching, so "not seen" is a gap in this tool, not a Google signal.
+
+**Seasonal pages:** still no dated Christmas 2026 round-up, grotto round-up or Christmas camps round-up for Watford from any competitor. Three Rivers' Christmas events page is still the 2025 edition. primarytimes has a Hertfordshire Santa round-up branded 2026, but its weekdays match 2024. No February half term 2027 activities page exists for Watford or Herts; the results are term-date pages.
+
+**Formats:** savemyexams has a separate term-dates page per town (Watford, St Albans, Hemel); primarytimes lists one entry per grotto with dates, venue and price.
+
+**Actions taken:**
+1. Christmas 2026 guide: answer line now leads with what's still to come (pantos, Aldenham grotto from 28 Nov, Croxley Green Christmas Market on 5 Dec); the Watford, Kings Langley and Croxley switch-ons are marked as passed; Rickmansworth Winter Fair re-checked (no 2026 date yet).
+2. Holiday camps guide: Christmas camp dates re-checked on the providers' pages on 26 Nov (HAPpy, Let's Play and Rickmansworth Gymnastics unchanged; We Make Footballers, Xtra Time, art-K, Cygnets and Watford Gymnastics still without Christmas dates).
+
+**Did it work?** (filled in by the review 3–4 weeks later): Search Console hasn't been reachable from this task for five weeks, so the baselines are the latest known figures (28 days to 7 Nov): Christmas guide 42 clicks, position 6.3; holiday camps guide 12 clicks, 270 impressions, position 14.5. The 29 Oct grotto-table action is now old enough to judge but needs Search Console; still open.
+
+## 3 December 2026
+
+| Search | Top domains (in order) | Us |
+|---|---|---|
+| half term activities watford | eventbrite, thebestof (old blog), watford.gov.uk (October trick-or-treat news), thegrove, vibe1076 (old news) | not seen |
+| christmas events watford 2026 | allevents.in (/watford/christmas hub), threerivers.gov.uk (2025 page), skiddle, watford.gov.uk (Nov 2025 Winterfest news), vibe1076 (old news) | not seen |
+| what's on watford this weekend kids | tickettailor, skiddle, eequ, eventbrite, watford.gov.uk (Wat's On summer news) | not seen |
+| kids party venues watford | tagvenue, flipout, hollywoodbowl, chooseyourvenue, watford-gymnastics.classforkids | not seen |
+| holiday camps watford | jotform, campbeaumont, watford.gov.uk (HAP winter news), eequ, madsciencehb.classforkids | not seen |
+| toddler groups watford | happity, nhs.uk, mumsguideto, eventbrite, achurchnearyou | not seen |
+| things to do with kids watford (monthly) | topgolf (blog), dayoutwiththekids, kidadl ("15 Things…"), wanderlog, thegrove | not seen |
+| free things to do with kids hertfordshire (monthly) | medium (outdoorherts), hertfordshire.gov.uk (Fifty Thrifty 2025 PDF), topgolf, hertfordshiremercury ("41 free things"), visitengland | not seen |
+| christmas holiday activities watford 2026 (seasonal) | allevents.in, skiddle, threerivers.gov.uk (2025 page), visitlondon, watford.gov.uk (2025 news) | not seen |
+| february half term 2027 watford (seasonal) | savemyexams (Watford 2025–26 term dates), timeoutdoors, weather2travel, skiddle, gloucestershire.gov.uk | not seen |
+| santa grotto watford 2026 (seasonal) | allevents.in, vibe1076 (old intu news), eventbrite, dayoutwiththekids (Willows Farm event), rmg.co.uk | not seen |
+
+**Movement since 26 Nov:** allevents.in is new at 1st for all three Christmas searches (a stable /watford/christmas hub that carries over each year). dayoutwiththekids is new at 4th for Santa grottos, and carpenders and visitbradford fell 3+ places. vibe1076 is back in the half-term top 5, and watford.gov.uk replaced topgolf for this weekend. The search tool still returns no westhertskids.co.uk pages, even with "westhertskids" in the query, so "not seen" is a gap in this tool, not a Google signal.
+
+**Seasonal pages:** still no dated Christmas 2026 family round-up, grotto round-up or camps round-up for Watford from any competitor; most Christmas results are 2025 pages. No February half term 2027 activities page for Watford; savemyexams ranks 1st with a 2025–26 page.
+
+**Formats:** a stable, undated hub URL (allevents.in) ranks for every Christmas search; numbered titles ("15 things", "41 free things") rank for the evergreen searches.
+
+**Actions taken:**
+1. Christmas 2026 guide: added Watford's Big Skate ice rink (Pondside, 5 Dec–3 Jan, prices from the council's TicketTailor page) as its own section, in the answer line, timeline and Event markup; answer line now covers only what's still to come after 5 December; removed the unconfirmed Abbots Langley carols (3 Dec; the parish council page still shows 2023 and the church site only 2025) and the Rickmansworth Winter Fair (no 2026 date; its usual last Friday in November has passed). Same Abbots Langley removal on the Abbots Langley and Kings Langley guide.
+2. Holiday camps guide: added Xtra Time's Christmas camp (21–23 Dec, Willow Tree Primary School); HAPpy booking-code wording updated now that "mid to late November" has passed; all Christmas camp dates re-checked on 3 Dec.
+
+**Did it work?** (filled in by the review 3–4 weeks later): Search Console still isn't reachable from this task (seventh week), so the baselines remain the latest known figures (28 days to 7 Nov): Christmas guide 42 clicks, position 6.3; holiday camps guide 12 clicks, 270 impressions, position 14.5. The 29 Oct and 5 Nov actions are old enough to judge but need Search Console; still open.
+
+## 10 December 2026
+
+| Search | Top domains (in order) | Us |
+|---|---|---|
+| half term activities watford | eventbrite, thebestof (old blog), watford.gov.uk (October trick-or-treat news), thegrove, vibe1076 (old news) | not seen |
+| christmas events watford 2026 | allevents.in (/watford/christmas hub), threerivers.gov.uk (now updated to 2026), skiddle, watford.gov.uk (Nov 2025 Winterfest news), vibe1076 (old news) | not seen |
+| what's on watford this weekend kids | tickettailor (Mega Fun Days, Feb 2027), skiddle, eequ, eventbrite, watford.gov.uk (Wat's On summer news) | not seen |
+| kids party venues watford | tagvenue, venuescanner, flipout, hollywoodbowl, chooseyourvenue | not seen |
+| holiday camps watford | jotform, campbeaumont, watford.gov.uk (HAP winter news), eequ, madsciencehb.classforkids | not seen |
+| toddler groups watford | happity, nhs.uk, mumsguideto, eventbrite, achurchnearyou | not seen |
+| hertfordshire term dates 2026/27 (monthly) | hertfordshire.gov.uk, featherstonewood.herts.sch.uk, longmeadow.herts.sch.uk, longlands.herts.sch.uk, o3schools | not seen |
+| christmas holiday activities watford 2026 (seasonal) | allevents.in, visitlondon, watford.gov.uk (Wat's On news), eventbrite, thegrove | not seen |
+| february half term 2027 watford (seasonal) | tickettailor (Mega Fun Days at Woodside, 13–14 Feb 2027), cygnets-art-school-watford.classforkids, thebestof, visitlondon, english-heritage | not seen |
+
+**Movement since 3 Dec:** venuescanner.com is new at 2nd for kids party venues and chooseyourvenue fell from 4th to 5th; threerivers.gov.uk's Christmas events page has been updated from the 2025 edition to 2026 and holds 2nd. For February half term 2027, booking pages (TicketTailor, ClassForKids) have replaced last week's term-date pages at the top. Everything else is unchanged. The search tool still returns no westhertskids.co.uk pages, even with "westhertskids" in the query, so "not seen" is a gap in this tool, not a Google signal. Brave and Bing weren't checked (both block fetching).
+
+**Seasonal pages:** still no dated Christmas 2026 family round-up or Christmas camps round-up for Watford from any competitor. Three Rivers' council page is now the only official 2026 round-up, and it covers the district's parish events, not pantos or camps. No February half term 2027 activities round-up for Watford or Herts yet; the first booking pages for that week have appeared.
+
+**Formats:** official council round-ups (Three Rivers) list events by parish with date, time and venue; booking pages with plain dates, times and prices continue to rank for seasonal searches.
+
+**Actions taken:**
+1. Christmas 2026 guide: Croxley Green Christmas Market (5 Dec), Watford Santa Dash (6 Dec) and the Chiltern Open Air Museum Festive Weekend (5–6 Dec) marked as passed in the timeline, grotto table and sections.
+2. Holiday camps guide: Let's Play, Rickmansworth Gymnastics, Xtra Time and HAPpy Christmas dates re-checked on the providers' pages on 10 Dec (all unchanged; Xtra Time still gives no times or prices for its Christmas camp).
+
+**Did it work?** (filled in by the review 3–4 weeks later): Search Console still isn't reachable from this task (eighth week), so the baselines remain the latest known figures (28 days to 7 Nov): Christmas guide 42 clicks, position 6.3; holiday camps guide 12 clicks, 270 impressions, position 14.5. The 29 Oct, 5 Nov and 12 Nov actions are old enough to judge but need Search Console; still open. None of the actions since 12 Nov are live yet (not merged), so they can't be judged.
+
+## 17 December 2026
+
+| Search | Top domains (in order) | Us |
+|---|---|---|
+| half term activities watford | eventbrite, thebestof (old blog), watford.gov.uk (October trick-or-treat news), thegrove, vibe1076 (old news) | not seen |
+| christmas events watford 2026 | allevents.in (/watford/christmas hub), threerivers.gov.uk (2026 page), skiddle, watford.gov.uk (Nov 2025 Winterfest news), vibe1076 (old news) | not seen |
+| what's on watford this weekend kids | tickettailor (Mega Fun Weekend, 13–14 Feb 2027), skiddle, eequ, eventbrite, watford.gov.uk (Wat's On news) | not seen |
+| kids party venues watford | tagvenue, venuescanner, flipout, hollywoodbowl, chooseyourvenue | not seen |
+| holiday camps watford | jotform, campbeaumont, watford.gov.uk (HAPpy winter news), eequ, madsciencehb.classforkids | not seen |
+| toddler groups watford | happity, nhs.uk, eventbrite, mumsguideto, achurchnearyou | not seen |
+| things to do with kids watford (monthly) | topgolf (blog), dayoutwiththekids, kidadl ("15 Things…"), wanderlog, thegrove | not seen |
+| february half term 2027 watford (seasonal) | tickettailor (Mega Fun Weekend at Woodside), cygnets-art-school-watford.classforkids (2026 page), thebestof, english-heritage, visitlondon | not seen |
+
+**Movement since 10 Dec:** none of the tracked searches moved 3+ places and no new domains entered a top 5. The search tool still returns no westhertskids.co.uk pages, even with "westhertskids" in the query, so "not seen" is a gap in this tool, not a Google signal. Brave and Bing weren't checked (both block fetching).
+
+**Seasonal pages:** dayoutwiththekids published a dated "February Half Term 2027" hub on 13 December (date table by nation, other dates nearby, indoor and outdoor ideas, money-saving tips, four FAQs). It's national rather than local, but it's the first dated February 2027 page from a regular competitor, so we need our own local one. Local providers have barely published yet: the Watford Mega Fun Weekend (Woodside, 13 and 14 Feb, the weekend before half term; Saturday already sold out) is the only dated February 2027 item we found on an organiser's own page.
+
+**Formats:** a dates table at the top of a seasonal hub (dayoutwiththekids) and a short "TL;DR" answer before anything else, which matches our `answer:` line approach.
+
+**Actions taken:**
+1. None on the site this week. A February half term 2027 guide (15–19 Feb) is planned for early January, once local camps and shows publish dates; building it now would give a thin page. Nothing from this review has been merged since 10 Nov.
+
+**Did it work?** (filled in by the review 3–4 weeks later): Search Console still isn't reachable from this task (ninth week). The 29 Oct and 5 Nov actions (live on main) are old enough to judge but need Search Console; still open. The 12 Nov and 19 Nov actions are old enough but not live (not merged), so they can't be judged.
