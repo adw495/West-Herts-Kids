@@ -13,9 +13,9 @@ season:
 website: https://www.robolabx.com/after-school-club
 email: info@robolabx.com
 source: provider website
-verified: '2026-11-09'
+verified: '2026-12-14'
 lastChanged: '2026-11-09'
-checkEvery: 30
+checkEvery: 45
 claimed: false
 ---
 

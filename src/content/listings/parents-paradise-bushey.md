@@ -38,12 +38,12 @@ venue:
 phone: 01923 248747
 website: https://parentsparadise.co.uk/
 source: provider website
-verified: '2026-11-09'
-lastChanged: '2026-11-09'
+verified: '2026-12-14'
+lastChanged: '2026-12-14'
 checkEvery: 30
 claimed: false
 visit:
-  hours: Tue–Fri 9.30am–6pm; Sat–Sun 9.30am–6.15pm; closed Mondays, and closed 2–3.30pm on term-time weekdays
+  hours: Tue–Fri 9.30am–6pm; Sat–Sun 9.30am–6.15pm; closed Mondays, and closed 2–3.30pm on term-time weekdays. Closed 24, 25 and 26 December (separate festive hours on the website)
   parking: Free parking on site
   cafe: true
   visitLength: Play sessions are 2 hours

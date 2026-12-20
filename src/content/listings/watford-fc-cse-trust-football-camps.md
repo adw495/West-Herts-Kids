@@ -21,13 +21,13 @@ bookingUrl: https://bookings.watfordfccsetrust.com/list
 email: community@watfordfctrust.com
 phone: 01923 496000
 source: provider website (https://www.watfordfccsetrust.com/project/football-camps/, checked 2 Nov 2026)
-verified: '2026-11-02'
+verified: '2026-12-14'
 checkEvery: 30
 claimed: false
-lastChanged: '2026-11-02'
+lastChanged: '2026-12-14'
 ---
 
-Watford FC's Community Sports & Education Trust runs **school-holiday football camps for boys and girls aged 6–13** at Westfield Academy on Tolpits Lane, 9am–4pm on the school's 3G AstroTurf pitch. The last camp was October half term 2026; when we checked on 2 November the trust hadn't yet published dates for its next Watford camp, so check its football camps page or booking list.
+Watford FC's Community Sports & Education Trust runs **school-holiday football camps for boys and girls aged 6–13** at Westfield Academy on Tolpits Lane, 9am–4pm on the school's 3G AstroTurf pitch. The last Watford camp was October half term 2026. When we checked on 14 December the trust hadn't published dates for its next Watford camp, but it is running a one-day **Christmas Football Camp on Wednesday 23 December 2026** (9.30am–2pm, ages 6–13, £40) at Watford FC's training ground in London Colney (AL2 1BZ), with a visit from Harry the Hornet and a Christmas tournament.
 
 The trust says sessions are aimed at children who are keen on football and want to improve. Coaching covers skills such as 1v1s, dribbling, passing and finishing, plus small-sided games. Its coaches are FA qualified, DBS checked and first aid trained.
 

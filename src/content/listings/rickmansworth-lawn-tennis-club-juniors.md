@@ -17,9 +17,9 @@ website: https://www.rltc.co.uk/Coaching/Junior
 email: coaching@rltc.co.uk
 phone: 07845 039715
 source: provider website
-verified: '2026-10-12'
+verified: '2026-11-30'
 lastChanged: '2026-10-12'
-checkEvery: 30
+checkEvery: 45
 claimed: false
 ---
 

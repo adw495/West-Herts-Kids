@@ -12,14 +12,14 @@ ageMax: 12
 season:
 - holidays
 priceUnit: week
-priceNote: 'The October 2026 half-term camp (four days) was £116. No upcoming Watford camps were listed on 2 Nov 2026; new dates are added each term.'
+priceNote: 'The October 2026 half-term camp (four days) was £116. No upcoming Watford camps were listed on 14 Dec 2026; new dates are added each term.'
 venue:
   name: Watford Power League
 priceFrom: 116
 website: https://wemakefootballers.com/uk/watford/events/holiday-camps
 source: provider website
-verified: '2026-11-02'
-checkEvery: 30
+verified: '2026-12-14'
+checkEvery: 45
 claimed: false
 lastChanged: '2026-11-02'
 ---
