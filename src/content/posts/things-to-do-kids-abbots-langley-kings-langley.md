@@ -4,6 +4,7 @@ seoTitle: "Things to do with kids in Abbots Langley & Kings Langley"
 description: "Leavesden Country Park, the pirate-themed play area at Primrose Hill, zip wires, junior parkrun, libraries, the Harry Potter studio tour and 2026 events in Abbots Langley and Kings Langley."
 answer: "Leavesden Country Park has a play area, café, toilets and Sunday junior parkrun (9am, ages 4–14). Manor House Grounds has a zip wire and tube slide. Primrose Hill in Kings Langley has a pirate-themed toddler unit. Parish car parks are free for 3 hours."
 date: 2026-10-23
+updated: 2026-12-03
 type: guide
 towns: [abbots-langley, kings-langley]
 categories: [days-out, outdoor-nature]
@@ -21,8 +22,7 @@ faq:
     a: "Warner Bros. Studio Tour London's 2026 prices are £58.50 for adults (16+), £47 for children aged 5 to 15 and £188 for a family ticket. Under-4s go free. Parking is free, and there's a free shuttle bus from Watford Junction."
 events:
   - { name: "Abbots Langley Fireworks Display", start: "2026-11-06", venue: "Manor House Playing Fields", town: "Abbots Langley", postcode: "WD5 0DD", url: "https://www.abbotslangley-pc.gov.uk/council_events/abbots-langley-fireworks-display/", description: "Watford Lions Club's fireworks set to music, with hot food and children's amusements." }
-  - { name: "Kings Langley Christmas Lights Festival", start: "2026-11-21", venue: "Kings Langley High Street", street: "High Street", town: "Kings Langley", url: "https://kingslangley-pc.gov.uk/event/christmas-lights-festival/" }
-  - { name: "Abbots Langley Carol Concert and Christmas Lights Switch-on", start: "2026-12-03T18:00", venue: "St Lawrence Church", street: "High Street", town: "Abbots Langley", url: "https://www.abbotslangley-pc.gov.uk/council_events/abbots-langley-carol-concert-christmas-lights/", price: 0 }
+  - { name: "Kings Langley Christmas Lights Festival", start: "2026-11-21T15:15", end: "2026-11-21T18:15", venue: "Kings Langley High Street", street: "High Street", town: "Kings Langley", url: "https://kingslangley-pc.gov.uk/event/christmas-lights-festival/" }
   - { name: "Kings Langley Local Produce Market", start: "2026-12-19T09:00", end: "2026-12-19T12:30", venue: "Village Garden", town: "Kings Langley", url: "https://kingslangley-pc.gov.uk/event/local-produce-market-3/" }
 ---
 
@@ -68,9 +68,8 @@ All of these are on the [Three Rivers play areas page](https://threerivers.gov.u
 
 ## Events in 2026
 
-- **Abbots Langley Fireworks Display**, Manor House Playing Fields. Friday 6 November 2026, with fireworks set to music, hot food and children's amusements. No ticket price is given; donations are welcome. [Details](https://www.abbotslangley-pc.gov.uk/council_events/abbots-langley-fireworks-display/) · [More fireworks near Watford](/whats-on/bonfire-night-fireworks-2026-watford/)
-- **Kings Langley Christmas Lights Festival**, High Street. Saturday 21 November 2026; the parish council will confirm timings nearer the date. [Details](https://kingslangley-pc.gov.uk/event/christmas-lights-festival/)
-- **Abbots Langley Carol Concert and Christmas Lights Switch-on**, St Lawrence Church, High Street. Thursday 3 December 2026, carols from 6pm and lights on at about 6.30pm. Free. [Details](https://www.abbotslangley-pc.gov.uk/council_events/abbots-langley-carol-concert-christmas-lights/)
+- **Abbots Langley Fireworks Display** (this year's has passed), Manor House Playing Fields. Friday 6 November 2026, with fireworks set to music, hot food and children's amusements. No ticket price is given; donations are welcome. [Details](https://www.abbotslangley-pc.gov.uk/council_events/abbots-langley-fireworks-display/) · [More fireworks near Watford](/whats-on/bonfire-night-fireworks-2026-watford/)
+- **Kings Langley Christmas Lights Festival** (this year's has passed), High Street. Saturday 21 November 2026, 3.15pm to 6.15pm, with the lights switched on at 5pm, live performances, food and drink, and a Santa's grotto for younger visitors. [Details](https://kingslangley-pc.gov.uk/event/christmas-lights-festival/)
 - **Kings Langley Local Produce Market**, Village Garden. Saturday 19 December 2026, 9am to 12.30pm. [Details](https://kingslangley-pc.gov.uk/event/local-produce-market-3/)
 
 ## Clubs and classes
