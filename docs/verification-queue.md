@@ -1,6 +1,6 @@
 # Verification queue
 
-Last worked through: **9 Nov 2026**. Everything below was checked against providers' own websites or official class finders.
+Last worked through: **14 Dec 2026**. Everything below was checked against providers' own websites or official class finders.
 
 ## Flagged
 
@@ -8,6 +8,52 @@ Last worked through: **9 Nov 2026**. Everything below was checked against provid
 | Listing | What's open | Source to check |
 |---|---|---|
 | water-babies-bushey-meadow-wood | **Needs the owner's eyes (unconfirmed three times).** Swimvincibles (4+) text on the pool page is still template copy; whether it runs here is only in the JS class finder, which asks for a child's date of birth (the weekly check won't enter one) | waterbabies.co.uk class finder (Meadow Wood School pool) |
+
+## Done on 14 Dec 2026 (weekly check)
+
+Twelve listings re-checked (holiday camps first, as Christmas holidays start this week). Papa's Chrome wasn't connected, so pages that block automated checks were read in the built-in browser.
+
+| Listing | Outcome |
+|---|---|
+| camp-beaumont-rickmansworth | **Updated:** no Christmas camp; 2027 dates and prices |
+| fj-sporting-solutions-kings-langley | **Updated:** Christmas LEGO Camp 21 Dec |
+| watford-fc-cse-trust-football-camps | **Updated:** Christmas camp (London Colney) noted; no Watford dates yet |
+| xtra-time-watford | **Updated:** Christmas camp 21–23 Dec |
+| airies-gymnastics-abbots-langley | **Updated:** Christmas break dates |
+| parents-paradise-bushey | **Updated:** closed 24–26 Dec |
+| art-k-croxley-green | **Updated:** still open; price now from £23.50 |
+| barracudas-watford | **Updated:** 2027 booking open, from £47.40 a day |
+| We Make Footballers, Noise Makers, Cygnets (Chorleywood), RoboLab X | **Confirmed** unchanged |
+| Sing and Sign (Watford, Rickmansworth & Bushey), Three Rivers Play Rangers, Chorleywood House Estate | **Published** (new) |
+
+## New leads (14 Dec 2026)
+
+- **Hartbeeps** (Kings Langley Cricket Club, Fridays; Henderson Hub, Abbots Langley, Thursdays; also Chorleywood War Memorial Hall and Rickmansworth LTC): seen on Happity. The BookMyClass page (FID=179) didn't load its categories in the built-in browser; try again or find a hartbeeps.com franchise page.
+- **Tappy Toes** (St Peter's Church, Rickmansworth): Happity entries are 2024–25; no current timetable found on the provider's own site yet.
+- **Monkey Music** (Mill End Community Centre, Fridays): seen on Happity; check the official class finder.
+
+## Done on 30 Nov 2026 (weekly check)
+
+Eleven listings were due; link watch found one dead booking link (Watersmeet); growth added two Kings Langley sports listings and two free parks (South Oxhey, Abbots Langley). Papa's Windows Chrome wasn't connected, so JS-only pages were read in the built-in browser.
+
+| Listing | Outcome |
+|---|---|
+| flip-out-watford | **Updated:** Stay & Play now £5.95 (under-1s free); term-time Friday opening 9.30am |
+| rock-up-watford | **Updated:** now open Thursdays in term time; Sunday to 7pm |
+| rickmansworth-gymnastics-club | **Updated:** October camp removed; Christmas Play Gym sessions added |
+| code-ninjas-watford | **Updated:** no Christmas camps listed yet; centre hours added |
+| swimfitz-home-swimming-lessons | **Updated:** WD5 / Abbots Langley added to coverage |
+| baby-sensory-rickmansworth | **Hidden:** North Harrow franchise has no classes and is looking for a new owner |
+| watersmeet-theatre-rickmansworth | **Link fixed:** booking link now the Peter Pan page |
+| 1st Chorleywood Scouts, Bushey Museum, Dolphina, Little Kickers (Watford & Rickmansworth), Rickmansworth LTC | **Confirmed** unchanged |
+| Little Kickers (Kings Langley), Kings Langley Cricket Club juniors, Oxhey Woods, Leavesden Country Park | **Published** (new) |
+
+## New leads (30 Nov 2026)
+
+- **Tappy Toes** baby and toddler dance at St Peter's Church, Rickmansworth (and Watford/Bushey): seen on Happity; tappytoes.com class finder needs checking by hand.
+- **Sing and Sign Rickmansworth** (Mill End Community Centre): official class finder needs a postcode typed into a search form; still to check by hand.
+- **Abbots Youth FC** (Manor House Gardens, Abbots Langley; U7–U18): club site (ayfc.netlify.app) last updated 2022; look for a current contact or season page before listing.
+- **Hartbeeps Kings Langley** (Kings Langley Cricket Club, The Common): check hartbeeps.com for a current timetable.
 
 ## Done on 9 Nov 2026 (weekly check)
 
