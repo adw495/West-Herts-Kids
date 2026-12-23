@@ -57,17 +57,17 @@ Town-and-category pages (e.g. `/towns/rickmansworth/swimming/`) only generate on
 ## 4. Settings to fill in (`src/site.config.ts`)
 
 - `forms.newsletterAction`: already set to `/api/subscribe`, our Cloudflare Pages Function that forwards to **beehiiv**. Setup steps: `docs/newsletter.md`
-- `forms.listingAction`: a Tally or Formspree endpoint for the "List your activity" form
+- `forms.listingAction`: already set to `/api/list`, our Cloudflare Pages Function that emails submissions to the owner (`functions/api/list.js`)
 - `mode`: `community` (no paid features, the current setting) or `pocket-money` (capped featured listings). See the low-stress rules in `CLAUDE.md`
 - `pricing`: featured listing prices, shown on `/advertise/` in pocket-money mode only
 
-Until the beehiiv keys are set in Cloudflare, the newsletter form shows a polite "not switched on yet" message. Until the listing form endpoint is set, that form falls back to a `mailto:` link.
+Until the beehiiv keys are set in Cloudflare, the newsletter form shows a polite "not switched on yet" message. If the mailer isn't connected, the listing form asks people to email instead.
 
 ## 5. Compliance checklist before launch
 
-- [ ] Review the privacy page (it's marked as a draft template) and decide on ICO registration (the data protection fee)
+- [ ] Read the privacy page through and take the ICO's free self-assessment to see whether the data protection fee applies: https://ico.org.uk/for-organisations/data-protection-fee/data-protection-fee-self-assessment/
 - [ ] **PECR:** cold marketing emails are fine to limited companies (with an opt-out), but sole traders need prior consent. Check business type before any outreach.
-- [ ] Label featured listings clearly (already done with the "★ Featured" badge) to meet ASA/CMA rules on ads
+- [ ] Label featured listings clearly (already done: "Ad · Featured") to meet ASA/CMA rules on ads
 - [ ] Keep the OpenStreetMap attribution in the footer (ODbL)
 - [ ] Get your own email on the domain (e.g. Cloudflare Email Routing to your inbox)
 

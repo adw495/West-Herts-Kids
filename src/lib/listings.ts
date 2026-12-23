@@ -296,7 +296,7 @@ export function townIntro(items: Listing[], place: string): string {
     `We list ${items.length} ${items.length === 1 ? 'activity' : 'activities'} for children in and around ${place}${top.length > 1 ? `, including ${joinAnd(top)}` : ''}.`,
     free ? `${free} ${free === 1 ? 'is' : 'are'} free to visit.` : '',
     trials ? `${trials} ${trials === 1 ? 'offers' : 'offer'} a free trial or taster.` : '',
-    'Every listing shows ages, prices and times taken from the provider’s own website, with the date we last checked.',
+    'Ages, prices and times come from each provider’s own website where they publish them, with the date we last checked.',
   ];
   return bits.filter(Boolean).join(' ');
 }
@@ -304,7 +304,7 @@ export function townIntro(items: Listing[], place: string): string {
 export function townFaqs(items: Listing[], place: string): { q: string; a: string }[] {
   const out: { q: string; a: string }[] = [];
   const top = categoryCounts(items).slice(0, 6).map(([c, n]) => `${lc(CATEGORIES[c].name)} (${n})`);
-  out.push({ q: `What is there to do with kids in ${place}?`, a: `Our ${place} listings cover ${joinAnd(top)}. Use the filters above to narrow them down by age, day or price.` });
+  out.push({ q: `What is there to do with kids in ${place}?`, a: `Our ${place} listings cover ${joinAnd(top)}. Use the filters above to narrow them down by age, activity, or term time and school holidays.` });
   const free = items.filter((l) => l.data.priceFrom === 0);
   if (free.length) out.push({ q: `Are there free things to do with kids in ${place}?`, a: `Yes. ${names(free)} ${free.length === 1 ? 'is' : 'are'} free to visit, according to ${free.length === 1 ? 'its' : 'their'} own website${free.length === 1 ? '' : 's'}.` });
   const little = items.filter((l) => l.data.ageMin <= 1).sort((a, b) => Number(b.data.categories.includes('baby-toddler')) - Number(a.data.categories.includes('baby-toddler')));

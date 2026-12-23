@@ -1,6 +1,6 @@
 ---
 // "Send this to a friend" row: WhatsApp, email and copy link. Plain links, so nothing loads from any social network
-// and nobody is tracked. Phones that support it also get their own share sheet through the Share button.
+// and nobody is tracked. (email_off stops Cloudflare rewriting the share link as if it held an email address.) Phones that support it also get their own share sheet through the Share button.
 import { SITE } from '../site.config';
 interface Props { title: string; path?: string; label?: string }
 const { title, path = Astro.url.pathname, label = 'Know a parent who’d like this?' } = Astro.props;
@@ -9,12 +9,12 @@ const text = `${title}\n${url}`;
 ---
 <div class="share-row" data-title={title} data-url={url}>
   <p>{label}</p>
-  <ul>
+  <!--email_off--><ul>
     <li><a class="chip" href={`https://wa.me/?text=${encodeURIComponent(text)}`} rel="nofollow noopener" target="_blank">Send on WhatsApp</a></li>
     <li><a class="chip" href={`mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(text)}`}>Email it</a></li>
     <li><button class="chip" type="button" data-share="copy" hidden>Copy link</button></li>
     <li><button class="chip" type="button" data-share="native" hidden>More ways to share</button></li>
-  </ul>
+  </ul><!--/email_off-->
   <span class="sr-only" role="status"></span>
 </div>
 <style>

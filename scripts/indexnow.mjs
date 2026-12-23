@@ -6,6 +6,7 @@
 //   node scripts/indexnow.mjs <before-sha> <after-sha>   submit pages changed between two commits
 //   node scripts/indexnow.mjs --all                      submit every page in the sitemap (first run, or after a big change)
 import { execSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 
 const SITE = 'https://westhertskids.co.uk';
 const KEY = '4a34d8ba5fb00c2687c2eecb23c85927';
@@ -37,6 +38,11 @@ function changedUrls(before, after) {
     } else if ((m = f.match(/^src\/content\/listings\/(.+)\.md$/))) {
       urls.add(`${SITE}/activities/${m[1]}/`);
       urls.add(`${SITE}/activities/`);
+    } else if (f === 'src/data/schools.ts') {
+      const src = readFileSync(new URL('../src/data/schools.ts', import.meta.url), 'utf8');
+      for (const s of src.matchAll(/slug:\s*'([a-z0-9-]+)'/g)) urls.add(`${SITE}/school-term-dates/${s[1]}/`);
+    } else if ((m = f.match(/^src\/pages\/([a-z0-9/-]+)\.astro$/)) && !/(^|\/)(404|thanks|advertise)$/.test(m[1])) {
+      urls.add(`${SITE}/${m[1].replace(/(^|\/)index$/, '')}/`.replace(/([^:])\/\//g, '$1/'));
     } else if (f.startsWith('src/')) {
       urls.add(`${SITE}/`);
     }
