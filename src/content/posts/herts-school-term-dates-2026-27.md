@@ -2,9 +2,9 @@
 title: "Hertfordshire term dates 2026/27 & 2027/28: every school holiday"
 seoTitle: "auto:next-holiday"
 answer: "auto:next-holiday"
-description: "Every Hertfordshire school holiday for 2026/27 and 2027/28 at a glance, which local secondaries differ, and a free phone calendar that updates itself."
+description: "Every Hertfordshire school holiday for 2026/27 and 2027/28 at a glance, which local secondaries differ, a printable calendar and a free phone calendar."
 date: 2026-10-07
-updated: 2026-10-17
+updated: 2026-12-23
 type: guide
 towns: [rickmansworth, croxley-green, chorleywood, watford, abbots-langley, kings-langley, bushey, south-oxhey]
 categories: [holiday-camps]
@@ -44,6 +44,10 @@ Add every Herts school holiday for 2026/27 and 2027/28 to your calendar in one g
 - **Outlook or anything else:** [download the calendar file (.ics)](/calendar/herts-school-holidays.ics)
 
 It has the council's holiday dates only, not your school's INSET days.
+
+## Print a calendar for the fridge
+
+Every holiday and bank holiday on one A4 page, ready to print or save as a PDF: [2026/27 calendar](/calendar/2026-27/) and [2027/28 calendar](/calendar/2027-28/).
 
 Planning what to do? Our [school holiday planner](/whats-on/school-holiday-planner/) puts the next holiday, local camps, rainy-day and free ideas on one page.
 
