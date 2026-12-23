@@ -41,6 +41,8 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+/* `hidden` always wins, even where a class sets its own display (this once left fields showing on the parent-tip form). */
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--paper); color: var(--ink);

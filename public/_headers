@@ -1,3 +1,10 @@
+# Browser safety rules for every page: always use https, don't let other sites show ours inside a frame,
+# and only our own pages may ask for a location (the "Nearest to me" option).
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'; form-action 'self'
+  Permissions-Policy: geolocation=(self), camera=(), microphone=(), payment=()
 /calendar/*.ics
   Content-Type: text/calendar; charset=utf-8
   Cache-Control: public, max-age=3600

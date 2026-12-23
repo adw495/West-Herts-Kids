@@ -83,7 +83,7 @@ const { hideTown = false, hideCategory = false } = Astro.props;
         (!q || q.split(/\s+/).every((w) => (d.text ?? '').includes(w))) &&
         (!cat || (d.cats ?? '').split(' ').includes(cat)) &&
         (!town || (d.towns ?? '').split(' ').includes(town)) &&
-        (!age || (Number(d.agemin) <= age[1] && Number(d.agemax) >= age[0])) &&
+        (!age || (Number(d.agemin) < age[1] + 1 && Number(d.agemax) >= age[0])) /* + 1: a class from 6 months suits a baby under 1 */ &&
         (!season || (d.season ?? '').includes(season) || (d.season ?? '').includes('year-round')) &&
         (!send || d.send === 'yes') &&
         (!trial || d.trial === '1');

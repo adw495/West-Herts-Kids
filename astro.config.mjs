@@ -14,7 +14,7 @@ function thinTownPaths() {
   const counts = {};
   for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.md'))) {
     const fm = fs.readFileSync(new URL(f, dir), 'utf8').split(/^---$/m)[1] || '';
-    if (/^draft:\s*true\s*$/m.test(fm)) continue;
+    if (/^draft:\s*true\b/m.test(fm)) continue;
     const inline = fm.match(/^towns:\s*\[([^\]]*)\]/m);
     const block = fm.match(/^towns:\s*\n((?:\s*-\s*.+\n?)+)/m);
     const towns = inline
@@ -39,12 +39,19 @@ function thinComboPaths() {
   const counts = {};
   for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.md'))) {
     const fm = fs.readFileSync(new URL(f, dir), 'utf8').split(/^---$/m)[1] || '';
-    if (/^draft:\s*true\s*$/m.test(fm)) continue;
+    if (/^draft:\s*true\b/m.test(fm)) continue;
     for (const t of list(fm, 'towns')) for (const c of list(fm, 'categories')) counts[`/towns/${t}/${c}/`] = (counts[`/towns/${t}/${c}/`] || 0) + 1;
   }
   return Object.entries(counts).filter(([, n]) => n < MIN_TO_INDEX_COMBO).map(([p]) => p);
 }
-const EXCLUDE = new Set([...NOINDEX_PATHS, ...thinTownPaths(), ...thinComboPaths()]);
+// The newest weekly round-up is a copy of /whats-on/this-weekend/ (its canonical), so only that page goes in the sitemap.
+function newestWeeklyPath() {
+  const dir = new URL('./src/content/posts/', import.meta.url);
+  const ids = fs.readdirSync(dir).filter((n) => /^\d{4}-\d{2}-\d{2}-whats-on\.md$/.test(n) && !/^draft:\s*true\b/m.test(fs.readFileSync(new URL(n, dir), 'utf8').split(/^---$/m)[1] || ''));
+  const newest = ids.sort().at(-1);
+  return newest ? [`/whats-on/${newest.replace(/\.md$/, '')}/`] : [];
+}
+const EXCLUDE = new Set([...NOINDEX_PATHS, ...thinTownPaths(), ...thinComboPaths(), ...newestWeeklyPath()]);
 
 // <lastmod> for guides (updated ?? date) and listings (verified): real content dates, never the build time.
 function lastmods() {
