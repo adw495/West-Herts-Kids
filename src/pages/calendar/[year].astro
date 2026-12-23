@@ -1,0 +1,111 @@
+---
+// One-page printable calendar of Herts school holidays for each school year, built from src/data/term-dates.ts.
+// Prints on a single A4 sheet (the print styles hide everything except the calendar).
+import Base from '../../layouts/Base.astro';
+import { HOLIDAYS, TERM_DATES_SOURCE } from '../../data/term-dates';
+import { breadcrumbLd } from '../../lib/listings';
+
+// Bank holidays in England from https://www.gov.uk/bank-holidays, checked 23 Dec 2026.
+const BANK: Record<string, string> = {
+  '2026-12-25': 'Christmas Day', '2026-12-28': 'Boxing Day (substitute)', '2027-01-01': 'New Year’s Day', '2027-03-26': 'Good Friday', '2027-03-29': 'Easter Monday',
+  '2027-05-03': 'Early May', '2027-05-31': 'Spring', '2027-08-30': 'Summer', '2027-12-27': 'Christmas Day (substitute)', '2027-12-28': 'Boxing Day (substitute)',
+  '2028-01-03': 'New Year’s Day (substitute)', '2028-04-14': 'Good Friday', '2028-04-17': 'Easter Monday', '2028-05-01': 'Early May', '2028-05-29': 'Spring', '2028-08-28': 'Summer',
+};
+export function getStaticPaths() {
+  return [
+    { params: { year: '2026-27' }, props: { from: 2026, start: '2026-09-01', other: '2027-28' } },
+    { params: { year: '2027-28' }, props: { from: 2027, start: '2027-09-01', other: '2026-27' } },
+  ];
+}
+const { from, start, other } = Astro.props;
+const { year } = Astro.params;
+const label = year.replace('-', '/');
+const iso = (y: number, m: number, d: number) => `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+const yearEnd = iso(from + 1, 9, 1);
+const hols = HOLIDAYS.filter((h) => h.start >= start && h.start < yearEnd);
+const months = Array.from({ length: 12 }, (_, i) => {
+  const y = from + (i >= 4 ? 1 : 0), m = ((i + 8) % 12) + 1;
+  const first = (new Date(Date.UTC(y, m - 1, 1)).getUTCDay() + 6) % 7; // Monday first
+  const n = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  const cells = [...Array(first).fill(null), ...Array.from({ length: n }, (_, k) => k + 1)];
+  while (cells.length < 42) cells.push(null);
+  return {
+    name: new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }),
+    weeks: Array.from({ length: 6 }, (_, w) => cells.slice(w * 7, w * 7 + 7).map((d) => {
+      if (!d) return { d: '', cls: '', say: '' };
+      const x = iso(y, m, d), wd = new Date(`${x}T12:00:00Z`).getUTCDay();
+      const h = HOLIDAYS.find((v) => x >= v.start && x <= v.end);
+      const bank = BANK[x];
+      return { d: String(d), cls: bank ? 'bank' : h ? 'hol' : wd === 0 || wd === 6 ? 'we' : x < start ? 'pre' : '', say: bank ? `${bank} bank holiday` : h ? h.name : '' };
+    })),
+  };
+});
+const day = (x: string, y = false) => new Date(`${x}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', ...(y ? { year: 'numeric' } : {}), timeZone: 'UTC' }).replace(',', '').replace('Sept', 'Sep');
+const title = `Herts school holidays ${label}: printable calendar`;
+const description = `A free one-page calendar of Hertfordshire school holidays and bank holidays for ${label}. Print it for the fridge or save it as a PDF.`;
+---
+<Base title={title} description={description} jsonLd={breadcrumbLd([['Home', '/'], ['Herts term dates', '/whats-on/herts-school-term-dates-2026-27/'], [`Printable calendar ${label}`, `/calendar/${year}/`]])}>
+  <div class="container">
+    <ol class="crumbs no-print" aria-label="Breadcrumb"><li><a href="/">Home</a></li><li aria-hidden="true">/</li><li><a href="/whats-on/herts-school-term-dates-2026-27/">Herts term dates</a></li><li aria-hidden="true">/</li><li aria-current="page">Printable calendar</li></ol>
+    <header class="page-head no-print">
+      <p class="plate">One for the fridge</p>
+      <h1>Herts school holidays {label}: <em>printable calendar</em></h1>
+      <p class="lead">Every Hertfordshire school holiday and bank holiday on one A4 page. Print it, or choose “Save as PDF” in the print window.</p>
+      <div class="btn-row" style="margin-top:20px"><button class="btn" type="button" id="print-btn">Print or save as PDF</button> <a class="btn ghost" href={`/calendar/${other}/`}>{other.replace('-', '/')} calendar</a></div>
+    </header>
+
+    <section class="sheet" aria-label={`School holidays ${label}`}>
+      <p class="sheet-title">Hertfordshire school holidays {label}</p>
+      <ul class="sheet-list">{hols.map((h) => <li><strong>{h.name}</strong> {day(h.start)} – {day(h.end, true)}</li>)}</ul>
+      <p class="key"><span class="k hol"></span> School holiday <span class="k bank"></span> Bank holiday</p>
+      <div class="months">
+        {months.map((m) => (
+          <table>
+            <caption>{m.name}</caption>
+            <thead><tr>{[['M', 'Monday'], ['T', 'Tuesday'], ['W', 'Wednesday'], ['T', 'Thursday'], ['F', 'Friday'], ['S', 'Saturday'], ['S', 'Sunday']].map(([s, l]) => <th scope="col" abbr={l}>{s}</th>)}</tr></thead>
+            <tbody>{m.weeks.map((w) => <tr class={w.every((c) => !c.d) ? 'blank' : undefined}>{w.map((c) => <td class={c.cls}>{c.d}{c.say && <span class="sr-only"> {c.say}</span>}</td>)}</tr>)}</tbody>
+          </table>
+        ))}
+      </div>
+      <p class="sheet-foot">Hertfordshire County Council dates for community and voluntary-controlled schools. Your school adds its own INSET days, and academies, free, foundation and voluntary-aided schools can differ, so check with your school. <strong>westhertskids.co.uk</strong></p>
+    </section>
+
+    <div class="prose no-print" style="margin:40px 0 96px">
+      <h2>Prefer it on your phone?</h2>
+      <p>Add the same dates to your calendar and they’ll update themselves: <a href="webcal://westhertskids.co.uk/calendar/herts-school-holidays.ics">iPhone, iPad or Mac</a>, <a href="https://calendar.google.com/calendar/r?cid=webcal://westhertskids.co.uk/calendar/herts-school-holidays.ics">Google Calendar</a>, or <a href="/calendar/herts-school-holidays.ics">download the file</a>.</p>
+      <h2>Schools, nurseries and parent groups</h2>
+      <p>You’re welcome to print this, hand it out or link to this page. It’s free, and there’s nothing to ask for.</p>
+      <p>Dates come from <a href={TERM_DATES_SOURCE}>Hertfordshire County Council’s term dates page</a> and <a href="https://www.gov.uk/bank-holidays">GOV.UK’s bank holidays</a>. See <a href="/whats-on/herts-school-term-dates-2026-27/">our term dates guide</a> for start and end of term, <a href="/whats-on/secondary-school-term-dates-watford-rickmansworth/">local secondary schools that differ</a>, or <a href="/whats-on/school-holiday-planner/">plan the next holiday</a>.</p>
+    </div>
+  </div>
+</Base>
+<script>document.getElementById('print-btn')?.addEventListener('click', () => window.print());</script>
+<style>
+  .sheet { margin-top: 36px; padding: 28px; background: #fff; color: #23262A; border: 1.5px solid var(--ink); border-radius: 12px; }
+  .sheet-title { margin: 0; font-family: var(--display); font-weight: 600; font-size: 1.7rem; line-height: 1.15; }
+  .sheet-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 4px 24px; font-size: 15px; }
+  .key { margin: 14px 0 0; font-size: 14px; display: flex; align-items: center; gap: 8px; }
+  .k { width: 18px; height: 18px; border-radius: 4px; display: inline-block; } .k.bank { margin-left: 14px; }
+  .months { margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px 26px; }
+  table { width: 100%; border-collapse: separate; border-spacing: 2px; font-size: 14px; table-layout: fixed; }
+  caption { text-align: left; font-family: var(--display); font-weight: 600; font-size: 17px; padding-bottom: 4px; }
+  th { font-size: 11px; font-weight: 700; color: #5C6064; } th, td { text-align: center; padding: 3px 0; height: 24px; }
+  .hol { background: #F2C3A6; font-weight: 700; border-radius: 4px; }
+  .bank { background: #1B5550; color: #fff; font-weight: 700; border-radius: 4px; }
+  .we, .pre { color: #767A7E; }
+  .blank { display: none; }
+  .sheet-foot { margin: 18px 0 0; font-size: 13px; line-height: 1.45; }
+  @media print {
+    @page { size: A4 portrait; margin: 11mm; }
+    :global(.site-header), :global(.site-footer), :global(.grain), .no-print { display: none !important; }
+    :global(body), :global(html) { background: #fff !important; }
+    :global(.container) { padding: 0 !important; max-width: none !important; }
+    .sheet { border: 0; padding: 0; margin: 0; border-radius: 0; }
+    .sheet-list { grid-template-columns: 1fr 1fr; font-size: 10.5pt; }
+    .months { grid-template-columns: repeat(3, 1fr); gap: 3.5mm 7mm; }
+    table { font-size: 9.5pt; border-spacing: 1px; } th, td { height: 16px; padding: 0; }
+    .hol, .bank, .k { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .sheet-foot { font-size: 8.5pt; margin-top: 4mm; }
+    :global(main), :global(body) { min-height: 0 !important; padding: 0 !important; margin: 0 !important; }
+  }
+</style>

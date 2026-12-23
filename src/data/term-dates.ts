@@ -1,6 +1,6 @@
 // Hertfordshire County Council school holiday dates (community and voluntary-controlled schools).
 // Source: https://www.hertfordshire.gov.uk/services/schools-and-education/at-school/school-term-dates/school-term-dates.aspx
-// Checked 7 Oct 2026. Keep in step with src/content/posts/herts-school-term-dates-2026-27.md.
+// Checked 23 Dec 2026. Keep in step with src/content/posts/herts-school-term-dates-2026-27.md.
 // Dates are inclusive (first and last day off). Each school adds its own INSET days, which aren't here.
 export type Holiday = { id: string; name: string; start: string; end: string };
 
