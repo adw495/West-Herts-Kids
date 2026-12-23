@@ -4,7 +4,8 @@
 import Base from '../../layouts/Base.astro';
 import NewsletterForm from '../../components/NewsletterForm.astro';
 import { render } from 'astro:content';
-import { getPosts, formatDate, eventsLd } from '../../lib/listings';
+import { getPosts, getListings, formatDate, eventsLd, priceFact, ageShort } from '../../lib/listings';
+import { TOWNS } from '../../data/taxonomy';
 import { SITE } from '../../site.config';
 
 const posts = await getPosts();
@@ -12,6 +13,10 @@ const weekly = posts.filter((p) => p.data.type === 'whats-on' && /^\d{4}-\d{2}-\
 const latest = weekly[0];
 const { Content } = latest ? await render(latest) : { Content: null };
 const guides = posts.filter((p) => p.data.type !== 'whats-on' || !/^\d{4}-\d{2}-\d{2}-whats-on$/.test(p.id)).slice(0, 6);
+// Places to go whatever the week: days out and play venues from our listings, free ones first.
+const always = (await getListings())
+  .filter((l) => l.data.categories.some((c) => c === 'days-out' || c === 'play-parties') && l.data.season.includes('year-round'))
+  .sort((a, b) => Number(b.data.priceFrom === 0) - Number(a.data.priceFrom === 0));
 const ageDays = latest ? (Date.now() - latest.data.date.getTime()) / 86400000 : 999;
 const title = 'What’s on for kids this weekend in Watford & West Herts';
 const description = latest
@@ -35,6 +40,17 @@ const ld = latest && {
       {Content && <div class="prose" style="margin-top:32px"><Content /></div>}
       <p class="follow-note">Want this every week? Get it free by email below.</p>
     </article>
+    {always.length > 0 && (
+      <section class="compare" aria-labelledby="always-title" style="padding-bottom:64px">
+        <p class="plate">Open all year</p>
+        <h2 id="always-title" style="margin-bottom:12px">No event needed: <em>places to go</em></h2>
+        <p class="muted">Free places first. Tap through for opening hours, parking and what to know before you go.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Places to go (scrolls sideways on small screens)"><table>
+          <thead><tr><th scope="col">Where</th><th scope="col">Town</th><th scope="col">Ages</th><th scope="col">From</th></tr></thead>
+          <tbody>{always.map((l) => <tr><th scope="row"><a href={`/activities/${l.id}/`}>{l.data.name}</a></th><td>{l.data.towns.slice(0, 2).map((t) => TOWNS[t].name).join(', ')}</td><td>{ageShort(l.data.ageMin, l.data.ageMax)}</td><td>{priceFact(l.data)?.value ?? 'See listing'}</td></tr>)}</tbody>
+        </table></div>
+      </section>
+    )}
     <section style="padding-bottom:88px">
       <p class="plate">More ideas</p>
       <h2 style="margin-bottom:24px">Guides for <em>any weekend</em></h2>

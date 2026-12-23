@@ -1,0 +1,7 @@
+---
+// One-line link to the weekly picks, shown only while the newest round-up is fresh (or due out this week).
+import { getPosts } from '../lib/listings';
+const latest = (await getPosts()).find((p) => p.data.type === 'whats-on' && /^\d{4}-\d{2}-\d{2}-whats-on$/.test(p.id));
+const fresh = latest && (Date.now() - latest.data.date.getTime()) / 864e5 < 21;
+---
+{fresh && <p class="guide-callout"><a href="/whats-on/this-weekend/">What’s on for kids this weekend: this week’s picks</a></p>}

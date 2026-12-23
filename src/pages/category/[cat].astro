@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import HalfTermLink from '../../components/HalfTermLink.astro';
+import WeekendLink from '../../components/WeekendLink.astro';
 import Base from '../../layouts/Base.astro';
 import ListingCard from '../../components/ListingCard.astro';
 import Filters from '../../components/Filters.astro';
@@ -48,6 +49,7 @@ const townLinks = (Object.keys(TOWNS) as TownKey[]).filter((t) => byTown(items, 
         {topGuide && <p class="guide-callout">Our guide: <a href={`/whats-on/${topGuide.id}/`}>{topGuide.data.title}</a></p>}
         {mainCombo && <p class="guide-callout">Our guide: <a href={`/towns/${mainCombo.data.town}/${cat}/`}>{c.search} in {TOWNS[mainCombo.data.town].name}, compared</a></p>}
         {cat === 'holiday-camps' && <HalfTermLink />}
+        {(cat === 'days-out' || cat === 'play-parties') && <WeekendLink />}
       </div>
     </header>
     {townLinks.length > 0 && (

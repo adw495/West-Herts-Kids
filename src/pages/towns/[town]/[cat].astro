@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import { SITE } from '../../../site.config';
 import HalfTermLink from '../../../components/HalfTermLink.astro';
+import WeekendLink from '../../../components/WeekendLink.astro';
 // Town x category landing pages, e.g. /towns/rickmansworth/swimming/. Only generated with enough listings.
 import Base from '../../../layouts/Base.astro';
 import ListingCard from '../../../components/ListingCard.astro';
@@ -58,6 +59,7 @@ const nearbyTowns = [...new Set(nearby.flatMap((l) => l.data.towns.filter((x) =>
         {combo && <p class="answer-box" role="note">{combo.data.answer}</p>}
         {combo && <p class="small muted" style="margin-top:12px">Updated {formatDate(combo.data.updated)}. <a href="#guide">Read the full guide</a></p>}
         {cat === 'holiday-camps' && <HalfTermLink />}
+        {(cat === 'days-out' || cat === 'play-parties') && <WeekendLink />}
       </div>
     </header>
     <h2 class="sr-only">Listings</h2>
