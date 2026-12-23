@@ -3,6 +3,7 @@ title: "Things to do with toddlers in Watford & West Herts (2026)"
 description: "Toddler classes, soft play mornings, free library rhyme times, parks, farms and toddler cinema around Watford, Rickmansworth, Croxley Green, Abbots Langley and Bushey."
 answer: "Free: library Baby Rhyme Time and Storytime, plus Cassiobury Park playgrounds. Indoors: Ninja Toddlers £6.95 (ages 1–4), Flip Out Stay & Play £7.95 (term-time Fridays), Big Shorts at Vue Watford from £3.99. Langleybury Children's Farm: £6.25 per person over 1."
 date: 2026-10-07
+updated: 2026-12-23
 type: guide
 towns: [watford, rickmansworth, croxley-green, chorleywood, abbots-langley, kings-langley, bushey, south-oxhey]
 categories: [baby-toddler, play-parties, days-out, outdoor-nature]
@@ -32,7 +33,6 @@ Toddlers need somewhere to burn off energy, and West Herts has plenty of it: mus
 - **Little Kickers**, William Penn Leisure Centre, Rickmansworth. Pre-school football with Little Kicks (18 months to 2½), Junior Kickers (2½ to 3½) and Mighty Kickers (3½ to 5). You can ask for one free trial session, subject to availability. [Details](https://www.littlekickers.co.uk/en-gb/locations/harrow-pinner-watford-rickmansworth/) · [Our listing](/activities/little-kickers-watford-rickmansworth/)
 - **Rugbytots**, Watford, Bushey and Croxley Green. Rugby-based play sessions for ages 2 to 7. Use the class finder for local venues and times. [Details](https://www.rugbytots.co.uk/Class/Find) · [Our listing](/activities/rugbytots-watford-bushey-croxley/)
 - **Water Babies**, Meadow Wood School pool, Coldharbour Lane, Bushey. 30-minute swimming lessons grouped by age, including toddler (1–2), 2–3 and 3–4 classes. Times and prices show up when you search with your child's date of birth. [Details](https://www.waterbabies.co.uk/baby-swimming/hertfordshire/meadow-wood-school-pool/) · [Our listing](/activities/water-babies-bushey-meadow-wood/)
-- **Baby Sensory**, Rickmansworth and Bushey. For younger siblings: classes for babies from birth to 13 months, plus Hello Baby for 0 to 3 months. Book through the site to see venues and times. [Details](https://www.babysensory.com/north-harrow/) · [Our listing](/activities/baby-sensory-rickmansworth/)
 
 ## Play sessions
 
