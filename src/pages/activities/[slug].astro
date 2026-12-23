@@ -105,7 +105,7 @@ const townCount = (t: keyof typeof TOWNS) => byTown(all, t).length;
   <section class="lhead">
     <div class="container">
       <div>
-        <p class="eyebrow">{isFeaturedNow(listing) && <span style="color:var(--brick)">Featured · </span>}{d.categories.map((c) => CATEGORIES[c].name).join(' · ')} — {d.towns.map((t) => TOWNS[t].name).join(', ')}</p>
+        <p class="eyebrow">{isFeaturedNow(listing) && <span style="color:var(--brick)">Ad · Featured listing · </span>}{d.categories.map((c) => CATEGORIES[c].name).join(' · ')} — {d.towns.map((t) => TOWNS[t].name).join(', ')}</p>
         <h1>{d.name}</h1>
         <p class="lead">{d.summary}</p>
         <dl class="keyfacts" aria-label="Key facts">
@@ -115,8 +115,8 @@ const townCount = (t: keyof typeof TOWNS) => byTown(all, t).length;
           <div><dt>SEND</dt><dd><span class="fig">{d.send === 'yes' ? 'Yes' : d.send === 'no' ? 'Not stated' : 'Ask'}</span><span class="fsub">{d.send === 'yes' ? 'Dedicated support' : 'Check with the provider'}</span></dd></div>
         </dl>
         <div class="btn-row">
-          {d.bookingUrl && <a class="btn brick" href={d.bookingUrl} rel="nofollow noopener" target="_blank">Book now <span aria-hidden="true">↗</span></a>}
-          {d.website && <a class="btn" href={d.website} rel="noopener" target="_blank">Visit their website <span aria-hidden="true">↗</span></a>}
+          {d.bookingUrl && <a class="btn brick" href={d.bookingUrl} rel={isFeaturedNow(listing) ? 'sponsored noopener' : 'nofollow noopener'} target="_blank">Book now <span aria-hidden="true">↗</span></a>}
+          {d.website && <a class="btn" href={d.website} rel={isFeaturedNow(listing) ? 'sponsored noopener' : 'noopener'} target="_blank">Visit their website <span aria-hidden="true">↗</span></a>}
           {osmQuery && <a class="btn ghost" href={`https://www.openstreetmap.org/search?query=${encodeURIComponent(osmQuery)}`} rel="noopener" target="_blank">Find on a map</a>}
           {domain && <span class="ldomain">{domain}</span>}
         </div>
@@ -215,7 +215,7 @@ const townCount = (t: keyof typeof TOWNS) => byTown(all, t).length;
             <div><dt>SEND</dt><dd>{d.send === 'yes' ? 'Yes' : d.send === 'no' ? 'Not stated' : 'Not stated: ask the provider'}</dd></div>
           </dl>
           <div class="perf" aria-hidden="true"><span></span><span></span></div>
-          {d.website && <a class="btn" href={d.website} rel="noopener" target="_blank">Visit their website <span aria-hidden="true">↗</span></a>}
+          {d.website && <a class="btn" href={d.website} rel={isFeaturedNow(listing) ? 'sponsored noopener' : 'noopener'} target="_blank">Visit their website <span aria-hidden="true">↗</span></a>}
           {d.verified && <Stamp date={d.verified} size={112} tilt={-8} class="stamp-lg" />}
         </div>
 
