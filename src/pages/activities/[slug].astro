@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import ListingCard from '../../components/ListingCard.astro';
 import CategoryIcon from '../../components/CategoryIcon.astro';
 import Stamp from '../../components/Stamp.astro';
+import ShareRow from '../../components/ShareRow.astro';
 import Wave from '../../components/art/Wave.astro';
 import SendIcon from '../../components/art/SendIcon.astro';
 import { render } from 'astro:content';
@@ -190,6 +191,8 @@ const townCount = (t: keyof typeof TOWNS) => byTown(all, t).length;
             </div>
           </div>
         )}
+
+        <ShareRow title={`${d.name}, ${TOWNS[mainTown].name}`} />
 
         {posts.length > 0 && (
           <div class="where">

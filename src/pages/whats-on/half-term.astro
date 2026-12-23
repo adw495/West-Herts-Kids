@@ -5,6 +5,7 @@
 // the small script below hides a half term that has ended in between deploys.
 import Base from '../../layouts/Base.astro';
 import CompareTable from '../../components/CompareTable.astro';
+import ShareRow from '../../components/ShareRow.astro';
 import { getListings, getPosts, byCategory, faqLd, breadcrumbLd, ukDateTime, formatDate } from '../../lib/listings';
 import { HOLIDAYS, TERM_DATES_SOURCE, SEASONAL_GUIDES } from '../../data/term-dates';
 import { HALF_TERM_GUIDES } from '../../data/half-term-guides';
@@ -168,6 +169,7 @@ const ld = [
       })();
     </script>
 
+    <ShareRow title="Half term in Watford: camps, shows and days out" label="Sharing the childcare? Send this on" />
     {faq.length > 0 && (
       <section class="faq" aria-labelledby="faq-title" style="margin:48px 0 96px">
         <h2 id="faq-title">Questions parents ask</h2>

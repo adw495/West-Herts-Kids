@@ -6,6 +6,7 @@ import NewsletterForm from '../../components/NewsletterForm.astro';
 import Postmark from '../../components/art/Postmark.astro';
 import CompareTable from '../../components/CompareTable.astro';
 import RelatedGuides from '../../components/RelatedGuides.astro';
+import ShareRow from '../../components/ShareRow.astro';
 import { render } from 'astro:content';
 import { getPosts, getListings, formatDate, faqLd, breadcrumbLd, eventsLd, type Post } from '../../lib/listings';
 import { nextHoliday, HOLIDAYS, SEASONAL_GUIDES } from '../../data/term-dates';
@@ -78,6 +79,7 @@ const nextBreak = HOLIDAYS.find((h) => h.end >= today);
           {faq.map((x) => (<details><summary>{x.q}</summary><p>{x.a}</p></details>))}
         </section>
       )}
+      <ShareRow title={post.data.title} path={canonical ?? Astro.url.pathname} />
       {!isWeekly && <RelatedGuides cat={post.data.categories[0]} exclude={post.id} heading="More guides" n={4} />}
       <p class="follow-note">Like this? Get weekend picks and new guides free by email below.</p>
     </article>
