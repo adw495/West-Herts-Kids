@@ -1,6 +1,6 @@
 # Verification queue
 
-Last worked through: **14 Dec 2026**. Everything below was checked against providers' own websites or official class finders.
+Last worked through: **21 Dec 2026**. Everything below was checked against providers' own websites or official class finders.
 
 ## Flagged
 
@@ -8,6 +8,29 @@ Last worked through: **14 Dec 2026**. Everything below was checked against provi
 | Listing | What's open | Source to check |
 |---|---|---|
 | water-babies-bushey-meadow-wood | **Needs the owner's eyes (unconfirmed three times).** Swimvincibles (4+) text on the pool page is still template copy; whether it runs here is only in the JS class finder, which asks for a child's date of birth (the weekly check won't enter one) | waterbabies.co.uk class finder (Meadow Wood School pool) |
+
+## Done on 21 Dec 2026 (weekly check)
+
+Five listings were due on their own schedule; four more holiday-camp listings were re-checked as the Christmas holidays started. Read in Papa's Windows Chrome where sites block automated checks.
+
+| Listing | Outcome |
+|---|---|
+| lets-play-watford-woodside | **Updated:** Christmas Fun Days 21–23 Dec |
+| jigsaw-arts-watford | **Updated:** Christmas camp 21 Dec, Youth Theatre 13–18, spring term dates, £324 Main School fee |
+| mother-nature-science-camps-rickmansworth | **Updated:** February day price £100; booking link fixed |
+| rickmansworth-gymnastics-club | **Updated:** Play Gym times and Christmas prices |
+| watford-leisure-centre-central | **Partly checked:** Christmas hours added; swim timetable is inside the booking widget and wasn't re-read (verified date left at 10 Nov) |
+| Bury Lake Young Mariners, Watford Gymnastics Club, Code Ninjas Watford | **Confirmed** unchanged |
+| rise-studios-rickmansworth | **Not refreshed:** trial £7.50 confirmed and no holiday workshops listed, but the class timetable wasn't re-read |
+| CK Theatre School (Chorleywood), Growth Development Elite (Watford) | **Published** (new) |
+
+## New leads (21 Dec 2026)
+
+- **KliKs Dance Academy** (studios in South Oxhey, Garston and Bushey; 07950 680670): only third-party listings found; look for its own site or booking page before listing. Would fill South Oxhey dance.
+- **Mini Athletics Watford** (Sundays at South Oxhey Leisure Centre; also One YMCA Woodlands, Abbots Langley): seen on Happity; the official class finder (miniathletics.com/find-a-class) needs a location search, so check by hand.
+- **LD Dance Co** (Kings Langley Scout Hut, The Drift, WD4 9HT; ages 3–16): only Happity and the parish directory; no own site found. Would fill Kings Langley dance.
+- **Livelykicks** also runs a class at St Paul's CofE Primary, WD4 8RJ (Kings Langley side); check whether it's open to non-pupils and add to the existing listing.
+- Dropped: Karate-do Shotokai Bushey (17+ only); Celtic Hearts (only a school after-school club now); SB Gymnastics (school clubs).
 
 ## Done on 14 Dec 2026 (weekly check)
 

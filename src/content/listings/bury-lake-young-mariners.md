@@ -27,7 +27,7 @@ venue:
 website: https://blym.org.uk/
 bookingUrl: https://blym.org.uk/courses/rya-youth-sailing-courses-9-16-years-old
 source: provider website (home, courses, general sailing FAQ and finding us pages)
-verified: '2026-10-12'
+verified: '2026-12-21'
 checkEvery: 60
 claimed: false
 visit:
@@ -53,6 +53,6 @@ photo:
 
 Bury Lake Young Mariners is an award-winning youth sailing charity at the **Rickmansworth Aquadrome**, run entirely by volunteers. All its sailing and powerboat courses are RYA-certified.
 
-Children aged **7–9** can try **Junior Days**: short "Messing About in Boats" sessions and a two-day "Oppie Adventures" introduction. From **age 9** (a firm minimum), the **RYA Youth Sailing Courses** run as week-long courses in the school holidays, working through Start Sailing Stages 1 to 4. Autumn half-term courses are bookable on the club's website.
+Children aged **7–9** can try **Junior Days**: short "Messing About in Boats" sessions and a two-day "Oppie Adventures" introduction. From **age 9** (a firm minimum), the **RYA Youth Sailing Courses** run as week-long courses in the school holidays, working through Start Sailing Stages 1 to 4. Course dates are on the club's website; contact the club (01923 772015) if none are listed.
 
 Once children can sail on their own (RYA Stage 2 or above), they can join supervised **General Sailing** on Saturdays and **Splash Club** on Wednesday evenings in summer, with boat, buoyancy aid and safety cover included. Under-12s need a parent or responsible adult on site. After an RYA course, you get three months' free temporary membership. The club is card-only.

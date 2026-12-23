@@ -10,27 +10,17 @@ schedule:
 - day: mon
   start: '09:00'
   end: '16:00'
-  note: October half term, 26 Oct 2026 (8am–5pm with extended hours)
+  note: Christmas Fun Day, 21 Dec 2026 (8am–5pm with extended hours)
   price: £29.50
 - day: tue
   start: '09:00'
   end: '16:00'
-  note: October half term, 27 Oct 2026 (8am–5pm with extended hours)
+  note: Christmas Fun Day, 22 Dec 2026 (8am–5pm with extended hours)
   price: £29.50
 - day: wed
   start: '09:00'
   end: '16:00'
-  note: October half term, 28 Oct 2026 (8am–5pm with extended hours)
-  price: £29.50
-- day: thu
-  start: '09:00'
-  end: '16:00'
-  note: October half term, 29 Oct 2026 (8am–5pm with extended hours)
-  price: £29.50
-- day: fri
-  start: '09:00'
-  end: '16:00'
-  note: October half term, 30 Oct 2026 (8am–5pm with extended hours)
+  note: Christmas Fun Day, 23 Dec 2026 (8am–5pm with extended hours)
   price: £29.50
 priceFrom: 29.50
 priceUnit: day
@@ -45,12 +35,13 @@ email: info@lets-play.org.uk
 phone: 01344 508008
 website: https://www.lets-play.org.uk/locations/watford-woodside-leisure-centre/
 source: provider website (location page and FAQs)
-verified: '2026-10-19'
-checkEvery: 60
+verified: '2026-12-21'
+lastChanged: '2026-12-21'
+checkEvery: 30
 claimed: false
 draft: false
 ---
 
-Let's Play runs school-holiday Fun Days at Watford Woodside Leisure Centre for children from **age 5 (Year 1) to 12**. A standard day is 9am to 4pm for £29.50, and there's a half-day option for £12.50.
+Let's Play runs school-holiday Fun Days at Watford Woodside Leisure Centre for children from **age 5 (Year 1) to 12**. A standard day is 9am to 4pm for £29.50, and there's a half-day option for £12.50 (9am–12pm or 1–4pm). The Christmas Fun Days run from **Monday 21 to Wednesday 23 December 2026**; no February half-term dates were listed when we checked on 21 December.
 
 Early drop-off from 8am and late pick-up until 5pm cost £3.50 each, and siblings get 10% off. Let's Play is Ofsted registered and takes card payments, Tax-Free Childcare and childcare vouchers.

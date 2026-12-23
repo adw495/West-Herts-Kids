@@ -78,6 +78,7 @@ priceUnit: session
 priceNote: 'Family or public swim: junior £4.60, adult £7.60. Family swim with inflatable £8.25 per person. Children''s swimming lessons (e.g. Stage 1, Adult & Child) £48.96 a month by Direct Debit, priced on a 50-week course; joining fees apply.'
 visit:
   hours: Mon–Fri 6am–10pm; Sat–Sun 8am–6pm (centre hours)
+  notes: 'Christmas 2026: closed 24–26 Dec and 1 Jan; 27–28 Dec 8am–6pm, 29–30 Dec 8am–7pm, 31 Dec 6.30am–3pm'
   source: https://www.everyoneactive.com/centre/watford-leisure-centre-central/
 ---
 

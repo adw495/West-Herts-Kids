@@ -32,19 +32,20 @@ schedule:
   end: '15:30'
   note: February half term; Easter week A
   price: £110
-priceFrom: 110
+priceFrom: 100
 priceUnit: day
-priceNote: £110 a single day or £345 for a full week (February half term and both Easter weeks). Early drop-off from 8.30am and late pick-up until 4pm, £5 each per day.
+priceNote: February half term £100 a single day or £345 for the week; Easter weeks £110 a single day or £345 a week. Early drop-off from 8.30am and late pick-up until 4pm, £5 each per day.
 venue:
   name: Merchant Taylors' Prep School
   address: Moor Farm Bungalow, Sandy Lodge Road, Moor Park, Rickmansworth
   postcode: WD3 1LW
 phone: 020 8863 8832
 website: https://mother-nature-science-camp.classforkids.io/camps
-bookingUrl: https://mother-nature-science-camp.classforkids.io/camp/201
+bookingUrl: https://mother-nature-science-camp.classforkids.io/camp/243
 source: provider's ClassForKids camp pages (https://mother-nature-science-camp.classforkids.io/camp/201 and /camp/228, checked 2 Nov 2026)
-verified: '2026-11-02'
-checkEvery: 60
+verified: '2026-12-21'
+lastChanged: '2026-12-21'
+checkEvery: 30
 claimed: false
 ---
 
@@ -52,4 +53,4 @@ Mother Nature Science Camps runs **science activity holiday camps for ages 5 to 
 
 Camps run **9am to 3.30pm**, with early drop-off from 8.30am and late pick-up until 4pm (£5 each per day). The Rickmansworth dates so far are **February half term, Monday 15 to Friday 19 February 2027**, and two four-day Easter weeks: **Tuesday 30 March to Friday 2 April** and **Monday 5 to Thursday 8 April 2027**.
 
-A single day costs **£110** and a full week **£345**. There were no Christmas dates at this venue when we checked; its Christmas camps are in London.
+In February a single day costs **£100** (£110 at Easter) and a full week **£345**. There were no Christmas dates at this venue when we checked; its Christmas camps are in London.
