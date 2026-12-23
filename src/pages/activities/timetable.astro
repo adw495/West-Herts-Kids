@@ -1,0 +1,138 @@
+---
+// Every session we have a day and start time for, on one page, sorted by day and time.
+// Built from the listings' own schedule data, so it updates itself whenever a listing is re-checked.
+import Base from '../../layouts/Base.astro';
+import { getListings, ageLabel, breadcrumbLd, faqLd } from '../../lib/listings';
+import { TOWNS, CATEGORIES, type TownKey, type CategoryKey } from '../../data/taxonomy';
+
+const DAYS = [['mon', 'Monday'], ['tue', 'Tuesday'], ['wed', 'Wednesday'], ['thu', 'Thursday'], ['fri', 'Friday'], ['sat', 'Saturday'], ['sun', 'Sunday']] as const;
+const listings = await getListings();
+const t12 = (t: string) => { const [h, m] = t.split(':').map(Number); return `${h % 12 || 12}${m ? ':' + String(m).padStart(2, '0') : ''}${h < 12 ? 'am' : 'pm'}`; };
+const part = (t: string) => { const h = Number(t.split(':')[0]); return h < 12 ? 'morning' : h < 15 ? 'afternoon' : 'after-school'; };
+// Weekly classes only: dated holiday camps have their own page (/whats-on/half-term/), and opening hours aren't a class.
+const ONE_OFF = /\bcamp|half term|holiday|christmas|easter|\b20\d\d\b|\bhours\b/i;
+const weekly = (l: (typeof listings)[number], s: { start?: string; note?: string }) =>
+  Boolean(s.start) && l.data.season.some((x) => x !== 'holidays') && !ONE_OFF.test(s.note ?? '');
+// Where a session's own note gives ages ("ages 4–6", "4–18 months"), filter on those instead of the provider's whole range.
+function ages(note: string | undefined, min: number, max: number): [number, number] {
+  if (!note || !/\bages?\b|month|years?\b/i.test(note)) return [min, max];
+  const out: number[] = [];
+  const num = (x: string) => Number(x.replace('½', '.5'));
+  for (const m of note.replace(/(?<!Early )\bYears? \d+\s*(?:[–-]|to)\s*\d+/gi, '').matchAll( // school years aren't ages
+    /(?<![\d:.£])(\d{1,2}½?)\s*(months?|years?)?\s*[–-]\s*(\d{1,2}½?)(?![\d:.]|\s*(?:am|pm))\s*(months?|m\b)?/gi)) {
+    const months = Boolean(m[4]);
+    const a = num(m[1]) / (months && !/year/i.test(m[2] ?? '') || /month/i.test(m[2] ?? '') ? 12 : 1), b = num(m[3]) / (months ? 12 : 1);
+    if (b >= a && b <= 18) out.push(a, b);
+  }
+  if (!out.length) return [min, max];
+  return [Math.floor(Math.min(...out)), /\d\+/.test(note) ? 18 : Math.max(...out)];
+}
+const rows = listings.flatMap((l) => l.data.schedule.filter((s) => weekly(l, s)).map((s) => ({ l, s, start: s.start! })));
+const byDay = DAYS.map(([k, name]) => ({
+  k, name,
+  rows: rows.filter((r) => r.s.day === k).sort((a, b) => a.start.localeCompare(b.start) || a.l.data.name.localeCompare(b.l.data.name, 'en-GB')),
+})).filter((d) => d.rows.length);
+const providers = new Set(rows.map((r) => r.l.id)).size;
+const towns = (Object.keys(TOWNS) as TownKey[]).filter((t) => rows.some((r) => r.l.data.towns.includes(t)));
+const cats = (Object.keys(CATEGORIES) as CategoryKey[]).filter((c) => rows.some((r) => r.l.data.categories.includes(c)));
+const uniq = (day: string) => new Set(rows.filter((r) => r.s.day === day).map((r) => r.l.id)).size;
+const weekendN = new Set(rows.filter((r) => ['sat', 'sun'].includes(r.s.day)).map((r) => r.l.id)).size;
+const tinyN = new Set(rows.filter((r) => r.l.data.categories.includes('baby-toddler') && !['sat', 'sun'].includes(r.s.day)).map((r) => r.l.id)).size;
+const busiest = [...byDay].sort((a, b) => uniq(b.k) - uniq(a.k))[0];
+const qa = [
+  { q: 'Which kids’ classes run at the weekend around Watford?', a: `${weekendN} of the providers we list have Saturday or Sunday sessions with published times. Pick Saturday or Sunday above to see them in time order, then open a listing for ages, prices and how to book.` },
+  { q: 'Are there weekday classes for babies and toddlers?', a: `Yes. ${tinyN} baby and toddler providers on this page publish weekday times. Choose “Baby & toddler” in the activity filter to see only those.` },
+  { q: 'Do these classes run in the school holidays?', a: 'Many stop for half term and the longer school holidays, and some swap to holiday camps. These are the regular weekly times, so check with the provider before you go in a holiday week. Camps are on our half term page.' },
+];
+const title = 'Kids’ classes by day: Watford & West Herts timetable';
+const description = `What’s on after school, on Saturday mornings and in the week for toddlers: ${rows.length} class times from ${providers} local providers, by day, town and age.`;
+---
+<Base title={title} description={description} jsonLd={[breadcrumbLd([['Home', '/'], ['All activities', '/activities/'], ['Timetable', '/activities/timetable/']]), faqLd(qa)]}>
+  <div class="container">
+    <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/">Home</a></li><li aria-hidden="true">/</li><li><a href="/activities/">All activities</a></li><li aria-hidden="true">/</li><li aria-current="page">Timetable</li></ol>
+    <header class="page-head">
+      <p class="plate">The week at a glance</p>
+      <h1>Kids’ classes, <em>day by day</em></h1>
+      <p class="lead">Free on a Tuesday? Pick a day, a town and an age to see what’s running and when. {rows.length} class times from {providers} local providers, taken from their own websites.</p>
+      <p class="answer-box" role="note">{busiest.name} is the busiest day, with {uniq(busiest.k)} providers running classes. {weekendN} have Saturday or Sunday sessions. Providers that don’t publish exact times aren’t shown here, so see <a href="/activities/">all activities</a> for the full list.</p>
+    </header>
+    <form class="filters" id="tt-filters" role="search" onsubmit="return false">
+      <div class="field"><label for="t-day">Day</label><select class="select" id="t-day" name="day"><option value="">Any day</option>{byDay.map((d) => <option value={d.k}>{d.name}</option>)}</select></div>
+      <div class="field"><label for="t-part">Time</label><select class="select" id="t-part" name="time"><option value="">Any time</option><option value="morning">Morning</option><option value="afternoon">12 to 3pm</option><option value="after-school">After 3pm</option></select></div>
+      <div class="field"><label for="t-town">Town</label><select class="select" id="t-town" name="town"><option value="">Any town</option>{towns.map((t) => <option value={t}>{TOWNS[t].name}</option>)}</select></div>
+      <div class="field"><label for="t-age">Child’s age</label><select class="select" id="t-age" name="age"><option value="">Any age</option><option value="0">Under 1</option>{Array.from({ length: 16 }, (_, i) => i + 1).map((n) => <option value={String(n)}>{n}</option>)}</select></div>
+      <div class="field"><label for="t-cat">Activity</label><select class="select" id="t-cat" name="cat"><option value="">All activities</option>{cats.map((c) => <option value={c}>{CATEGORIES[c].name}</option>)}</select></div>
+    </form>
+    <p class="result-count" id="tt-count" aria-live="polite"></p>
+    {byDay.map((d) => (
+      <section class="tt-day" data-day={d.k} aria-labelledby={`tt-${d.k}`}>
+        <h2 id={`tt-${d.k}`}>{d.name}</h2>
+        <ul class="tt">
+          {d.rows.map(({ l, s, start }) => (
+            <li data-part={part(start)} data-towns={l.data.towns.join(' ')} data-cats={l.data.categories.join(' ')} data-min={ages(s.note, Math.floor(l.data.ageMin), l.data.ageMax)[0]} data-max={ages(s.note, Math.floor(l.data.ageMin), l.data.ageMax)[1]}>
+              <span class="tt-time">{t12(start)}{s.end && <small>to {t12(s.end)}</small>}</span>
+              <span class="tt-what"><a href={`/activities/${l.id}/`}>{l.data.name}</a>{s.note && <span>{s.note}</span>}<small>{ageLabel(l.data.ageMin, l.data.ageMax)} · {l.data.towns.slice(0, 3).map((t) => TOWNS[t].name).join(', ')}{s.price && ` · ${s.price}`}</small></span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <p class="empty" id="tt-empty" hidden>Nothing with published times matches that. Try another day or town, or <a href="/activities/">search all activities</a>.</p>
+    <p class="small muted" style="margin-top:24px">The small print shows the provider’s whole age range, so a single class may be narrower. Classes can pause in the holidays or fill up, so check with the provider before you go.</p>
+    <section class="faq" aria-labelledby="tt-faq"><h2 id="tt-faq">Questions parents ask</h2>{qa.map((x) => <details><summary>{x.q}</summary><p>{x.a}</p></details>)}</section>
+    <p>Looking for school holiday cover? See the <a href="/whats-on/half-term/">half term page</a> and <a href="/category/holiday-camps/">holiday camps</a>.</p>
+    <p>More for the little ones: our <a href="/whats-on/baby-toddler-groups-watford/">baby and toddler group timetable</a> covers church groups and Family Centre sessions too.</p>
+    <div style="height:96px"></div>
+  </div>
+</Base>
+<style>
+  .tt-day { margin-top: 36px; }
+  .tt-day h2 { font-size: 1.9rem; }
+  .tt { list-style: none; margin: 8px 0 0; padding: 0; border-top: 1.5px solid var(--ink); }
+  .tt li { display: grid; grid-template-columns: 104px 1fr; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .tt li[hidden], .tt-day[hidden] { display: none; }
+  .tt-time { font-family: var(--display); font-weight: 600; font-size: 18px; line-height: 1.3; }
+  .tt-time small { display: block; font-family: var(--body); font-weight: 400; font-size: 13.5px; color: var(--ink-3); }
+  .tt-what a { font-weight: 600; }
+  .tt-what span, .tt-what small { display: block; }
+  .tt-what small { font-size: 14px; color: var(--ink-3); margin-top: 2px; }
+</style>
+<script>
+  const form = document.getElementById('tt-filters') as HTMLFormElement | null;
+  const days = Array.from(document.querySelectorAll<HTMLElement>('.tt-day'));
+  const count = document.getElementById('tt-count');
+  const empty = document.getElementById('tt-empty');
+  function apply() {
+    if (!form) return;
+    const f = new FormData(form);
+    const get = (k: string) => String(f.get(k) ?? '');
+    const [day, time, town, age, cat] = ['day', 'time', 'town', 'age', 'cat'].map(get);
+    let shown = 0;
+    for (const s of days) {
+      let n = 0;
+      for (const li of s.querySelectorAll<HTMLElement>('li')) {
+        const d = li.dataset;
+        const ok = (!day || s.dataset.day === day) && (!time || d.part === time)
+          && (!town || (d.towns ?? '').split(' ').includes(town)) && (!cat || (d.cats ?? '').split(' ').includes(cat))
+          && (!age || (Number(d.min) <= Number(age) && Number(d.max) >= Number(age)));
+        li.hidden = !ok;
+        if (ok) n++;
+      }
+      s.hidden = n === 0;
+      shown += n;
+    }
+    if (count) count.textContent = `${shown} class ${shown === 1 ? 'time' : 'times'}`;
+    if (empty) empty.hidden = shown !== 0;
+    const p = new URLSearchParams();
+    for (const [k, v] of f.entries()) if (v) p.set(k, String(v));
+    history.replaceState(null, '', p.toString() ? `?${p}` : location.pathname);
+  }
+  if (form) {
+    for (const [k, v] of new URLSearchParams(location.search)) {
+      const el = form.elements.namedItem(k);
+      if (el instanceof HTMLSelectElement) el.value = v;
+    }
+    form.addEventListener('input', apply);
+    apply();
+  }
+</script>
