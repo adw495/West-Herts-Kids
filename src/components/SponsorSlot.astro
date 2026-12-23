@@ -1,0 +1,19 @@
+---
+// One small, clearly labelled local ad. Renders nothing at all unless pocket-money mode is on and a sponsor
+// has booked this exact page. Plain HTML: no cookies, no tracking, no third-party code.
+import { SITE } from '../site.config';
+import { SPONSORS, DEMO_SPONSOR } from '../data/sponsors';
+const today = new Date().toISOString().slice(0, 10);
+const demo = process.env.SPONSOR_DEMO === '1';
+const booked = SITE.mode === 'pocket-money'
+  ? SPONSORS.find((s) => s.pages.includes(Astro.url.pathname) && s.start <= today && s.end >= today)
+  : undefined;
+const s = demo ? DEMO_SPONSOR : booked;
+---
+{s && (
+  <aside class="sponsor" aria-label="Advertisement">
+    <p class="sponsor-tag">Ad</p>
+    <p class="sponsor-text"><strong>{s.name}</strong> {s.text}</p>
+    <a class="sponsor-link" href={s.href} rel="sponsored noopener" target="_blank">{s.linkText} <span aria-hidden="true">↗</span></a>
+  </aside>
+)}
