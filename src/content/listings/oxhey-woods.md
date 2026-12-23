@@ -27,6 +27,16 @@ visit:
   buggy: The 1km circular sculpture trail has a firm surface and suits buggies and wheelchairs
   notes: Dogs welcome. Longer trails, footpaths and an orienteering course for more energetic visitors
   source: https://www.threerivers.gov.uk/services/leisure-parks-culture/parks-open-spaces/oxhey-woods ; https://www.parksherts.co.uk/parks/oxhey-woods-local-nature-reserve/
+photo:
+  src: /images/listings/oxhey-woods.webp
+  width: 640
+  height: 427
+  alt: "A narrow footpath through the trees in Oxhey Woods in early spring"
+  credit: "Stephen McKay"
+  creditUrl: https://www.geograph.org.uk/photo/7143077
+  sourceImage: https://s0.geograph.org.uk/geophotos/07/14/30/7143077_87ccea4b.jpg
+  licence: CC BY-SA 2.0
+  taken: "April 2022"
 ---
 
 Oxhey Woods is the **largest Local Nature Reserve in Three Rivers**, almost 100 hectares of woodland, some of it ancient. It's free to visit and open all year.

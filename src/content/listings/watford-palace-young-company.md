@@ -28,6 +28,16 @@ website: https://watfordpalacetheatre.co.uk/take-part/young-company/
 source: provider website
 verified: '2026-09-25'
 claimed: false
+photo:
+  src: /images/listings/watford-palace-young-company.webp
+  width: 640
+  height: 480
+  alt: "The red-brick and stone front of Watford Palace Theatre on Clarendon Road"
+  credit: "Richard Rogerson"
+  creditUrl: https://www.geograph.org.uk/photo/4708798
+  sourceImage: https://s0.geograph.org.uk/geophotos/04/70/87/4708798_1b56dd86.jpg
+  licence: CC BY-SA 2.0
+  taken: "October 2015"
 ---
 
 The Watford Palace Young Company (WPYC) is the theatre's own youth programme for **7–18 year olds**, grouped by age. It includes behind-the-scenes access and an **end-of-term performance** for family and friends.
