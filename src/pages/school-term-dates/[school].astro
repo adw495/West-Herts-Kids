@@ -1,0 +1,127 @@
+---
+// One page per local secondary school: its own holidays, INSET days and how it differs from the county dates.
+// Data and sources: src/data/schools.ts. Independent guide, not a school website, and the page says so.
+import Base from '../../layouts/Base.astro';
+import HalfTermLink from '../../components/HalfTermLink.astro';
+import NewsletterForm from '../../components/NewsletterForm.astro';
+import { SCHOOLS, breaksOf, fmtDay, fmtShort, type School, type Break } from '../../data/schools';
+import { HOLIDAYS } from '../../data/term-dates';
+import { breadcrumbLd, faqLd, formatDate } from '../../lib/listings';
+
+export function getStaticPaths() { return SCHOOLS.map((s) => ({ params: { school: s.slug }, props: { s } })); }
+const { s } = Astro.props as { s: School };
+const today = new Date().toISOString().slice(0, 10);
+const breaks = breaksOf(s);
+const endOf = (b: Break) => b.off?.[1] ?? b.back ?? b.last!;
+const upcoming = breaks.filter((b) => endOf(b) > today);
+const say = (b: Break) => b.off
+  ? `${fmtDay(b.off[0])} to ${fmtDay(b.off[1], true)}${b.back ? `, back on ${fmtDay(b.back)}` : ''}`
+  : `term ends ${fmtDay(b.last!, true)}${b.lastNote ? ` (${b.lastNote})` : ''}${b.back ? `, back on ${fmtDay(b.back, true)}` : ''}`;
+const years = s.years.map((y) => y.label).join(' & ');
+const title = `${s.name.replace(/^Watford Grammar School for (.*)$/, 'Watford Grammar School for $1').replace(/^(Croxley Danes|St Clement Danes) School$/, '$1')} term dates ${years}`;
+const answer = upcoming.slice(0, 3).map((b) => `${b.name}: ${say(b)}.`).join(' ');
+const description = `${s.name} holidays, half terms and INSET days for ${years}, taken from the school’s own dates and compared with Hertfordshire’s.`;
+const inset = s.years.flatMap((y) => y.off.map((o) => ({ ...o, year: y.label }))).filter((o) => (o.to ?? o.on) >= today);
+const insetText = (o: { on: string; to?: string; why: string }) => `${fmtDay(o.on)}${o.to ? ` to ${fmtDay(o.to, true)}` : ` ${o.on.slice(0, 4)}`} (${o.why})`;
+
+// How this school differs from the county's dates, this school year.
+const y0 = s.years[0];
+const county = (id: string) => HOLIDAYS.find((h) => h.id === id)!;
+const diffs: string[] = [];
+const cmpHalf = (mine: [string, string], id: string, label: string) => {
+  const c = county(id);
+  if (mine[0] !== c.start || mine[1] !== c.end) diffs.push(`${label} is ${fmtDay(mine[0])} to ${fmtDay(mine[1])}. The county’s is ${fmtDay(c.start)} to ${fmtDay(c.end)}.`);
+};
+cmpHalf(y0.spring.half, '2027-feb-half-term', 'February half term');
+if (y0.spring.end !== '2027-03-25') diffs.push(`Spring term ends on ${fmtDay(y0.spring.end)}, not ${fmtDay('2027-03-25')}.`);
+if (y0.summer.start !== '2027-04-12') diffs.push(`Students go back after Easter on ${fmtDay(y0.summer.start)}, not ${fmtDay('2027-04-12')}.`);
+cmpHalf(y0.summer.half, '2027-may-half-term', 'May half term');
+if (y0.summer.end !== '2027-07-22') diffs.push(`Summer term ends on ${fmtDay(y0.summer.end)}. The county’s last day is ${fmtDay('2027-07-22')}.`);
+
+const by = (re: RegExp) => upcoming.find((b) => re.test(b.name));
+const faq = [
+  ...[/February/, /Easter/, /Summer/].map((re) => by(re)).filter(Boolean).map((b) => ({
+    q: `When ${/Easter|Summer/.test(b!.name) ? `does ${s.short} break up for ${b!.name.toLowerCase().replace('easter', 'Easter')}` : `is ${b!.name} at ${s.short}`}?`,
+    a: `${b!.off ? `It’s ${say(b!)}` : `Its ${/Easter/.test(b!.name) ? 'spring' : 'summer'} ${say(b!)}`}, according to the school’s published dates.`,
+  })),
+  ...(inset.length ? [{ q: `When are the next INSET days at ${s.short}?`, a: `Coming up: ${inset.slice(0, 5).map(insetText).join('; ')}. Schools can change these during the year.` }] : []),
+];
+const others = SCHOOLS.filter((x) => x.slug !== s.slug);
+const ld = [breadcrumbLd([['Home', '/'], ['Secondary school term dates', '/whats-on/secondary-school-term-dates-watford-rickmansworth/'], [s.name, `/school-term-dates/${s.slug}/`]]), faqLd(faq)];
+---
+<Base title={title} description={description} jsonLd={ld}>
+  <div class="container">
+    <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/">Home</a></li><li aria-hidden="true">/</li><li><a href="/whats-on/secondary-school-term-dates-watford-rickmansworth/">Secondary school term dates</a></li><li aria-hidden="true">/</li><li aria-current="page">{s.short}</li></ol>
+    <article style="padding:16px 0 96px">
+      <p class="kicker" style="margin-top:0">{s.place} · Checked <time datetime={s.checked}>{formatDate(new Date(`${s.checked}T12:00:00Z`))}</time></p>
+      <h1 style="max-width:18em">{s.name} <em>term dates</em> {years}</h1>
+      <p class="answer-box" role="note">{answer}</p>
+      <p class="small muted" style="margin-top:12px">West Herts Kids is an independent local guide, not the school’s website. We took them from <a href={y0.source} rel="noopener">{s.short}</a>. Schools sometimes change INSET days, so check with the school before you book anything.</p>
+      <HalfTermLink />
+
+      {s.years.map((y) => (
+        <section aria-labelledby={`y-${y.label.slice(0, 4)}`} style="margin-top:44px">
+          <h2 id={`y-${y.label.slice(0, 4)}`}>{y.label} holidays</h2>
+          <div class="st-wrap" tabindex="0" role="region" aria-label={`${y.label} holidays`}>
+            <table class="st">
+              <thead><tr><th scope="col">Break</th><th scope="col">Off</th><th scope="col">Back at school</th></tr></thead>
+              <tbody>
+                {breaks.filter((b) => b.year === y.label).map((b) => (
+                  <tr class={endOf(b) <= today ? 'gone' : undefined}>
+                    <th scope="row">{b.name}</th>
+                    <td>{b.off ? `${fmtShort(b.off[0])} – ${fmtShort(b.off[1])}` : <>Last day {fmtShort(b.last!)}{b.lastNote && <span class="st-note">{b.lastNote}</span>}</>}</td>
+                    <td>{b.back ? fmtShort(b.back) : 'Not published yet'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {y.autumn.startNote && <p class="small muted" style="margin-top:10px">{!y.autumn.startTba && <>Autumn {y.label.slice(0, 4)}: all students from {fmtDay(y.autumn.start)}. </>}{y.autumn.startNote}.</p>}
+          <h3 style="margin-top:22px">Extra days off for students</h3>
+          <ul>{y.off.map((o) => <li>{insetText(o)}</li>)}</ul>
+          {y.note && <p>{y.note}</p>}
+        </section>
+      ))}
+      {s.missing && <p class="notice" style="margin-top:24px">{s.missing}</p>}
+
+      <section style="margin-top:44px" aria-labelledby="diff">
+        <h2 id="diff">How it compares with the county</h2>
+        {diffs.length ? <ul>{diffs.map((d) => <li>{d}</li>)}</ul> : <p>From January to July 2027 its holidays match Hertfordshire County Council’s dates.</p>}
+        <p>Got children at a primary too? Community and voluntary-controlled primaries use the <a href="/whats-on/herts-school-term-dates-2026-27/">Hertfordshire County Council term dates</a>, which you can add to your phone’s calendar.</p>
+      </section>
+
+      <section class="faq" aria-labelledby="faq-title" style="margin-top:44px">
+        <h2 id="faq-title">Questions parents ask</h2>
+        {faq.map((x) => (<details><summary>{x.q}</summary><p>{x.a}</p></details>))}
+      </section>
+
+      <section style="margin-top:44px" aria-labelledby="fill">
+        <h2 id="fill">Filling the holidays</h2>
+        <ul>
+          <li><a href="/whats-on/holiday-camps-watford/">Holiday camps compared</a>: prices, hours and ages</li>
+          <li><a href="/whats-on/half-term/">What’s on in half term</a></li>
+          <li><a href="/whats-on/school-holiday-planner/">School holiday planner</a></li>
+        </ul>
+        <aside class="nl-early" aria-label="Newsletter">
+          <p><strong>Free weekly email:</strong> what’s on for kids this weekend, plus new guides. No spam, unsubscribe any time.</p>
+          <NewsletterForm source="article-top" compact />
+        </aside>
+      </section>
+
+      <nav style="margin-top:44px" aria-labelledby="others">
+        <h2 id="others">Other local schools</h2>
+        <div class="pills">{others.map((o) => <a class="chip" href={`/school-term-dates/${o.slug}/`}>{o.short}</a>)}</div>
+        <p style="margin-top:16px"><a href="/whats-on/secondary-school-term-dates-watford-rickmansworth/">Compare all the schools side by side</a></p>
+      </nav>
+    </article>
+  </div>
+</Base>
+<style>
+  .st-wrap { overflow-x: auto; margin-top: 10px; }
+  .st { width: 100%; max-width: 760px; border-collapse: collapse; font-size: 16px; }
+  .st th, .st td { text-align: left; padding: 11px 14px 11px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .st thead th { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--moss); border-bottom: 1.5px solid var(--ink); }
+  .st-note { display: block; font-size: 14px; color: var(--ink-3); }
+  .st .gone { color: var(--ink-3); }
+  .st .gone th { font-weight: 500; }
+</style>
