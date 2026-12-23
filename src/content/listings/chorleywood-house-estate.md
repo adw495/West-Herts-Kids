@@ -27,6 +27,16 @@ visit:
   buggy: There are no surfaced footpaths and some areas get slippery, especially in winter
   notes: Dogs welcome (follow the Countryside Code; cattle graze the meadows). Three Rivers Play Rangers meet by the tennis courts for some holiday sessions
   source: https://www.threerivers.gov.uk/services/leisure-parks-culture/parks-open-spaces/chorleywood-house-estate
+photo:
+  src: /images/listings/chorleywood-house-estate.webp
+  width: 640
+  height: 430
+  alt: "Track between tall conifers on the Chess Valley Walk, Chorleywood House Estate"
+  credit: "N Chadwick"
+  creditUrl: https://www.geograph.org.uk/photo/3419126
+  sourceImage: https://s0.geograph.org.uk/geophotos/03/41/91/3419126_b50a2a0c.jpg
+  licence: CC BY-SA 2.0
+  taken: "April 2013"
 ---
 
 Chorleywood House Estate is a free Local Nature Reserve run by Three Rivers District Council, right off the A404 in Chorleywood. It mixes formal gardens and specimen trees around the old house with meadows and woodland sloping down to the Chess Valley.

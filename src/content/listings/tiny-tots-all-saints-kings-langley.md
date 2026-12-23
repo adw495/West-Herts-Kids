@@ -23,6 +23,16 @@ source: church websites (beneficeoflangelei.org.uk and A Church Near You)
 verified: '2026-10-26'
 checkEvery: 90
 claimed: false
+photo:
+  src: /images/listings/tiny-tots-all-saints-kings-langley.webp
+  width: 640
+  height: 480
+  alt: "All Saints Church in Kings Langley, a flint church with a square tower"
+  credit: "Nigel Cox"
+  creditUrl: https://www.geograph.org.uk/photo/1334130
+  sourceImage: https://s0.geograph.org.uk/geophotos/01/33/41/1334130_d5f5b954.jpg
+  licence: CC BY-SA 2.0
+  taken: "May 2009"
 ---
 
 **Tiny Tots** is the toddler group at All Saints Church in Kings Langley. It runs **every Wednesday in term time, 10am to 11.30am**, in the church, for little ones aged 0–3 and their parents or carers (the parish site describes it as for pre-school children).

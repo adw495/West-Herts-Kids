@@ -45,6 +45,16 @@ source: Hertfordshire County Council library events listing (herts.spydus.co.uk)
 verified: '2026-11-09'
 checkEvery: 60
 claimed: false
+photo:
+  src: /images/listings/baby-rhyme-time-west-herts-libraries.webp
+  width: 640
+  height: 426
+  alt: "Watford Central Library, a red-brick building on Hempstead Road"
+  credit: "Stephen McKay"
+  creditUrl: https://www.geograph.org.uk/photo/4817336
+  sourceImage: https://s0.geograph.org.uk/geophotos/04/81/73/4817336_d9f895ee.jpg
+  licence: CC BY-SA 2.0
+  taken: "January 2016"
 ---
 
 Hertfordshire Libraries run **free Baby Rhyme Time** sessions: half an hour of songs and rhymes for babies and toddlers with a parent or carer, aimed at early language skills and a chance to meet other local families.
