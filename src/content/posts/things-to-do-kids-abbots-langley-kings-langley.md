@@ -4,7 +4,7 @@ seoTitle: "Things to do with kids in Abbots Langley & Kings Langley"
 description: "Leavesden Country Park, the pirate-themed play area at Primrose Hill, zip wires, junior parkrun, libraries, the Harry Potter studio tour and 2026 events in Abbots Langley and Kings Langley."
 answer: "Leavesden Country Park has a play area, café, toilets and Sunday junior parkrun (9am, ages 4–14). Manor House Grounds has a zip wire and tube slide. Primrose Hill in Kings Langley has a pirate-themed toddler unit. Parish car parks are free for 3 hours."
 date: 2026-10-23
-updated: 2026-12-03
+updated: 2026-12-23
 type: guide
 towns: [abbots-langley, kings-langley]
 categories: [days-out, outdoor-nature]
@@ -53,7 +53,7 @@ All of these are on the [Three Rivers play areas page](https://threerivers.gov.u
 ## Days out
 
 - **[Warner Bros. Studio Tour London](/activities/warner-bros-studio-tour-london/)**, Leavesden (WD25 7LR). The Making of Harry Potter. 2026 prices are **£58.50 for adults (16+), £47 for children aged 5 to 15** and **£188 for a family**, and under-4s go free ([tickets](https://www.wbstudiotour.co.uk/tickets/)). **[Dark Arts](https://www.wbstudiotour.co.uk/the-experience/whats-on/dark-arts/)** runs until 8 November 2026, and **Hogwarts in the Snow** from 14 November 2026 to 17 January 2027 ([what's on](https://www.wbstudiotour.co.uk/the-experience/whats-on/hogwarts-in-the-snow/)). Parking is free, and a free shuttle bus runs from Watford Junction ([getting there](https://www.wbstudiotour.co.uk/plan-your-visit/getting-here/)).
-- **[Langleybury Children's Farm](/activities/langleybury-childrens-farm/)**, near Kings Langley. Animals, a nature trail with a new zip wire, and play areas for under-5s and over-5s. Its last open day of 2026 was Saturday 24 October, so check [the farm's website](https://www.langleyburychildrensfarm.org.uk/) for 2027 opening. Entry has been £5.25 per adult and per child ([source](https://www.langleyburychildrensfarm.org.uk/copy-of-book-a-visit)), and every child over 1 needs an e-ticket ([FAQ](https://www.langleyburychildrensfarm.org.uk/faq-s)).
+- **[Langleybury Children's Farm](/activities/langleybury-childrens-farm/)**, near Kings Langley. Animals, a nature trail with a new zip wire, and play areas for under-5s and over-5s. Its last open day of 2026 was Saturday 24 October, so check [the farm's website](https://www.langleyburychildrensfarm.org.uk/) for 2027 opening. Tickets are £6.25 per person ([source](https://www.langleyburychildrensfarm.org.uk/copy-of-about-1)), and every child over 1 needs an e-ticket ([FAQ](https://www.langleyburychildrensfarm.org.uk/faq-s)).
 
 ## Walks
 

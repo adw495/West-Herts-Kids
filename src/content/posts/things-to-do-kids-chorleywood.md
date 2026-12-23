@@ -4,6 +4,7 @@ seoTitle: "Things to do with kids in Chorleywood: parks, walks & clubs"
 description: "Chorleywood House Estate walks, Chorleywood Common, the Swillet play area, the library, nearby parkrun and local clubs for children in Chorleywood, all checked with the council or provider."
 answer: "Chorleywood House Estate has free parking, free tennis courts and three short circular walks (1–1.5km). Chorleywood Common is a nature reserve with seven ponds, and the Swillet play area on Heronsgate Road has toddler and junior play. The library on Lower Road has a toilet and baby change."
 date: 2026-10-23
+updated: 2026-12-23
 type: guide
 towns: [chorleywood]
 categories: [days-out, outdoor-nature]
@@ -19,8 +20,6 @@ faq:
     a: "No. Close by is Rickmansworth parkrun, a free 5k every Saturday at 9am at Rickmansworth Aquadrome. For 4 to 14-year-olds, Leavesden junior parkrun is a free 2k every Sunday at 9am at Leavesden Country Park."
   - q: "Where are the public toilets in Chorleywood?"
     a: "Chorleywood Library on Lower Road is part of the Three Rivers community toilet scheme, with a disabled toilet and baby change. It's open Monday and Thursday 9.30am to 6pm, Wednesday and Friday 2pm to 6pm, and Saturday 9.30am to 2pm."
-events:
-  - { name: "Spooky Trail on Chorleywood Common", start: "2026-10-29T10:00", end: "2026-10-30", venue: "Chorleywood Common (near Cafe on the Common)", town: "Chorleywood", postcode: "WD3 5SG", url: "https://www.chorleywood-pc.gov.uk/council_events/scary-skeleton-trail-29-october-10am/", price: 3.5, description: "A woodland trail with hidden clues, in timed slots on the hour from 10am to 2pm. Children must be with an adult." }
 ---
 
 Chorleywood is at its best outdoors: a council-run estate with short family walks down to the river Chess, a large common that's a nature reserve, and a well-equipped play area. We've checked everything below on the council's or provider's own website.
@@ -41,9 +40,9 @@ Chorleywood is at its best outdoors: a council-run estate with short family walk
 
 There's no parkrun in Chorleywood itself. Close by is **Rickmansworth parkrun**, a free timed 5k every Saturday at 9am at [Rickmansworth Aquadrome](/activities/rickmansworth-aquadrome/) ([details](https://www.parkrun.org.uk/rickmansworth/)). For 4 to 14-year-olds, **Leavesden junior parkrun** is a free 2k every Sunday at 9am at Leavesden Country Park ([details](https://www.parkrun.org.uk/leavesden-juniors/)).
 
-## Events in 2026
+## Events
 
-- **Spooky Trail**, Chorleywood Common. Thursday 29 and Friday 30 October 2026, with timed slots on the hour from 10am to 2pm ([all slots](https://www.chorleywood-pc.gov.uk/council_events/)), starting near the Cafe on the Common. £3.50 per child plus a £1 admin fee; adults don't need a ticket, but children must be with an adult. It's buggy-friendly but can be muddy. [Details](https://www.chorleywood-pc.gov.uk/council_events/scary-skeleton-trail-29-october-10am/)
+- **Chorleywood Parish Council** lists local events through the year. In October 2026 they included a children's Spooky Trail on the Common. [What's coming up](https://www.chorleywood-pc.gov.uk/council_events/)
 - More half-term and Christmas ideas nearby are in our [half term page](/whats-on/half-term/) and [Christmas 2026 guide](/whats-on/christmas-2026-west-herts/).
 
 ## Clubs and classes in Chorleywood

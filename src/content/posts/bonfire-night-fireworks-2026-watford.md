@@ -24,7 +24,7 @@ events:
   - { name: "Cassiobury Park Fireworks", start: "2026-11-07T18:00", end: "2026-11-07T20:00", venue: "Cassiobury Park", town: "Watford", url: "https://www.watford.gov.uk/news/article/1054/hertfordshire-s-largest-free-fireworks-display-returns-to-cassiobury-park", price: 0, description: "Hertfordshire's largest free fireworks display: entertainment from 6pm, fireworks from 7.30pm." }
   - { name: "Abbots Langley Fireworks Display", start: "2026-11-06", venue: "Manor House Playing Fields", town: "Abbots Langley", postcode: "WD5 0DD", url: "https://www.abbotslangley-pc.gov.uk/council_events/abbots-langley-fireworks-display/", description: "Watford Lions Club's fireworks set to music, with hot food and children's amusements." }
   - { name: "Watford Legends Fireworks Night", start: "2026-11-01T15:00", end: "2026-11-01T20:00", venue: "Metropolitan Bushey", street: "Aldenham Road", town: "Bushey", postcode: "WD23 2TR", url: "https://www.metropolitanbushey.co.uk/events/fireworks-night-2026/", price: 7.5, description: "Fireworks at 6pm, with a kids' magic show and funfair." }
-  - { name: "St Albans Fireworks Spectacular", start: "2026-11-07T18:00", end: "2026-11-07T20:15", venue: "Verulamium Park", town: "St Albans", url: "https://www.stalbanscathedral.org/event/st-albans-fireworks-spectacular", price: 7.5 }
+  - { name: "St Albans Fireworks Spectacular", start: "2026-11-07T18:00", end: "2026-11-07T20:15", venue: "Verulamium Park", town: "St Albans", url: "https://www.stalbanscathedral.org/", price: 7.5 }
   - { name: "Berkhamsted Fireworks", start: "2026-11-07T17:30", venue: "Berkhamsted Cricket Club", town: "Berkhamsted", url: "https://www.berkhamsted-tc.gov.uk/council_events/berkhamsted-fireworks/" }
 ---
 
@@ -38,7 +38,7 @@ Bonfire Night falls on Thursday 5 November in 2026, so most displays around Watf
 
 ## A little further
 
-- **St Albans Fireworks Spectacular**, Verulamium Park, St Albans. **Saturday 7 November 2026.** Gates 6pm, fireworks 7.30pm, finishes about 8.15pm. Online: adults £12.50, children (4–16) £7.50, family (2 adults, 2 children) £35. On the gate: adults £15, children £10, family £40. Children 3 and under free. The accessible area is reached through Gate 1 only. [Details](https://www.stalbanscathedral.org/event/st-albans-fireworks-spectacular)
+- **St Albans Fireworks Spectacular**, Verulamium Park, St Albans. **Saturday 7 November 2026.** Gates 6pm, fireworks 7.30pm, finishes about 8.15pm. Online: adults £12.50, children (4–16) £7.50, family (2 adults, 2 children) £35. On the gate: adults £15, children £10, family £40. Children 3 and under free. The accessible area is reached through Gate 1 only. [Details](https://www.stalbanscathedral.org/)
 - **Low Bang Fireworks at Willows Activity Farm**, near London Colney. **Friday 6 and Saturday 7 November.** Gates 6pm, fireworks 7.30pm. The farm describes it as "low bang but not no bang", so it may suit younger or noise-sensitive children. Spaces are limited and you need to book in advance; the farm is cashless. [Details](https://willowsactivityfarm.com/events/low-bang-fireworks)
 - **Berkhamsted Fireworks**, Berkhamsted Cricket Club. **Saturday 7 November 2026.** Gates 5.30pm, display 7pm. Tickets are sold online through Berkhamsted Rotary. [Details](https://www.berkhamsted-tc.gov.uk/council_events/berkhamsted-fireworks/)
 

@@ -5,6 +5,7 @@ the schedule can learn which providers change often. Format: date · listing · 
 
 | Date | Listing | Change | Source |
 | --- | --- | --- | --- |
+| 2026-12-23 | langleybury-childrens-farm | Closed for the winter: last open day of 2026 was Sat 24 Oct; no 2027 dates yet; £6.25 per person unchanged (read in Chrome) | https://www.langleyburychildrensfarm.org.uk/ |
 | 2026-12-23 | barracudas-bushey | New (added in the holiday camps PR): Easter and summer camps 4–14 at St Margaret's School, from £47.40 a day | https://www.barracudas.co.uk/camps/bushey |
 | 2026-12-23 | fizzbug-holiday-club-south-oxhey | New: holiday club 4–11, 8.30am–5.30pm, from £31.50, every school holiday (read in Chrome) | https://fizzbug.co.uk/locations/south-oxhey-leisure-centre/ |
 | 2026-12-23 | bj-academy-taekwondo-abbots-langley | New: taekwondo from 4, Wed/Sat/Sun, first session free. Venue's page has Saturday from 9.30am, club's own says 10am | https://www.bjacademy.co.uk/ |

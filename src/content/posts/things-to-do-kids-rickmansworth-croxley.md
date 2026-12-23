@@ -3,6 +3,7 @@ title: "Things to do with kids in Rickmansworth & Croxley Green (2026)"
 description: "Lakes, sailing, canal boat trips, nature reserves, a local museum, family theatre, libraries and regular clubs for children in Rickmansworth, Mill End and Croxley Green."
 answer: "Rickmansworth Aquadrome has two lakes, two play areas, a café and free parking. Free Three Rivers Museum: Wednesday to Friday 2–4pm, Saturday 10am–2pm. Boat trips from Batchworth Lock: £6 adults, £3 under-16s, £15 family (phone ahead)."
 date: 2026-10-07
+updated: 2026-12-23
 type: guide
 towns: [rickmansworth, croxley-green, chorleywood]
 categories: [days-out, outdoor-nature, swimming, martial-arts]
@@ -16,8 +17,6 @@ faq:
     a: "No. Swimming, personal paddleboards and barbecues aren't allowed. Parking is free, from 8am to 6pm between October and March and 8am to 9:30pm between April and September."
   - q: "Can kids learn to sail in Rickmansworth?"
     a: "Bury Lake Young Mariners at the Aquadrome runs Junior Days for 7 to 9-year-olds and RYA youth sailing courses from age 9. Rickmansworth Sailing Club on Troy Lake, West Hyde runs Trojans sessions for 4 to 8-year-olds on set Saturdays, mainly for members, and is part of the RYA OnBoard programme for 8 to 18-year-olds."
-  - q: "What's on for kids in Rickmansworth at October half term 2026?"
-    a: "Halloween Story Boats run from Batchworth Lock on 29, 30 and 31 October, hourly from 10am, at £12 for children and £9 for adults. Watersmeet's family events include Disney Junior Cinema Club (25 October), Magic & Mayhem (28 October) and The Utterly Revolting Science Show (29 October)."
 ---
 
 Rickmansworth and Croxley Green sit where the Grand Union Canal meets two big lakes and a nature reserve, so there's a lot to do outdoors, much of it free. We've checked every place below against the council's, venue's or organiser's own website, and added a short list of regular classes and clubs at the end.
@@ -25,13 +24,12 @@ Rickmansworth and Croxley Green sit where the Grand Union Canal meets two big la
 ## Lakes, sailing and the Aquadrome
 
 - **Rickmansworth Aquadrome**, Frogmoor Lane, Rickmansworth. A Local Nature Reserve with two lakes, Batchworth and Bury, and paths around them that the council describes as fully accessible. There are two play areas, including the refurbished Ebury Play Area, a dog-free picnic area with more play equipment, a café and toilets. Parking is free (8am to 6pm from October to March, 8am to 9:30pm from April to September). Swimming, personal paddleboards and barbecues aren't allowed. [Details](https://www.threerivers.gov.uk/services/leisure-parks-culture/parks-open-spaces/rickmansworth-aquadrome) · [Our listing](/activities/rickmansworth-aquadrome/)
-- **Bury Lake Young Mariners**, Rickmansworth Aquadrome. A volunteer-run youth sailing charity on Bury Lake. Children aged 7 to 9 can try Junior Days, and RYA youth sailing courses start from age 9. Autumn half-term courses are open for booking on the club's website. [Details](https://blym.org.uk/) · [Our listing](/activities/bury-lake-young-mariners/)
+- **Bury Lake Young Mariners**, Rickmansworth Aquadrome. A volunteer-run youth sailing charity on Bury Lake. Children aged 7 to 9 can try Junior Days, and RYA youth sailing courses start from age 9. School-holiday courses are listed on the club's website. [Details](https://blym.org.uk/) · [Our listing](/activities/bury-lake-young-mariners/)
 - **Rickmansworth Sailing Club**, Troy Lake, West Hyde. The club's Trojans sessions for 4 to 8-year-olds run on set Saturdays from 11am to 4:30pm, mainly for members, though the club says interested youngsters may be welcomed. It's also part of the RYA OnBoard programme for 8 to 18-year-olds. [Details](https://rscsailing.org/ng/youth-schemes/) · [Our listing](/activities/rickmansworth-sailing-club/)
 
 ## Canal and boat trips
 
 - **Rickmansworth Waterways Trust: boat trips from Batchworth Lock**, Rickmansworth. The trust's boat, Pride of Batchworth, runs short trips from Batchworth Lock to Stockers Lock and back, taking around 30 to 40 minutes. Prices are £6 for adults, £3 for under-16s and £15 for a family of two adults and two children. Under-16s must be with an adult, and the trust asks you to phone ahead (01923 778382) as a trip can't be guaranteed if you just turn up. [Details](https://rwt.org.uk/canal-cruises/trips/)
-- **Halloween Story Boats**, Batchworth Lock, Rickmansworth. On 29, 30 and 31 October 2026, boats run hourly from 10am (last boat 3pm). Children hear stories on the canal ("not too scary"), then have games and crafts in the Education Centre. Tickets are £12 for children and £9 for adults, including refreshments on board. [Details](https://rwt.org.uk/news/halloween-story-boats-booking-now-open/)
 - **Café@Lock 81**, between Batchworth and Chess Locks. A canalside café open Wednesday to Sunday, 10:30am to 5:30pm, and on bank holiday Mondays. [Details](https://rwt.org.uk/around-batchworth/cafe/)
 
 ## Parks and nature reserves
@@ -44,7 +42,7 @@ Rickmansworth and Croxley Green sit where the Grand Union Canal meets two big la
 ## Museum, theatre and cinema
 
 - **Three Rivers Museum**, Basing House, High Street, Rickmansworth. A small local history museum. Admission is free and donations are welcome. Open Wednesday to Friday 2pm to 4pm, and Saturday 10am to 2pm. [Details](https://trmt.org.uk/)
-- **Watersmeet**, High Street, Rickmansworth. Rickmansworth's theatre puts on live shows and films. October half-term family events include Disney Junior Cinema Club (25 October), the film Hook (27 October), Magic & Mayhem (28 October), The Utterly Revolting Science Show (29 October) and the film The Beast from Mossy Bottom (1 November). This year's pantomime is Peter Pan. Check the website for times and prices. [Half term](https://www.watersmeet.co.uk/october-half-term) · [Pantomime](https://www.watersmeet.co.uk/peter-pan)
+- **Watersmeet**, High Street, Rickmansworth. Rickmansworth's theatre puts on live shows and films. The pantomime, Peter Pan, runs until 31 December 2026, and there's a Comic Art Masterclass on 16 February 2027, in half term. Check the website for times and prices. [Live shows](https://www.watersmeet.co.uk/live-shows) · [Films](https://www.watersmeet.co.uk/film) · [Pantomime](https://www.watersmeet.co.uk/peter-pan)
 
 ## Swimming and sport
 

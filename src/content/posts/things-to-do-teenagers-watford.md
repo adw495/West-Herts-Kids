@@ -45,7 +45,7 @@ Most "things to do with kids" lists stop being useful at about ten. This one is 
 - **[Flip Out Watford](/activities/flip-out-watford/)**, Harlequin Watford. Thirteen attractions including trampolines, dodgems, laser quest and a roller rink. Two-hour off-peak sessions on term-time Wednesdays to Fridays start at £10.50.
 - **[TeamSport Watford](/activities/teamsport-watford/)**, Greatham Road. Electric karts on a 500m, two-level indoor track. Under-16s need an adult at the venue. There's also Sixes Social Cricket, a batting game.
 - **Escape Hunt**, Harlequin Watford (WD17 2AU). Hour-long escape rooms for two to six players, from age 8. Under-16s must have a paying adult in the room. The Eye of the Sun God room is £36 each for two players, falling to £26 each for six. [Details](https://escapehunt.com/uk/watford/)
-- **Hollywood Bowl**, at Woodside (27 lanes and an Immersive Gamebox) and in Harlequin Watford (14 lanes, pool tables and an arcade). Offers start at £12 a person. [Woodside](https://www.hollywoodbowl.co.uk/watford-woodside) · [Harlequin](https://www.hollywoodbowl.co.uk/watford-atria)
+- **Hollywood Bowl**, at Woodside (27 lanes and an Immersive Gamebox) and in Harlequin Watford (14 lanes, pool tables and an arcade). Offers start at £12 a person. [Woodside](https://www.hollywoodbowl.co.uk/watford-woodside) · [Harlequin](https://www.hollywoodbowl.co.uk/watford-harlequin)
 - **Vue Watford**, Woodside Leisure Park, for films, with online tickets from £8.99. [Details](https://www.myvue.com/cinema/watford/whats-on)
 
 ## Free and outdoors
