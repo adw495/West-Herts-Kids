@@ -1,7 +1,16 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { getPosts, formatDate } from '../../lib/listings';
+import { getPosts, formatDate, type Post } from '../../lib/listings';
+import { HOLIDAYS, SEASONAL_GUIDES } from '../../data/term-dates';
 const posts = await getPosts();
+// Guides for holidays that have finished, and all but the newest weekly round-up, move to a short list at the bottom.
+const today = new Date().toISOString().slice(0, 10);
+const over = new Set(HOLIDAYS.filter((h) => h.end < today).flatMap((h) => (SEASONAL_GUIDES[h.id] ?? []).map((g) => g.href)));
+const weekly = (p: Post) => /^\d{4}-\d{2}-\d{2}-whats-on$/.test(p.id);
+const newest = posts.find(weekly);
+const isPast = (p: Post) => over.has(p.id) || (weekly(p) && p.id !== newest?.id);
+const current = posts.filter((p) => !isPast(p)).sort((a, b) => (b.data.updated ?? b.data.date).getTime() - (a.data.updated ?? a.data.date).getTime());
+const past = posts.filter(isPast);
 const typeLabel: Record<string, string> = { 'whats-on': 'What’s on', guide: 'Guide', comparison: 'Comparison', news: 'News' };
 ---
 <Base title="What's on for kids in West Herts" description="Weekly round-ups of what's on for children in Watford, Rickmansworth, Croxley Green and Chorleywood, plus local guides.">
@@ -12,11 +21,11 @@ const typeLabel: Record<string, string> = { 'whats-on': 'What’s on', guide: 'G
       <h1>What’s on <em>&amp; guides</em></h1>
       <p class="lead">Round-ups of kids’ events and holiday camps, plus plain-English guides to choosing classes locally.</p>
     </header>
-    <p style="margin-top:24px"><a class="btn" href="/whats-on/this-weekend/">What’s on this weekend <span aria-hidden="true">→</span></a> <a class="btn ghost" href="/whats-on/school-holiday-planner/">School holiday planner</a></p>
-    <div class="post-list" style="margin:40px 0 96px">
-      {posts.map((p) => (
+    <div class="btn-row" style="margin-top:24px"><a class="btn" href="/whats-on/this-weekend/">What’s on this weekend <span aria-hidden="true">→</span></a> <a class="btn ghost" href="/whats-on/half-term/">Half term</a> <a class="btn ghost" href="/whats-on/school-holiday-planner/">School holiday planner</a></div>
+    <div class="post-list" style="margin:40px 0 64px">
+      {current.map((p) => (
         <article class="side-card">
-          <p class="kicker" style="margin-top:0">{typeLabel[p.data.type]} · {formatDate(p.data.date)}</p>
+          <p class="kicker" style="margin-top:0">{typeLabel[p.data.type]} · {p.data.updated ? `Updated ${formatDate(p.data.updated)}` : formatDate(p.data.date)}</p>
           <h2 class="side-title" style="font-size:26px"><a href={`/whats-on/${p.id}/`}>{p.data.title}</a></h2>
           <p class="muted" style="margin:12px 0 0;font-size:16px">{p.data.description}</p>
           <a class="btn link" href={`/whats-on/${p.id}/`}>Read <span aria-hidden="true">→</span></a>
@@ -24,5 +33,12 @@ const typeLabel: Record<string, string> = { 'whats-on': 'What’s on', guide: 'G
       ))}
       {posts.length === 0 && <p class="empty">The first round-up is coming soon.</p>}
     </div>
+    {past.length > 0 && (
+      <section aria-labelledby="past-title" style="margin:0 0 96px">
+        <h2 id="past-title" style="font-size:1.9rem">Past seasons</h2>
+        <p class="muted">Dates in these have passed, but they show what usually runs.</p>
+        <ul>{past.map((p) => <li><a href={`/whats-on/${p.id}/`}>{p.data.title}</a></li>)}</ul>
+      </section>
+    )}
   </div>
 </Base>

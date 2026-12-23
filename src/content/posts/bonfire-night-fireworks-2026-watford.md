@@ -28,8 +28,6 @@ events:
   - { name: "Berkhamsted Fireworks", start: "2026-11-07T17:30", venue: "Berkhamsted Cricket Club", town: "Berkhamsted", url: "https://www.berkhamsted-tc.gov.uk/council_events/berkhamsted-fireworks/" }
 ---
 
-> **Bonfire night 2026 has finished.** Next up: [Christmas 2026 events, Santa and pantos](/whats-on/christmas-2026-west-herts/), including the Big Skate ice rink in Watford, Santa's grottos and Christmas markets, and [Christmas holiday camps](/whats-on/holiday-camps-watford/).
-
 Bonfire Night falls on Thursday 5 November in 2026, so most displays around Watford are on the weekend either side. Below are the family fireworks displays we've confirmed for 2026 on the organisers' or councils' own websites, nearest first. Times and prices can change, so check the link before you set off.
 
 ## Watford and Three Rivers
