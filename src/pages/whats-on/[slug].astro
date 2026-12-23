@@ -7,6 +7,7 @@ import Postmark from '../../components/art/Postmark.astro';
 import CompareTable from '../../components/CompareTable.astro';
 import RelatedGuides from '../../components/RelatedGuides.astro';
 import ShareRow from '../../components/ShareRow.astro';
+import SponsorSlot from '../../components/SponsorSlot.astro';
 import { render } from 'astro:content';
 import { getPosts, getListings, formatDate, faqLd, breadcrumbLd, eventsLd, type Post } from '../../lib/listings';
 import { nextHoliday, HOLIDAYS, SEASONAL_GUIDES } from '../../data/term-dates';
@@ -73,6 +74,7 @@ const nextBreak = HOLIDAYS.find((h) => h.end >= today);
       </aside>
       <div class="prose" style="margin-top:32px"><Content /></div>
       {related.length >= 3 && post.data.type !== 'whats-on' && <CompareTable items={related} heading="Our listings side by side" id="guide-compare" showTown />}
+      <SponsorSlot />
       {faq.length > 0 && (
         <section class="faq" aria-labelledby="faq-title">
           <h2 id="faq-title">Questions parents ask</h2>

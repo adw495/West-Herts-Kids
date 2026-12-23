@@ -8,6 +8,7 @@ import Filters from '../../components/Filters.astro';
 import CategoryIcon from '../../components/CategoryIcon.astro';
 import Glance from '../../components/Glance.astro';
 import RelatedGuides from '../../components/RelatedGuides.astro';
+import SponsorSlot from '../../components/SponsorSlot.astro';
 import { lc, getListings, byCategory, byTown, MIN_FOR_COMBO_PAGE, townCounts, getPosts, primaryGuide, breadcrumbLd, itemListLd, glance, type Listing } from '../../lib/listings';
 import { CATEGORIES, TOWNS, CATEGORY_KEYS, type CategoryKey, type TownKey } from '../../data/taxonomy';
 
@@ -59,6 +60,7 @@ const townLinks = (Object.keys(TOWNS) as TownKey[]).filter((t) => byTown(items, 
     <h2 class="sr-only">Listings</h2>
     <div class="cards" id="results">{items.map((l, i) => <ListingCard listing={l} index={i} />)}</div>
     <p class="empty" id="no-results" hidden>Nothing matches those filters. <a href="/list-your-activity/">Know one we’ve missed?</a></p>
+    <SponsorSlot />
     <Glance items={items} q={c.q} place="West Herts" />
     <RelatedGuides cat={cat} heading={`Guides to ${lc(c.name)} for kids`} n={5} />
     <div style="height:96px"></div>

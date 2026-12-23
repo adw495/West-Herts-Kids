@@ -13,7 +13,7 @@ export const GET: APIRoute = async () => {
   const line = (title: string, url: string, note?: string) => `- [${title}](${url})${note ? `: ${note}` : ''}`;
   const body = `# ${SITE.name}
 
-> ${SITE.tagline}. A free, independent, non-commercial guide for parents in West Hertfordshire, England. Ages, prices, days and venues are checked against each provider's own website, and every listing shows the date it was last checked.
+> ${SITE.tagline}. A free, independent guide for parents in West Hertfordshire, England. Ages, prices, days and venues are checked against each provider's own website, and every listing shows the date it was last checked.
 
 How we check facts: ${SITE.url}/how-we-check/
 School holidays calendar (.ics): ${SITE.url}/calendar/herts-school-holidays.ics
