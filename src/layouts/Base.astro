@@ -160,5 +160,20 @@ const footTowns = ['watford', 'rickmansworth', 'croxley-green', 'chorleywood', '
         }
       });
     </script>
+    {/* Visitor counting (Cloudflare Web Analytics: no cookies). We load it ourselves because Cloudflare's automatic
+        version leaves out everyone in the UK. Runs only on the live site, and not for anyone who has said no on
+        /privacy/ or whose browser sends a Global Privacy Control signal. The token is public, not a password.
+        Cloudflare must be set to "Enable with JS Snippet installation" (docs/visitor-counting.md). */}
+    <script is:inline define:vars={{ host: SITE.domain, token: SITE.analyticsToken }}>
+      (function () {
+        if (location.hostname !== host || navigator.globalPrivacyControl) return;
+        try { if (localStorage.getItem('whk-no-count') === '1') return; } catch (e) { /* storage blocked: carry on */ }
+        const s = document.createElement('script');
+        s.defer = true;
+        s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+        s.setAttribute('data-cf-beacon', JSON.stringify({ token }));
+        document.body.appendChild(s);
+      })();
+    </script>
   </body>
 </html>

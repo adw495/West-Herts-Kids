@@ -17,10 +17,34 @@ import { SITE } from '../site.config';
     <h2>Newsletter</h2>
     <p>If you subscribe, we store your email address with our newsletter provider, beehiiv, only to send you the newsletter. Every email has an unsubscribe link.</p>
     <h2>Analytics</h2>
-    <p>We use privacy-friendly, cookie-free analytics that don't identify you.</p>
+    <p>We use Cloudflare Web Analytics to count visits, so we can see which pages are useful and improve the site. When you open a page, a small script sends Cloudflare details such as the page address, the page you came from, your browser and device type, and how quickly the page loaded. We only see totals. <a href="https://www.cloudflare.com/web-analytics/">Cloudflare says</a> it doesn’t use cookies or follow individual people, and we don’t use it for advertising.</p>
+    <p>If you’d rather not be counted, press the button below. We remember your choice on this device only. We also leave you out if your browser sends a Global Privacy Control signal.</p>
+    <p><button class="btn" type="button" id="no-count" hidden>Don’t count my visits</button></p>
+    <p id="no-count-status" role="status"></p>
+    <noscript><p>JavaScript is off in your browser, so your visits aren’t counted.</p></noscript>
     <p>If you choose “Nearest to me” on a list of activities, your browser asks for permission first. Your location is only used on your own device to put the list in order. It’s never sent to us or saved.</p>
     <h2>Your rights</h2>
     <p>You can ask to see, correct or delete your data by emailing us. You can also complain to the Information Commissioner's Office (ico.org.uk).</p>
   </div>
   </div>
 </Base>
+<script>
+  // Turns visit counting off (or back on) for this device. Base.astro reads the same setting before counting.
+  const KEY = 'whk-no-count';
+  const button = document.querySelector<HTMLButtonElement>('#no-count')!;
+  const status = document.querySelector<HTMLElement>('#no-count-status')!;
+  const isOff = () => { try { return localStorage.getItem(KEY) === '1'; } catch { return false; } };
+  const label = () => { button.textContent = isOff() ? 'Count my visits again' : 'Don’t count my visits'; };
+  label();
+  if (isOff()) status.textContent = 'Your visits aren’t being counted on this device.';
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    try {
+      if (isOff()) localStorage.removeItem(KEY); else localStorage.setItem(KEY, '1');
+      status.textContent = isOff() ? 'Done. Your visits won’t be counted on this device.' : 'Thanks. Your visits will be counted again.';
+    } catch {
+      status.textContent = 'Your browser blocked us from saving that choice. Please email us and we’ll help.';
+    }
+    label();
+  });
+</script>

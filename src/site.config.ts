@@ -7,6 +7,8 @@ export const SITE = {
   url: 'https://westhertskids.co.uk',
   tagline: "Classes, clubs and things to do for kids across Watford, Rickmansworth, Croxley, Chorleywood and Abbots Langley",
   email: 'hello@westhertskids.co.uk',
+  // Cloudflare Web Analytics site token. Public (it's in every page), not a secret. See docs/visitor-counting.md.
+  analyticsToken: '7892ac6049ee4df48330ff0ae481bf79',
   // Facebook account permanently disabled by Meta on 9 Oct 2026, so there is no social profile to link. Set a URL here to bring one back.
   facebook: null as string | null,
 
