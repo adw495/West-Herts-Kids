@@ -5,6 +5,13 @@ the schedule can learn which providers change often. Format: date · listing · 
 
 | Date | Listing | Change | Source |
 | --- | --- | --- | --- |
+| 2026-12-23 | barracudas-bushey | New (added in the holiday camps PR): Easter and summer camps 4–14 at St Margaret's School, from £47.40 a day | https://www.barracudas.co.uk/camps/bushey |
+| 2026-12-23 | fizzbug-holiday-club-south-oxhey | New: holiday club 4–11, 8.30am–5.30pm, from £31.50, every school holiday (read in Chrome) | https://fizzbug.co.uk/locations/south-oxhey-leisure-centre/ |
+| 2026-12-23 | bj-academy-taekwondo-abbots-langley | New: taekwondo from 4, Wed/Sat/Sun, first session free. Venue's page has Saturday from 9.30am, club's own says 10am | https://www.bjacademy.co.uk/ |
+| 2026-12-23 | annie-farr-academy-abbots-langley | New: Monday drama groups 7–11 and 12–18 (from the venue's pages, read in Chrome) | https://www.abbotslangleycommunitycentre.co.uk/clubs-classes/afa-youth-group/ |
+| 2026-12-23 | kings-langley-fc-juniors | New: boys' and girls' teams U7–U18 for 2026/27 | https://www.kingslangleyfc.co.uk/teams |
+| 2026-12-23 | abbots-langley-parents-toddlers-playgroup | New: Wed and Fri 9.30–11.30am, £1 child, £2 adult (read in Chrome; an older copy of the page also lists Tuesdays) | https://www.abbotslangleycommunitycentre.co.uk/clubs-classes/abbots-langley-parents-and-toddlers-playgroup/ |
+| 2026-12-23 | christ-church-toddlers-chorleywood | New: Tue–Thu 10–11.30am, birth to 3, £15 a term, registration needed | https://cccw.org.uk/children/ |
 | 2026-12-23 | shogun-practical-karate | Watford class (Bromet School, Wed 7pm) is now ages 11–17 only, was 5–17; other venues unchanged (read in Chrome) | https://shogunpracticalkarate.com/karate-classes/karate-classes-in-herts-middlesex/karate-classes-in-bushey/ |
 | 2026-12-23 | watford-gracie-jiu-jitsu | Children's price now £45 a month (one class a week) or £60 (two), was £43/£58; separate Tiny Titans price no longer shown | https://www.watfordgjj.co.uk/timetable/ |
 | 2026-12-23 | zks-martial-arts-watford | Joining fee now £60 (£35 for Little Dragons), was £50; three classes a week £55. Timetable not re-read, so verified date not refreshed | https://www.zksma.uk/join.html |

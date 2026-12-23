@@ -9,6 +9,14 @@ Last worked through: **21 Dec 2026**. Everything below was checked against provi
 |---|---|---|
 | water-babies-bushey-meadow-wood | **Needs the owner's eyes (unconfirmed three times).** Swimvincibles (4+) text on the pool page is still template copy; whether it runs here is only in the JS class finder, which asks for a child's date of birth (the weekly check won't enter one) | waterbabies.co.uk class finder (Meadow Wood School pool) |
 
+## New leads (23 Dec 2026)
+
+- **KliKs Dance Academy**: own site found (kliks.co.uk, timetable read in Chrome). Saved as a **draft** listing because the youngest age isn't published. Publish once it is.
+- **Minakami Bushido Karate** (Abbots Langley; Tuesdays and Fridays at Breakspeare School): the site's menu and page give different Friday times, so it needs a clearer source. bushidokarate.co.uk
+- **Tiny Tigers Junior Karate / KT Karate** (Abbots Langley Community Centre, Sundays): the venue page is a few years old; look for the club's own current page.
+- **Celtic Hearts Irish Dance**: the community centre lists Fridays 4.30–6.30pm, but the school's own site showed only a school club in December. Check again.
+- **Hartbeeps at South Oxhey Leisure Centre**: the official venue page now returns 404, so not listed.
+
 ## Done on 21 Dec 2026 (weekly check)
 
 Five listings were due on their own schedule; four more holiday-camp listings were re-checked as the Christmas holidays started. Read in Papa's Windows Chrome where sites block automated checks.
