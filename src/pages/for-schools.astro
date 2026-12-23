@@ -1,0 +1,69 @@
+---
+// Free resources schools, nurseries and parent groups can share or link to. Nothing to sign up for.
+import Base from '../layouts/Base.astro';
+import { SITE } from '../site.config';
+import { breadcrumbLd, getListings } from '../lib/listings';
+const n = (await getListings()).length;
+const items = [
+  { h: 'For your newsletter', t: `Looking for ideas for the holidays? West Herts Kids is a free local guide to children’s activities around Watford and Three Rivers, with holiday camps, clubs and days out. Listings show ages, prices where they’re published, and the date they were last checked: ${SITE.url}/whats-on/school-holiday-planner/` },
+  { h: 'For parents of babies and toddlers', t: `A day-by-day list of baby and toddler groups in Watford, Rickmansworth, Abbots Langley, Bushey and South Oxhey, with times and prices: ${SITE.url}/whats-on/baby-toddler-groups-watford/` },
+  { h: 'For families of children with SEND', t: `SEND-friendly activities around Watford and West Herts, from relaxed swimming to gymnastics, checked against each provider’s own website: ${SITE.url}/whats-on/send-friendly-activities-west-herts/` },
+];
+const link = `<a href="${SITE.url}/">West Herts Kids: activities for children around Watford and Three Rivers</a>`;
+---
+<Base title="For schools, nurseries and PTAs: free things to share" description="Free term date calendar, holiday planner and ready-written newsletter text for schools, nurseries and parent groups in Watford and Three Rivers." jsonLd={breadcrumbLd([['Home', '/'], ['For schools and PTAs', '/for-schools/']])}>
+  <div class="container">
+    <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/">Home</a></li><li aria-hidden="true">/</li><li aria-current="page">For schools and PTAs</li></ol>
+    <header class="page-head">
+      <p class="plate">Help yourself</p>
+      <h1>For schools, nurseries <em>and PTAs</em></h1>
+      <p class="lead">We’re a free, independent guide to {n} children’s activities around Watford and Three Rivers, run from Croxley Green. If any of this is useful to your families, you’re welcome to share it. There’s nothing to sign up for and no need to ask.</p>
+    </header>
+    <div class="prose" style="margin-top:32px">
+      <h2>Pages worth linking to</h2>
+      <ul>
+        <li><a href="/whats-on/herts-school-term-dates-2026-27/">Hertfordshire term dates</a>, with a calendar parents can add to their phones. It updates itself.</li>
+        <li><a href="/whats-on/school-holiday-planner/">School holiday planner</a>: the next holiday, local camps, and rainy-day and free ideas on one page.</li>
+        <li><a href="/whats-on/half-term/">What’s on in half term</a>: camps with prices and hours, shows and films.</li>
+        <li><a href="/whats-on/free-things-to-do-kids-watford/">Free things to do</a> and <a href="/whats-on/send-friendly-activities-west-herts/">SEND-friendly activities</a>.</li>
+      </ul>
+      <h2>Ready-written text</h2>
+      <p>Copy any of these into a newsletter, app message or website.</p>
+    </div>
+    {items.map((x, i) => (
+      <section class="snip" aria-labelledby={`s${i}`}>
+        <h3 id={`s${i}`}>{x.h}</h3>
+        <p data-snip>{x.t}</p>
+        <button class="chip" type="button" hidden>Copy text</button>
+      </section>
+    ))}
+    <section class="snip" aria-labelledby="s-link">
+      <h3 id="s-link">A link for your website</h3>
+      <p data-snip><code>{link}</code></p>
+      <button class="chip" type="button" hidden>Copy text</button>
+    </section>
+    <div class="prose" style="margin:40px 0 96px">
+      <h2>Do you run a club or a PTA event?</h2>
+      <p>After-school clubs that any child can join, fairs and holiday clubs can all be <a href="/list-your-activity/">listed for free</a>. Nobody pays to appear here, and we check details against your own website before they go up.</p>
+      <h2>Is it safe to share?</h2>
+      <p>We don’t use tracking cookies or ask children for anything, and the site has no display ads. Being listed isn’t a recommendation, so parents should make their own checks on any club. <a href="/how-we-check/">How we check listings</a>.</p>
+    </div>
+  </div>
+</Base>
+<style>
+  .snip { max-width: 760px; margin-top: 20px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+  .snip h3 { font-size: 1.25rem; margin: 0; }
+  .snip p { margin: 10px 0 14px; overflow-wrap: anywhere; }
+  .snip code { font-size: 14px; }
+  .snip button { font: inherit; font-size: 15px; font-weight: 600; background: transparent; color: var(--teal); cursor: pointer; }
+</style>
+<script>
+  if (navigator.clipboard) for (const s of document.querySelectorAll('.snip')) {
+    const b = s.querySelector('button')!, t = s.querySelector('[data-snip]')!;
+    b.hidden = false;
+    b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(t.textContent!.trim()); b.textContent = 'Copied'; } catch { b.textContent = 'Couldn’t copy'; }
+      setTimeout(() => { b.textContent = 'Copy text'; }, 2500);
+    });
+  }
+</script>
