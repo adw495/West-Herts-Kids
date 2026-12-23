@@ -110,6 +110,7 @@ const posts = defineCollection({
     categories: z.array(z.enum(CATEGORY_KEYS)).default([]),
     related: z.array(z.string()).default([]), // listing ids to link to
     updated: z.coerce.date().optional(),      // set when a guide is refreshed; shown to readers and to Google
+    checked: z.coerce.date().optional(),      // last full re-check against sources, even if nothing changed (not shown; used by check:guides)
     seoTitle: z.string().max(60).optional(), // shorter <title> for search results when the H1 is longer
     answer: z.string().max(400).optional(),  // the one-line answer searchers want, shown in a box at the top (e.g. the next holiday's dates)
     // Dated events in the guide, for Event structured data (Google can show the dates under our result).

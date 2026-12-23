@@ -17,7 +17,9 @@ source) only, no Google Maps scraping, **no contacting providers** (no cold outr
 3. **Re-verify each due listing** against the provider's own pages: ages, days, times, prices, venue,
    postcode, SEND notes, season, and whether it still runs at all.
 4. **Discover new activities** (growth — see below): up to 5 new, verified listings per run.
-5. **Write results** as ONE branch + pull request `auto-verify-YYYY-MM-DD` (see "Output").
+5. **Re-check two guides** — `npm run check:guides -- --json` lists them, longest since a check first. Take the top two
+   (or a guide with a price mismatch that looks wrong, first). See "Guides" below.
+6. **Write results** as ONE branch + pull request `auto-verify-YYYY-MM-DD` (see "Output").
 
 ## What to do with each finding
 
@@ -28,6 +30,19 @@ source) only, no Google Maps scraping, **no contacting providers** (no cold outr
 | Site gone, parked or hijacked, or provider says it has closed | Set `draft: true`, add a one-line reason at the top of the body, log it. Never delete the file. |
 | Can't confirm (site blocks checks, details only inside a booking app) | Leave the fields as they are, do NOT refresh `verified`, list it in the report for a manual look. |
 | Provider has moved outside our towns | `draft: true` with the reason, log it. |
+
+## Guides
+
+Guides quote prices, times and dates too, and went stale in December 2026 because only listings were being re-checked
+(two farms closed for winter still read as open, and a toddler price was £2 out). For each guide:
+
+- Open every provider or venue page it links to. Check prices, opening times, season, and whether the place is open **now**.
+- Remove or reword events that have finished, "dates to be announced" notes that are past, and dead links.
+- Check the title, description, `answer:` and `faq:` as well as the body. They repeat the same facts.
+- If a listing and a guide disagree, the provider's page decides. Fix whichever is wrong.
+- Something changed: set `updated` and `checked` to today. Nothing changed: set only `checked`, so readers aren't told a
+  page was updated when it wasn't.
+- Can't confirm a fact: leave it, don't set `checked`, and put it in the report.
 
 ## Self-learning schedule
 
