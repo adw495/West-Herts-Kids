@@ -29,7 +29,7 @@ Hertfordshire's October half term runs from **Monday 26 to Friday 30 October 202
 - **Trick or Treat Show**, Pondside, The Parade, Watford. Saturday 31 October 2026, 5pm to 6pm, free. Halloween dance performances, a contortionist, street performers and, new this year, a free haunted house. Come in costume, and bring a carved pumpkin for the chance to win a prize. [Details](https://watfordtowncentre.com/event/watford-town-centre-trick-or-treat-show/)
 - **Shaun the Sheep: The Beast of Mossy Bottom**, Watersmeet, Rickmansworth. Sunday 1 November 2026, 11am and 3pm. Adults £4.50, children £3.50. Shaun's Halloween film (U), in which a mad-scientist experiment lets monsters loose around Mossingham. [Details](https://www.watersmeet.co.uk/beast-mossy-bottom)
 
-You can see everything Watersmeet has on over the holiday on its [October half term page](https://www.watersmeet.co.uk/october-half-term).
+For what Watersmeet has on now, see its [website](https://www.watersmeet.co.uk/).
 
 ## Other local events
 
@@ -39,7 +39,7 @@ You can see everything Watersmeet has on over the holiday on its [October half t
 
 ## Pumpkin picking
 
-- **Spook-Fest**, Aldenham Country Park, Aldenham Road, Elstree (WD6 3BA). 10 to 31 October 2026, suitable for all ages. Your ticket covers the farm animals plus Halloween extras such as the Spooky Shack, a pumpkin hunt, giant puzzles, mini tractors, a bouncy castle and, on selected dates, scarecrow shows. Pumpkin picking and hay tractor rides are add-ons on certain dates. Book through the park's website. [Details](https://aldenhamcountrypark.co.uk/spookfest)
+- **Spook-Fest**, Aldenham Country Park, Aldenham Road, Elstree (WD6 3BA). 10 to 31 October 2026, suitable for all ages. Your ticket covers the farm animals plus Halloween extras such as the Spooky Shack, a pumpkin hunt, giant puzzles, mini tractors, a bouncy castle and, on selected dates, scarecrow shows. Pumpkin picking and hay tractor rides are add-ons on certain dates. Book through the park's website. [Details](https://www.aldenhamcountrypark.co.uk/)
 - **Pumpkin Festival**, Willows Activity Farm, Coursers Road, London Colney (AL4 0PF). Selected weekends and half term from 10 to 31 October 2026. Thousands of pumpkins to pick, with one free standard pumpkin for every paid child, plus a Halloween maze, pumpkin hunts, crafts, character shows, a Halloween disco and tractor rides. Included for members. [Details](https://www.willowsactivityfarm.com/events/pumpkin-festival/)
 - **Pre-School Pumpkin Patch**, Willows Activity Farm, London Colney. Weekdays from 12 to 22 October 2026, 10.45am to 12.45pm. A quieter session for pre-schoolers with pumpkin picking (one free pumpkin per paid child), tractor rides, funfair rides and Peter Rabbit and friends. [Details](https://www.willowsactivityfarm.com/events/preschool-pumpkin-festival/)
 - **Pumpkin Festival**, Odds Farm Park, Wooburn Common, near High Wycombe (HP10 0LX). Every Saturday and Sunday in October, and daily over half term from 24 October to 1 November 2026. Every paid child takes home a free pumpkin from the patch, and there are carving stations alongside the usual animals and play areas. The Pumpkin Family Nights have sold out. Booking online is cheaper. [Details](https://www.oddsfarm.co.uk/pumpkin-festival/)

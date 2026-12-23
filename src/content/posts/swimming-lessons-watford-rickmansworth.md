@@ -17,9 +17,9 @@ faq:
   - q: "What age can babies start swimming lessons near Watford?"
     a: "Water Babies in Bushey teaches from newborn. Watford Swim School takes babies from 4 months, Active Swim and SwimFitz from 6 months, and Swim4Life runs a Saturday Parent + Toddler class from age one. The leisure centres' Adult & Child lessons are another option."
   - q: "Are there swimming crash courses in the school holidays?"
-    a: "Yes. Watford Swim School runs five-day holiday crash courses of 30 minutes a day: £122.50 two-to-one or £185 one-to-one. Active Swim School also runs holiday crash courses; its October half-term 2026 dates were still to be announced when we checked."
+    a: "Yes. Watford Swim School runs five-day holiday crash courses of 30 minutes a day: £122.50 two-to-one or £185 one-to-one. Active Swim School also runs holiday crash courses, so ask it for the next dates."
   - q: "Is there free swimming for children in Watford and Three Rivers?"
-    a: "In the summer holidays, yes. In 2026 Watford Borough Council and Three Rivers District Council both ran free swims for residents aged 19 and under from 27 July to 27 August at Woodside, Watford Central, William Penn and South Oxhey. Neither council has announced free swims for October half term."
+    a: "In the summer holidays, yes. In 2026 Watford Borough Council and Three Rivers District Council both ran free swims for residents aged 19 and under from 27 July to 27 August at Woodside, Watford Central, William Penn and South Oxhey."
 ---
 
 Waiting lists for children's swimming lessons can be long, so it's worth knowing every local option. Here are ten, from leisure centre courses to small swim schools and one-to-one lessons, with prices from each provider's own website.
@@ -69,7 +69,7 @@ All four leisure centres run Everyone Active's children's programme, starting wi
 ## Holiday crash courses
 
 - **[Watford Swim School](/activities/watford-swim-school/):** five consecutive days, 30 minutes a day. **£122.50** two-to-one or **£185** one-to-one per child.
-- **[Active Swim School](/activities/active-swim-school-rickmansworth/):** holiday crash courses at Rickmansworth School; October half-term dates were "TBA" when we checked.
+- **[Active Swim School](/activities/active-swim-school-rickmansworth/):** holiday crash courses at Rickmansworth School. Ask for the next dates.
 - In the summer holidays, Watford and Three Rivers councils have run **free swims for under-19s** at the leisure centres (27 July to 27 August in 2026). See the [Watford](https://www.watford.gov.uk/news/article/1031/free-gym-and-swim-returns-to-watford-this-summer) and [Three Rivers](https://www.threerivers.gov.uk/services/leisure-parks-culture/sport/sport-children-and-young-people/free-swim-under-19) pages.
 
 ## One-to-one lessons at home

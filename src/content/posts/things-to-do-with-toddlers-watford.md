@@ -1,7 +1,7 @@
 ---
 title: "Things to do with toddlers in Watford & West Herts (2026)"
 description: "Toddler classes, soft play mornings, free library rhyme times, parks, farms and toddler cinema around Watford, Rickmansworth, Croxley Green, Abbots Langley and Bushey."
-answer: "Free: library Baby Rhyme Time and Storytime, plus Cassiobury Park playgrounds. Indoors: Ninja Toddlers £6.95 (ages 1–4), Flip Out Stay & Play £7.95 (term-time Fridays), Big Shorts at Vue Watford from £3.99. Langleybury Children's Farm: £6.25 per person over 1."
+answer: "Free: library Baby Rhyme Time and Storytime, plus Cassiobury Park playgrounds. Indoors: Ninja Toddlers £6.95 (ages 1–4), Flip Out Stay & Play £5.95 (term-time Fridays), Big Shorts at Vue Watford from £3.99."
 date: 2026-10-07
 updated: 2026-12-23
 type: guide
@@ -12,13 +12,13 @@ faq:
   - q: "What free things can you do with a toddler in Watford?"
     a: "Hertfordshire Libraries runs free Baby Rhyme Time and Storytime sessions in Watford, Rickmansworth, Croxley Green and other branches. Cassiobury Park has two children's playgrounds, and its car park is free for up to 2 hours, and Rickmansworth Aquadrome has two play areas and a free car park."
   - q: "Where can toddlers play indoors in Watford?"
-    a: "Ninja Toddlers at Ninja Warrior UK is for 1 to 4-year-olds on Monday, Tuesday, Wednesday and Friday mornings in term time, at £6.95 per toddler. Flip Out's Stay & Play for ages 5 and under is £7.95 on term-time Fridays, and Rock Up's Toddler Climb for under-5s is £13.95 with adults free."
+    a: "Ninja Toddlers at Ninja Warrior UK is for 1 to 4-year-olds on Monday, Tuesday, Wednesday and Friday mornings in term time, at £6.95 per toddler. Flip Out's Stay & Play for ages 5 and under is £5.95 on term-time Fridays, and Rock Up's Toddler Climb for under-5s is £13.95 with adults free."
   - q: "Are there toddler classes near Watford with a free first session?"
     a: "Monkey Music offers your first class free, Colours in Music's first lesson is a free trial, Airies Gymnastics has a free taster, and Little Kickers gives one free trial session, subject to availability."
   - q: "Is there a toddler cinema in Watford?"
     a: "Yes. Vue Watford at Woodside Leisure Park runs Big Shorts, morning screenings of short films and TV episodes for ages 1 to 4, no longer than 60 minutes, where children can sing, dance and run about. Tickets are from £3.99 online, and under-2s on a lap go free."
   - q: "How much is Langleybury Children's Farm?"
-    a: "Tickets are £6.25 per person for everyone over 1, booked online for a morning (11am to 1.30pm) or afternoon (2.30pm to 5pm) session. Check the website for open dates."
+    a: "Tickets are £6.25 per person for everyone over 1, booked online for a morning (11am to 1.30pm) or afternoon (2.30pm to 5pm) session. Its last open day of 2026 was 24 October, so check the website for 2027 dates."
 ---
 
 Toddlers need somewhere to burn off energy, and West Herts has plenty of it: music and movement classes, soft play mornings, free rhyme times at the library and big parks with playgrounds. We've checked every entry below against the provider's, venue's or council's own website, so you can plan the week with confidence.
@@ -37,7 +37,7 @@ Toddlers need somewhere to burn off energy, and West Herts has plenty of it: mus
 ## Play sessions
 
 - **Ninja Toddlers at Ninja Warrior UK**, Woodside Leisure Park, Garston, Watford. Ninja fun for 1 to 4-year-olds on Monday, Tuesday, Wednesday and Friday mornings, 9.30am to 11.30am, in term time. £6.95 per toddler and £2 per adult, with up to two toddlers per adult. Everyone wears the venue's safety socks (£2.95, reusable). [Details](https://ninjawarrioruk.co.uk/watford/ninja-toddlers/) · [Our listing](/activities/ninja-warrior-uk-watford/)
-- **Flip Out Watford Stay & Play**, atria Watford, Watford town centre. For ages 5 and under on term-time Fridays, playing as long as you like until 3pm, with soft play, trampolines, an inflatable and more. £7.95, or £3.95 for babies aged 6 to 12 months. [Details](https://www.flipout.co.uk/locations/watford/prices) · [Our listing](/activities/flip-out-watford/)
+- **Flip Out Watford Stay & Play**, atria Watford, Watford town centre. For ages 5 and under on term-time Fridays, playing as long as you like until 3pm, with soft play, trampolines, an inflatable and more. It's £5.95 for ages 1 to 5, with under-1s and grown-ups free. [Details](https://www.flipout.co.uk/locations/watford/prices) · [Our listing](/activities/flip-out-watford/)
 - **Rock Up Toddler Climb and soft play**, atria Watford, Watford town centre. Toddler Climb for under-5s combines climbing and soft play in the mornings at £13.95, with accompanying adults free. The multi-storey soft play on its own is £8.95 for ages 8 and under, and under-1s go free. [Details](https://www.rock-up.co.uk/products?center=watford) · [Our listing](/activities/rock-up-watford/)
 - **Parents Paradise**, Greatham Road, Bushey. A soft play centre with separate baby and toddler areas, open Tuesday to Sunday from 9.30am for 2-hour sessions. Booked online, it's £4 for 1-year-olds and £8 for 2–4s, with adults from £1. Book ahead. [Details](https://parentsparadise.co.uk/booking/) · [Our listing](/activities/parents-paradise-bushey/)
 
@@ -54,7 +54,7 @@ Our [free things to do guide](/whats-on/free-things-to-do-kids-watford/) has mor
 ## Days out
 
 - **Watford Miniature Railway**, Cassiobury Park, Watford. Rides are £3 for adults and children, and under-2s travel free. Under-10s must ride with an adult. Trains run on colour-coded days from 11am, weather permitting, so check the calendar. [Details](https://watfordrailway.co.uk/pages/opening-times-and-prices) · [Our listing](/activities/watford-miniature-railway/)
-- **Langleybury Children's Farm**, Langleybury Lane, Kings Langley. A small farm with goats, pigs, sheep, calves and donkeys to feed, a play area for under-5s and over-5s, a farm shop and a picnic garden. Tickets are £6.25 per person for everyone over 1, booked online for a morning (11am to 1.30pm) or afternoon (2.30pm to 5pm) session. Check the website for open dates. No dogs. [Details](https://www.langleyburychildrensfarm.org.uk/copy-of-about-1) · [Our listing](/activities/langleybury-childrens-farm/)
+- **Langleybury Children's Farm**, Langleybury Lane, Kings Langley. A small farm with goats, pigs, sheep, calves and donkeys to feed, a play area for under-5s and over-5s, a farm shop and a picnic garden. Tickets are £6.25 per person for everyone over 1, booked online for a morning (11am to 1.30pm) or afternoon (2.30pm to 5pm) session. Its last open day of 2026 was 24 October, so check the website for 2027 dates. No dogs. [Details](https://www.langleyburychildrensfarm.org.uk/copy-of-about-1) · [Our listing](/activities/langleybury-childrens-farm/)
 - **Big Shorts at Vue Watford**, Woodside Leisure Park, Garston, Watford. Morning screenings of toddler-friendly short films and TV episodes, aimed at ages 1 to 4 and no longer than 60 minutes, where children are allowed to sing, dance and run about. Tickets are from £3.99 online, and under-2s on a lap go free. [Details](https://www.myvue.com/family/big-shorts) · [Vue Watford](https://www.myvue.com/cinema/watford/whats-on)
 
 ## Good to know
