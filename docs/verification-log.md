@@ -5,6 +5,10 @@ the schedule can learn which providers change often. Format: date · listing · 
 
 | Date | Listing | Change | Source |
 | --- | --- | --- | --- |
+| 2026-12-23 | shogun-practical-karate | Watford class (Bromet School, Wed 7pm) is now ages 11–17 only, was 5–17; other venues unchanged (read in Chrome) | https://shogunpracticalkarate.com/karate-classes/karate-classes-in-herts-middlesex/karate-classes-in-bushey/ |
+| 2026-12-23 | watford-gracie-jiu-jitsu | Children's price now £45 a month (one class a week) or £60 (two), was £43/£58; separate Tiny Titans price no longer shown | https://www.watfordgjj.co.uk/timetable/ |
+| 2026-12-23 | zks-martial-arts-watford | Joining fee now £60 (£35 for Little Dragons), was £50; three classes a week £55. Timetable not re-read, so verified date not refreshed | https://www.zksma.uk/join.html |
+| 2026-12-23 | dragons-karate-watford | New: karate from age 4 on Colne Way, WD24 7GA, Mon–Sat, £15 a class or £52 a month | https://www.dragonskarate.co.uk/classes |
 | 2026-12-21 | lets-play-watford-woodside | Christmas Fun Days 21–23 Dec 2026 replace the October dates; prices unchanged (£29.50 day, £12.50 half day, £3.50 extended hours); no February dates yet | https://www.lets-play.org.uk/locations/watford-woodside-leisure-centre/ |
 | 2026-12-21 | jigsaw-arts-watford | Christmas camp Mon 21 Dec at WGGS (5–16 £40, 3–5s £18) replaces October camp; Main School now 7–12 plus Youth Theatre 13–18; Spring 2027 term 9 Jan–20 Mar; Main School fee now £324 (read in Chrome) | https://www.jigsaw-arts.co.uk/franchise/jigsaw-arts-watford/classes |
 | 2026-12-21 | mother-nature-science-camps-rickmansworth | February half-term single day now £100 (was £110); Easter still £110; week £345; booking link moved to camp/243 (old camp/201 404s) | https://mother-nature-science-camp.classforkids.io/camp/243 |

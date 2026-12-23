@@ -1,4 +1,6 @@
 ---
+import { getCollection } from 'astro:content';
+import HalfTermLink from '../../components/HalfTermLink.astro';
 import Base from '../../layouts/Base.astro';
 import ListingCard from '../../components/ListingCard.astro';
 import Filters from '../../components/Filters.astro';
@@ -29,7 +31,8 @@ const title = longTitle.length <= 60 ? longTitle : `${c.search} for kids in Watf
 const description = [`Compare ${items.length} options for ${c.q} across Watford, Rickmansworth, Croxley Green, Chorleywood and nearby`, `ages from ${g.youngest}`, g.priceFrom ? `prices from ${g.priceFrom}` : ''].filter(Boolean).join(', ') + '.';
 const tc = townCounts(items).slice(0, 4).map(([t, n]) => `${n} in ${TOWNS[t].name}`);
 const intro = `We list ${items.length} ${items.length === 1 ? 'option' : 'options'} for ${c.q} across West Herts${tc.length > 1 ? `, including ${tc.slice(0, -1).join(', ')} and ${tc[tc.length - 1]}` : ''}${g.priceFrom ? `, with prices from ${g.priceFrom}` : ''}. Ages, prices and times come from each provider’s own website.`;
-const topGuide = primaryGuide(await getPosts(), cat);
+const mainCombo = (await getCollection('combos')).find((x) => x.data.category === cat);
+const topGuide = mainCombo ? undefined : primaryGuide(await getPosts(), cat);
 const townLinks = (Object.keys(TOWNS) as TownKey[]).filter((t) => byTown(items, t).length >= MIN_FOR_COMBO_PAGE);
 ---
 <Base title={title} description={description} jsonLd={jsonLd} ogImage={`/og/category-${cat}.png`}>
@@ -43,6 +46,8 @@ const townLinks = (Object.keys(TOWNS) as TownKey[]).filter((t) => byTown(items, 
         <p class="lead">{c.blurb}</p>
         <p class="intro">{intro}</p>
         {topGuide && <p class="guide-callout">Our guide: <a href={`/whats-on/${topGuide.id}/`}>{topGuide.data.title}</a></p>}
+        {mainCombo && <p class="guide-callout">Our guide: <a href={`/towns/${mainCombo.data.town}/${cat}/`}>{c.search} in {TOWNS[mainCombo.data.town].name}, compared</a></p>}
+        {cat === 'holiday-camps' && <HalfTermLink />}
       </div>
     </header>
     {townLinks.length > 0 && (

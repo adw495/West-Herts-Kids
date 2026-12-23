@@ -25,7 +25,7 @@ schedule:
   note: Little Dragons 3–4 (9am, 9.30am), Mini Ninjas, Junior MA, Teen MA
 priceFrom: 35
 priceUnit: month
-priceNote: £35 a month for one class a week, £45 for two, £60 for three. One-off £50 joining fee after the free trial.
+priceNote: £35 a month for one class a week, £45 for two, £55 for three. Joining fee £60 (£35 for Little Dragons), after the free trial.
 freeTrial: true
 send: 'unknown'
 venue:
@@ -37,6 +37,7 @@ venue:
 website: https://www.zksma.uk/
 source: provider website
 verified: '2026-10-12'
+lastChanged: '2026-12-23'
 checkEvery: 135
 claimed: false
 ---

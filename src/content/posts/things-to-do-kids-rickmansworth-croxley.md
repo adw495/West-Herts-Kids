@@ -72,7 +72,7 @@ A selection of term-time classes from our listings. See all of them on our [Rick
 - **Hartbeeps**, Rickmansworth and Croxley Green. Multi-sensory music and play for babies, toddlers and pre-schoolers. [Our listing](/activities/hartbeeps-rickmansworth-chorleywood-croxley/)
 - **Kumon**, St Oswald's Church Hall, Malvern Way, Croxley Green. Individual maths and English study programmes from age 2. [Our listing](/activities/kumon-watford-area/)
 - **RoboLab X**, partner schools in Croxley Green and Watford. After-school robotics and coding clubs for ages 5 to 14. [Our listing](/activities/robolabx-after-school-robotics/)
-- **Martial arts**: there's karate on Monday evenings at Arnett Hills School in Rickmansworth and taekwondo at Croxley Scout Hut. See our [kids' martial arts comparison](/whats-on/kids-martial-arts-karate-watford/) for times and details.
+- **Martial arts**: there's karate on Monday evenings at Arnett Hills School in Rickmansworth and taekwondo at Croxley Scout Hut. See our [kids' martial arts comparison](/towns/watford/martial-arts/) for times and details.
 
 ## Getting there
 

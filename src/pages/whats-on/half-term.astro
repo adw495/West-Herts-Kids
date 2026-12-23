@@ -5,8 +5,9 @@
 // the small script below hides a half term that has ended in between deploys.
 import Base from '../../layouts/Base.astro';
 import CompareTable from '../../components/CompareTable.astro';
-import { getListings, getPosts, byCategory, faqLd, breadcrumbLd } from '../../lib/listings';
+import { getListings, getPosts, byCategory, faqLd, breadcrumbLd, ukDateTime, formatDate } from '../../lib/listings';
 import { HOLIDAYS, TERM_DATES_SOURCE, SEASONAL_GUIDES } from '../../data/term-dates';
+import { HALF_TERM_GUIDES } from '../../data/half-term-guides';
 import { SITE } from '../../site.config';
 
 const all = await getListings();
@@ -36,20 +37,34 @@ const always = [
 ].filter((g) => postIds.has(g.href));
 const camps = byCategory(all, 'holiday-camps').sort((a, b) => a.data.name.localeCompare(b.data.name));
 
-const title = next ? `Half term in Watford: ${next.name.replace(' half term', '')} ${year(next.start)} (${short(next)})` : 'Half term in Watford & West Herts';
-const description = next
+// Camps, shows and films for this half term, when we've filled them in.
+const guide = next ? HALF_TERM_GUIDES[next.id] : undefined;
+const photo = all.find((l) => l.id === 'cassiobury-park')?.data.photo;
+const listingIds = new Set(all.map((l) => l.id));
+const waiting = (guide?.waiting ?? []).filter((w) => listingIds.has(w.href.split('/')[2]));
+
+const title = guide ? guide.title : next ? `Half term in Watford: ${next.name.replace(' half term', '')} ${year(next.start)} (${short(next)})` : 'Half term in Watford & West Herts';
+const description = guide ? guide.description : next
   ? `${next.name} ${year(next.start)} in Hertfordshire is ${fmt(next.start, { day: 'numeric', month: 'long' })} to ${fmt(next.end, { day: 'numeric', month: 'long' })}. Holiday camps, events and days out for kids in Watford, Rickmansworth and West Herts.`
   : 'Half term dates, holiday camps, events and days out for kids in Watford, Rickmansworth and West Herts.';
 
 const faq = next ? [
   { q: `When is ${next.name.toLowerCase()} ${year(next.start)} in Hertfordshire?`, a: `${fmt(next.start)} to ${fmt(next.end)}, according to Hertfordshire County Council. The last school day before it is ${fmt(lastDay(next), { weekday: 'long', day: 'numeric', month: 'long' })} and children go back on ${fmt(backDay(next), { weekday: 'long', day: 'numeric', month: 'long' })}. Academies, free schools and independent schools can set their own dates.` },
   ...(halfTerms[1] ? [{ q: `When is the half term after that?`, a: `${halfTerms[1].name} ${year(halfTerms[1].start)}: ${fmt(halfTerms[1].start)} to ${fmt(halfTerms[1].end)}.` }] : []),
+  ...(guide?.faq ?? []),
   { q: 'Which holiday camps run near Watford at half term?', a: `We list ${camps.length} local holiday camps and clubs, with ages and prices from each provider's own website. Not every camp runs every half term, so check its dates before booking.` },
 ] : [];
 
 const ld = [
   { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description, url: `${SITE.url}/whats-on/half-term/` },
   ...(faq.length ? [faqLd(faq)] : []),
+  ...(guide?.groups ?? []).flatMap((g) => g.events).flatMap((e) => e.ld.map((x) => ({
+    '@context': 'https://schema.org', '@type': 'Event', name: e.name, description: e.good, url: e.url,
+    startDate: ukDateTime(x.start), ...(x.end ? { endDate: ukDateTime(x.end) } : {}),
+    eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+    location: { '@type': 'Place', name: x.venue, address: { '@type': 'PostalAddress', ...(x.street ? { streetAddress: x.street } : {}), addressLocality: x.town, postalCode: x.postcode, addressCountry: 'GB' } },
+    ...(x.price !== undefined ? { offers: { '@type': 'Offer', price: x.price, priceCurrency: 'GBP', url: e.url } } : {}),
+  }))),
   breadcrumbLd([['Home', '/'], ["What's on", '/whats-on/'], ['Half term', '/whats-on/half-term/']]),
 ];
 ---
@@ -58,8 +73,10 @@ const ld = [
     <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/">Home</a></li><li aria-hidden="true">/</li><li><a href="/whats-on/">What’s on</a></li><li aria-hidden="true">/</li><li aria-current="page">Half term</li></ol>
     <header class="page-head">
       <p class="plate">Half term</p>
-      <h1>Half term in <em>Watford &amp; West Herts</em></h1>
+      {guide && next ? <h1>{next.name} {year(next.start)} in <em>Watford &amp; West Herts</em></h1> : <h1>Half term in <em>Watford &amp; West Herts</em></h1>}
       <p class="lead">The next Hertfordshire half term, what’s on locally and the holiday camps running nearby. Every date comes from Hertfordshire County Council, and every camp and event from the organiser’s own website.</p>
+      {guide && <p class="answer-box" role="note">{guide.answer}</p>}
+      {guide && <p class="small muted" style="margin-top:12px">Last checked {formatDate(new Date(guide.checked))}.</p>}
     </header>
 
     {halfTerms.map((h, i) => (
@@ -70,10 +87,63 @@ const ld = [
         <p>Last day of school: <strong>{fmt(lastDay(h), { weekday: 'long', day: 'numeric', month: 'long' })}</strong>. Back to school: <strong>{fmt(backDay(h), { weekday: 'long', day: 'numeric', month: 'long' })}</strong>.</p>
         {guidesFor(h.id).length > 0
           ? <ul class="planner-links">{guidesFor(h.id).map((g) => <li><a href={`/whats-on/${g.href}/`}>{g.label}</a></li>)}</ul>
-          : <p class="small muted">Our {h.name.toLowerCase()} {year(h.start)} guide is on its way; we add camps and events as organisers publish them. Until then, the guides below cover any holiday.</p>}
+          : !HALF_TERM_GUIDES[h.id] && <p class="small muted">Our {h.name.toLowerCase()} {year(h.start)} guide is on its way; we add camps and events as organisers publish them. Until then, the guides below cover any holiday.</p>}
       </section>
     ))}
     <p class="small muted" style="margin-top:8px">Hertfordshire County Council dates (<a href={TERM_DATES_SOURCE} rel="noopener" target="_blank">source</a>). Every school adds its own INSET days, so check your school’s calendar. See <a href="/whats-on/school-holiday-planner/">every school holiday</a> or the <a href="/whats-on/herts-school-term-dates-2026-27/">full term dates</a>.</p>
+
+    {guide && (
+      <section class="compare" aria-labelledby="ht-camps" style="margin-top:48px">
+        <h2 id="ht-camps">Holiday camps with February dates</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Holiday camps table (scrolls sideways on small screens)">
+          <table>
+            <thead><tr><th scope="col">Camp</th><th scope="col">Ages</th><th scope="col">Price</th><th scope="col">Hours</th><th scope="col">Where</th><th scope="col">Good to know</th></tr></thead>
+            <tbody>
+              {guide.camps.map((c) => (
+                <tr>
+                  <th scope="row">{c.listing && listingIds.has(c.listing) ? <a href={`/activities/${c.listing}/`}>{c.name}</a> : <a href={c.url} rel="noopener" target="_blank">{c.name}</a>}</th>
+                  <td>{c.ages}</td><td>{c.price}</td><td>{c.dates}, {c.hours}</td><td>{c.where}</td><td>{c.note ? `${c.note}. ` : ''}<a href={c.url} rel="noopener" target="_blank">Camp website</a></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        {waiting.length > 0 && <p style="margin-top:16px">{guide.campsNote} {waiting.map((w, i) => <>{i > 0 && ' · '}<a href={w.href}>{w.name}</a></>)}</p>}
+      </section>
+    )}
+    {guide && (
+      <section class="prose" aria-labelledby="ht-events" style="margin-top:48px">
+        <h2 id="ht-events">Shows, films and events</h2>
+        {guide.groups.map((g) => (
+          <>
+            <h3>{g.heading}</h3>
+            {g.events.map((e) => (
+              <div class="ht-event">
+                <h4>{e.name}</h4>
+                <ul>
+                  <li><strong>When:</strong> {e.when}</li>
+                  <li><strong>Where:</strong> {e.where}</li>
+                  <li><strong>Cost:</strong> {e.cost}</li>
+                  <li><strong>Good to know:</strong> {e.good} <a href={e.url} rel="noopener" target="_blank">Details</a></li>
+                </ul>
+              </div>
+            ))}
+          </>
+        ))}
+      </section>
+    )}
+    {guide && (
+      <section class="prose" aria-labelledby="ht-free" style="margin-top:48px">
+        <h2 id="ht-free">Free and low-cost days out</h2>
+        {photo && (
+          <figure style="margin:16px 0">
+            <img src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy" style="max-width:100%;height:auto;border-radius:10px" />
+            <figcaption class="small muted">Cassiobury Park, Watford. Photo: <a href={photo.creditUrl} rel="noopener" target="_blank">{photo.credit}</a>, {photo.licence}, {photo.taken}.</figcaption>
+          </figure>
+        )}
+        <ul>{guide.free.map((f) => <li>{f.text} <a href={f.href}>{f.label}</a>.</li>)}</ul>
+      </section>
+    )}
 
     <section aria-labelledby="more-title" style="margin-top:48px">
       <h2 id="more-title">Ideas for any half term</h2>
@@ -81,7 +151,7 @@ const ld = [
     </section>
 
     <div style="margin-top:56px">
-      <CompareTable items={camps} heading="Holiday camps and clubs near Watford" id="camps-title" showTown />
+      <CompareTable items={camps} heading={guide ? 'All holiday camps and clubs we list' : 'Holiday camps and clubs near Watford'} id="camps-title" showTown />
     </div>
 
     <script is:inline>

@@ -2,6 +2,7 @@
 // School holiday planner: every Herts school holiday for the next two years, with the next one highlighted,
 // plus local holiday camps, rainy-day and free options and the matching guides. Rebuilt on every deploy,
 // so "next holiday" moves on by itself. Dates come from src/data/term-dates.ts (Hertfordshire County Council).
+import HalfTermLink from '../../components/HalfTermLink.astro';
 import Base from '../../layouts/Base.astro';
 import CompareTable from '../../components/CompareTable.astro';
 import { getListings, getPosts, byCategory, ageShort, priceFact, faqLd, breadcrumbLd } from '../../lib/listings';
@@ -76,6 +77,7 @@ const price = (l: (typeof all)[number]) => { const p = priceFact(l.data); return
         <p class="kicker" style="margin-top:0" data-start={next.start}>{next.start > today ? 'Next up' : 'On now'}</p>
         <h2 id="next-title">{next.name} {yearOf(next.start)}</h2>
         <p class="lead" style="margin-top:8px">{fmt(next.start)} – {fmt(next.end)} · {weekdaysOff(next)} weekdays off</p>
+        <HalfTermLink />
         {(guidesFor(next.id).length > 0) && (
           <ul class="planner-links">{guidesFor(next.id).map((g) => <li><a href={`/whats-on/${g.href}/`}>{g.label}</a></li>)}</ul>
         )}

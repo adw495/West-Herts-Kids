@@ -23,6 +23,7 @@ ${guides.map((p) => line(p.data.title, `${SITE.url}/whats-on/${p.id}/`, p.data.a
 
 ## What's on
 ${line("This weekend's family events", `${SITE.url}/whats-on/this-weekend/`, 'updated every week')}
+${line('Half term in Watford & West Herts: camps, shows and days out', `${SITE.url}/whats-on/half-term/`, 'always shows the next half term')}
 ${line('School holiday planner', `${SITE.url}/whats-on/school-holiday-planner/`)}
 
 ## Activities by type
