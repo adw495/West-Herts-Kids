@@ -26,9 +26,9 @@ schedule:
   start: '11:00'
   end: '12:00'
   note: Junior Grapplers 8–12
-priceFrom: 43
+priceFrom: 45
 priceUnit: month
-priceNote: Children £43 a month for one class a week or £58 for two. Tiny Titans £35 a month. Family discounts on multi-class memberships.
+priceNote: Children £45 a month for one class a week or £60 for two.
 freeTrial: true
 send: 'unknown'
 venue:
@@ -41,11 +41,13 @@ website: https://www.watfordgjj.co.uk/bullyproof/
 bookingUrl: https://www.watfordgjj.co.uk/10-day-free-trial/
 phone: 0203 633 1333
 source: provider website (BullySafe, timetable and pricing pages)
-verified: '2026-10-07'
+verified: '2026-12-23'
+lastChanged: '2026-12-23'
+checkEvery: 30
 claimed: false
 draft: false
 ---
 
 Watford Gracie Jiu-Jitsu Academy teaches its **Gracie BullySafe** programme to children in three age groups: **Tiny Titans (ages 3+)**, **Little Grapplers (5–7)** and **Junior Grapplers (8–12)**. The academy says children learn verbal assertiveness and non-violent, leverage-based techniques, with no punching or kicking.
 
-Children's classes run on **Monday, Wednesday and Friday after school and at weekends**. Membership is **£43 a month for one class a week or £58 for two**, and Tiny Titans is £35 a month. You can start with a **10-day free trial**, with a uniform provided.
+Children's classes run on **Monday, Wednesday and Friday after school and at weekends**. Membership is **£45 a month for one class a week or £60 for two**. You can start with a **10-day free trial**, with a uniform provided.

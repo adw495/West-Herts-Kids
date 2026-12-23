@@ -132,4 +132,17 @@ const posts = defineCollection({
   }),
 });
 
-export const collections = { listings, posts };
+// Extra guide text for one town x activity page (file name: <town>--<category>.md), shown on /towns/<town>/<category>/.
+// Used instead of a separate guide when both would compete for the same search.
+const combos = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/combos' }),
+  schema: z.object({
+    town: z.enum(TOWN_KEYS),
+    category: z.enum(CATEGORY_KEYS),
+    updated: z.coerce.date(),
+    answer: z.string().max(400),
+    faq: z.array(z.object({ q: z.string(), a: z.string().max(600) })).default([]),
+  }),
+});
+
+export const collections = { listings, posts, combos };

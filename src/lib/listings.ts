@@ -362,7 +362,7 @@ export function relatedGuides(posts: Post[], opts: { town?: TownKey; cat?: Categ
 
 // Event structured data for a guide's dated events (see `events` in the posts schema).
 // Dates without a time are all-day; times are UK local, so add the right offset (BST until 25 Oct 2026, then GMT).
-function ukDateTime(v: string) {
+export function ukDateTime(v: string) {
   if (!/T/.test(v)) return v;
   const d = new Date(`${v}:00Z`);
   // BST runs from the last Sunday in March to the last Sunday in October (01:00 UTC).

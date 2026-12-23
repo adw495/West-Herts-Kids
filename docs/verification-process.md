@@ -66,3 +66,11 @@ the lead to `docs/verification-queue.md`.
 - The PR description = a short report: changes (with source links), hidden listings and why, new
   listings, anything needing the owner's eyes, and link-watch findings.
 - Never merge. The owner approves with one click.
+
+## Half-term page and merged guides
+
+- `/whats-on/half-term/` is filled from `src/data/half-term-guides.ts` (one entry per half term, keyed by the id in
+  `src/data/term-dates.ts`). In the 8 weeks before a half term, re-check every camp and event there against its own page,
+  move camps out of `waiting` once they publish dates, and update `checked`. Never make a separate dated half-term guide.
+- `src/content/combos/<town>--<category>.md` holds guide text shown on a town × activity page. Use it instead of a
+  separate guide when both would compete for the same searches (first case: Watford martial arts, Dec 2026).

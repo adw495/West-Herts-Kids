@@ -1,12 +1,14 @@
 ---
+import { getCollection, render } from 'astro:content';
 import { SITE } from '../../../site.config';
+import HalfTermLink from '../../../components/HalfTermLink.astro';
 // Town x category landing pages, e.g. /towns/rickmansworth/swimming/. Only generated with enough listings.
 import Base from '../../../layouts/Base.astro';
 import ListingCard from '../../../components/ListingCard.astro';
 import CategoryIcon from '../../../components/CategoryIcon.astro';
 import Glance from '../../../components/Glance.astro';
 import RelatedGuides from '../../../components/RelatedGuides.astro';
-import { lc, getPosts, primaryGuide, getListings, byTown, byCategory, MIN_FOR_COMBO_PAGE, MIN_TO_INDEX_COMBO, nearbyInCategory, ageSpan, breadcrumbLd, itemListLd, glance, type Listing } from '../../../lib/listings';
+import { lc, formatDate, getPosts, primaryGuide, getListings, byTown, byCategory, MIN_FOR_COMBO_PAGE, MIN_TO_INDEX_COMBO, nearbyInCategory, ageSpan, breadcrumbLd, itemListLd, glance, type Listing } from '../../../lib/listings';
 import { TOWNS, CATEGORIES, type TownKey, type CategoryKey } from '../../../data/taxonomy';
 
 export async function getStaticPaths() {
@@ -33,7 +35,13 @@ const g = glance(items);
 const title = `${c.search} for kids in ${t.name}${items.length >= 3 ? `: ${items.length} compared` : ''}`;
 const description = [`Compare ${items.length} options for ${c.q} in ${t.name}`, `ages from ${g.youngest}`, g.priceFrom ? `prices from ${g.priceFrom}` : '', g.trials ? `${g.trials} with free trials` : ''].filter(Boolean).join(', ') + '. Checked against each provider’s own website.';
 // The best-matching guide (same town AND activity), linked near the top so readers and Google find it.
-const topGuide = primaryGuide(await getPosts(), cat, town);
+// Some pages carry their own guide text (src/content/combos/), so no separate guide competes with them in search.
+const combos = await getCollection('combos');
+const combo = combos.find((x) => x.data.town === town && x.data.category === cat);
+const Guide = combo ? (await render(combo)).Content : null;
+// Other towns point to the page that holds the full guide for this activity.
+const mainCombo = combo ? undefined : combos.find((x) => x.data.category === cat);
+const topGuide = combo || mainCombo ? undefined : primaryGuide(await getPosts(), cat, town);
 const nearbyTowns = [...new Set(nearby.flatMap((l) => l.data.towns.filter((x) => x !== town)))].slice(0, 3).map((x) => TOWNS[x].name);
 ---
 <Base title={title} description={description} jsonLd={jsonLd} ogImage={`/og/category-${cat}.png`} noindex={items.length < MIN_TO_INDEX_COMBO}>
@@ -46,6 +54,10 @@ const nearbyTowns = [...new Set(nearby.flatMap((l) => l.data.towns.filter((x) =>
         <h1>{c.search} for kids in <em>{t.name}</em></h1>
         <p class="lead">{c.blurb} Here are {items.length} options in and around {t.name}{ageSpan(items) === 'all ages' ? '' : ` (${ageSpan(items)})`}.</p>
         {topGuide && <p class="guide-callout">Our guide: <a href={`/whats-on/${topGuide.id}/`}>{topGuide.data.title}</a></p>}
+        {mainCombo && <p class="guide-callout">Our guide: <a href={`/towns/${mainCombo.data.town}/${cat}/`}>{c.search} in {TOWNS[mainCombo.data.town].name}, compared</a></p>}
+        {combo && <p class="answer-box" role="note">{combo.data.answer}</p>}
+        {combo && <p class="small muted" style="margin-top:12px">Updated {formatDate(combo.data.updated)}. <a href="#guide">Read the full guide</a></p>}
+        {cat === 'holiday-camps' && <HalfTermLink />}
       </div>
     </header>
     <h2 class="sr-only">Listings</h2>
@@ -57,7 +69,8 @@ const nearbyTowns = [...new Set(nearby.flatMap((l) => l.data.towns.filter((x) =>
         <div class="cards" style="margin-top:20px">{nearby.map((l, i) => <ListingCard listing={l} index={i} />)}</div>
       </section>
     )}
-    <Glance items={items} q={c.q} place={t.name} />
+    {Guide && <section class="prose" id="guide" style="margin-top:56px"><Guide /></section>}
+    <Glance items={items} q={c.q} place={t.name} qa={combo && combo.data.faq.length ? combo.data.faq : undefined} />
     <RelatedGuides town={town} cat={cat} heading={`Guides: ${lc(c.name)} and more in ${t.name}`} n={4} />
     <p class="muted" style="margin:32px 0 96px">Also see all <a href={`/category/${cat}/`}>{lc(c.name)} across West Herts</a>, or <a href={`/towns/${town}/`}>everything in {t.name}</a>.</p>
   </div>

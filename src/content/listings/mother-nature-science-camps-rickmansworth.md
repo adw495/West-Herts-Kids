@@ -1,6 +1,6 @@
 ---
 name: Mother Nature Science Camps (Merchant Taylors' Prep, Rickmansworth)
-summary: Hands-on science holiday camps for 5–11s at Merchant Taylors' Prep School, Moor Park, 9am–3.30pm. February half term and Easter 2027 weeks, £110 a day or £345 a week.
+summary: Hands-on science holiday camps for 5–11s at Merchant Taylors' Prep School, Moor Park, 9am–3.30pm. February half term and Easter 2027 weeks, from £100 a day or £345 a week.
 categories: [holiday-camps, stem-coding]
 towns: [rickmansworth]
 ageMin: 5

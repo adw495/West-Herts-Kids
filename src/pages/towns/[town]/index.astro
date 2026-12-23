@@ -1,4 +1,5 @@
 ---
+import HalfTermLink from '../../../components/HalfTermLink.astro';
 import Base from '../../../layouts/Base.astro';
 import ListingCard from '../../../components/ListingCard.astro';
 import Filters from '../../../components/Filters.astro';
@@ -40,6 +41,7 @@ const catLinks = (Object.keys(CATEGORIES) as CategoryKey[]).filter((c) => byCate
       <p class="lead">{t.blurb}</p>
       <p class="intro">{intro}</p>
       {daysOut && <p class="guide-callout"><a href={`/whats-on/${daysOut.id}/`}>Days out and things to do in {t.name}: our guide →</a></p>}
+      <HalfTermLink />
     </header>
     {catLinks.length > 0 && <nav class="pills" aria-label="By activity">{catLinks.map((c) => <a class="chip" href={`/towns/${town}/${c}/`}>{CATEGORIES[c].name}</a>)}</nav>}
     <Filters hideTown />

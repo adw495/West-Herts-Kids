@@ -1,0 +1,11 @@
+---
+// One-line link to the next half term's page. Shows only when that half term has its camps and events filled in
+// (src/data/half-term-guides.ts) and hasn't finished yet at build time.
+import { HOLIDAYS } from '../data/term-dates';
+import { HALF_TERM_GUIDES } from '../data/half-term-guides';
+const today = new Date().toISOString().slice(0, 10);
+const next = HOLIDAYS.find((h) => h.id.includes('half-term') && h.end >= today);
+const show = next && next.id in HALF_TERM_GUIDES;
+const day = (iso: string, o: Intl.DateTimeFormatOptions) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', { timeZone: 'UTC', ...o });
+---
+{show && next && <p class="guide-callout"><a href="/whats-on/half-term/">{next.name} {next.start.slice(0, 4)} in Watford: camps, shows and days out</a> ({day(next.start, { day: 'numeric' })}–{day(next.end, { day: 'numeric', month: 'long' })})</p>}
