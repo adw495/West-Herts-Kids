@@ -10,8 +10,6 @@ categories: [holiday-camps]
 related: [rickmansworth-gymnastics-club, rise-studios-rickmansworth, art-k-croxley-green, watford-gymnastics-club, we-make-footballers-watford, xtra-time-watford]
 ---
 
-> **October half term 2026 has finished.** For the next holiday, see [Christmas 2026 holiday camps](/whats-on/holiday-camps-watford/) (21 December to 1 January) and [our Christmas 2026 guide](/whats-on/christmas-2026-west-herts/).
-
 Hertfordshire schools break up for **October half term on Friday 23 October**, and most children are off from **Monday 26 to Friday 30 October 2026**. (Check your own school's calendar, as academies and independent schools can differ.)
 
 Here's what's running locally that week. We'll add dates as providers publish them.

@@ -10,8 +10,6 @@ categories: [days-out, outdoor-nature]
 related: [warner-bros-studio-tour-london]
 ---
 
-> **Halloween and half term 2026 have finished.** Next up: [Christmas 2026 events, Santa and pantos](/whats-on/christmas-2026-west-herts/) and [Christmas holiday camps](/whats-on/holiday-camps-watford/).
-
 Hertfordshire's October half term runs from **Monday 26 to Friday 30 October 2026**, with Halloween falling on the Saturday straight after. Below are the trails, shows, pumpkin patches and one-off family events we've confirmed for 2026 on the organisers' own websites. Looking for childcare-style camps instead? See [our half-term holiday camps guide](/whats-on/october-half-term-2026-holiday-camps/).
 
 ## Trails and trick or treat

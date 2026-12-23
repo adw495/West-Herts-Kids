@@ -8,7 +8,7 @@ import CompareTable from '../../components/CompareTable.astro';
 import RelatedGuides from '../../components/RelatedGuides.astro';
 import { render } from 'astro:content';
 import { getPosts, getListings, formatDate, faqLd, breadcrumbLd, eventsLd, type Post } from '../../lib/listings';
-import { nextHoliday } from '../../data/term-dates';
+import { nextHoliday, HOLIDAYS, SEASONAL_GUIDES } from '../../data/term-dates';
 import { SITE } from '../../site.config';
 
 export async function getStaticPaths() {
@@ -41,6 +41,15 @@ const crumbsLd = breadcrumbLd([['Home', '/'], ['What’s on', '/whats-on/'], [po
 const ld = [article, ...(faq.length ? [faqLd(faq)] : []), crumbsLd, ...eventsLd(post, `${SITE.url}/og/guide-${post.id}.png`)];
 // "More guides": same activity first, then same town. Not on weekly round-ups.
 const isWeekly = /^\d{4}-\d{2}-\d{2}-whats-on$/.test(post.id);
+// Seasonal guides and old round-ups keep getting visits after the event. Once it's over (at build time), say so at the
+// top and point to what's next, so nobody plans around a date that has passed.
+const today = new Date().toISOString().slice(0, 10);
+const EVENT_ENDS: Record<string, string> = { 'halloween-half-term-2026-watford': '2026-11-01', 'bonfire-night-fireworks-2026-watford': '2026-11-08' };
+const seasonOf = HOLIDAYS.find((h) => (SEASONAL_GUIDES[h.id] ?? []).some((g) => g.href === post.id));
+const endedOn = EVENT_ENDS[post.id] ?? seasonOf?.end;
+const isPastSeason = Boolean(endedOn && endedOn < today);
+const isPastWeekly = isWeekly && latestWeekly?.id !== post.id;
+const nextBreak = HOLIDAYS.find((h) => h.end >= today);
 ---
 <Base title={seoTitle ?? post.data.title} description={post.data.description} jsonLd={ld} canonical={canonical} ogImage={`/og/guide-${post.id}.png`}>
   <div class="container">
@@ -49,7 +58,13 @@ const isWeekly = /^\d{4}-\d{2}-\d{2}-whats-on$/.test(post.id);
       <p class="kicker" style="margin-top:0">{typeLabel[post.data.type]} · By {SITE.name} · {post.data.updated ? <>Updated <time datetime={post.data.updated.toISOString().slice(0, 10)}>{formatDate(post.data.updated)}</time></> : <time datetime={post.data.date.toISOString().slice(0, 10)}>{formatDate(post.data.date)}</time>}</p>
       <h1 style="max-width:18em">{post.data.title}</h1>
       <p class="lead" style="margin-top:16px">{post.data.description}</p>
-      {answer && <p class="answer-box" role="note">{answer}</p>}
+      {isPastSeason && (
+        <p class="notice" role="note" style="margin-top:20px"><strong>This guide is for dates that have now passed.</strong> We keep it up so you can see what usually runs. Planning ahead? {nextBreak?.id.includes('half-term') ? <a href="/whats-on/half-term/">See what’s on next half term</a> : <a href="/whats-on/school-holiday-planner/">See the next school holiday</a>} or <a href="/whats-on/this-weekend/">what’s on this weekend</a>.</p>
+      )}
+      {isPastWeekly && (
+        <p class="notice" role="note" style="margin-top:20px"><strong>This is an older round-up.</strong> For the latest picks, see <a href="/whats-on/this-weekend/">what’s on for kids this weekend</a>.</p>
+      )}
+      {!isPastSeason && answer && <p class="answer-box" role="note">{answer}</p>}
       {!isWeekly && post.data.categories.some((c) => ['holiday-camps', 'days-out', 'play-parties', 'outdoor-nature'].includes(c)) && <HalfTermLink />}
       <aside class="nl-early" aria-label="Newsletter">
         <p><strong>Free weekly email:</strong> what’s on for kids this weekend, plus new guides. No spam, unsubscribe any time.</p>
