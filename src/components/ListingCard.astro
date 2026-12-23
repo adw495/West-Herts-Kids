@@ -21,6 +21,8 @@ const tilt = [-10, 8, -4, 11][index % 4];
   data-season={d.season.join(' ')}
   data-send={d.send}
   data-trial={d.freeTrial ? '1' : '0'}
+  data-lat={d.venue.lat}
+  data-lon={d.venue.lon}
   data-text={`${d.name} ${d.summary} ${d.venue.name ?? ''} ${d.categories.map((c) => CATEGORIES[c].name).join(' ')}`.toLowerCase()}
 >
   <p class="fcard-cat">{featured && <span class="fcard-featured">Featured · </span>}{cats}</p>

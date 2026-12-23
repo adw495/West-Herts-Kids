@@ -34,10 +34,23 @@ const { hideTown = false, hideCategory = false } = Astro.props;
       <option value="term-time">Term time</option>
       <option value="holidays">School holidays</option>
     </select></div>
+  <div class="field"><label for="f-near">Order</label>
+    <select class="select" id="f-near" name="near">
+      <option value="">Our usual order</option>
+      <option value="me">Nearest to me</option>
+      <option value="watford">Nearest to Watford Junction</option>
+      <option value="rickmansworth">Nearest to Rickmansworth station</option>
+      <option value="croxley">Nearest to Croxley station</option>
+    </select></div>
   <label class="check"><input type="checkbox" name="send" /> SEND-friendly</label>
   <label class="check"><input type="checkbox" name="trial" /> Free taster</label>
 </form>
 <p class="result-count" id="count" aria-live="polite"></p>
+<p class="small muted near-note" id="near-note" aria-live="polite" hidden></p>
+<style is:global>
+  .near-note { margin: -16px 0 24px; }
+  .fcard-dist { margin: 8px 0 0; font-size: 14px; font-weight: 600; color: var(--teal); }
+</style>
 
 <script>
   const form = document.getElementById('filters') as HTMLFormElement | null;
@@ -80,8 +93,47 @@ const { hideTown = false, hideCategory = false } = Astro.props;
     if (count) count.textContent = `${shown} ${shown === 1 ? 'activity' : 'activities'}`;
     if (empty) empty.hidden = shown !== 0;
     const params = new URLSearchParams();
-    for (const [k, v] of f.entries()) if (v) params.set(k, String(v));
+    // "Nearest to me" is left out of the address bar, so opening a shared link never asks for anyone's location.
+    for (const [k, v] of f.entries()) if (v && !(k === 'near' && v === 'me')) params.set(k, String(v));
     history.replaceState(null, '', params.toString() ? `?${params}` : location.pathname);
+  }
+
+  // Distance order. The visitor's location is used here, in their own browser, and never sent anywhere.
+  // Station coordinates match those on the listing pages.
+  const PLACES: Record<string, [number, number]> = { watford: [51.6635, -0.3966], rickmansworth: [51.6403, -0.4734], croxley: [51.6470, -0.4413] };
+  const grid = document.getElementById('results');
+  const note = document.getElementById('near-note');
+  const say = (t: string) => { if (note) { note.textContent = t; note.hidden = !t; } };
+  function miles([a, b]: [number, number], c: number, e: number) {
+    const r = Math.PI / 180;
+    const h = Math.sin(((c - a) * r) / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin(((e - b) * r) / 2) ** 2;
+    return 2 * 3958.8 * Math.asin(Math.sqrt(h));
+  }
+  function order(from: [number, number] | null) {
+    const far = (c: HTMLElement) => (from && c.dataset.lat && c.dataset.lon ? miles(from, Number(c.dataset.lat), Number(c.dataset.lon)) : Infinity);
+    const sorted = from ? [...cards].sort((x, y) => { const a = far(x), b = far(y); return a === b ? 0 : a - b; }) : cards;
+    for (const c of sorted) {
+      c.querySelector('.fcard-dist')?.remove();
+      const m = far(c);
+      if (m !== Infinity) {
+        const p = document.createElement('p');
+        p.className = 'fcard-dist';
+        p.textContent = m < 0.5 ? 'Under ½ mile away' : `About ${m.toFixed(1)} miles away`;
+        c.querySelector('.fcard-name')?.after(p);
+      }
+      grid?.append(c);
+    }
+  }
+  const MSG = 'Straight-line distances to the main venue. Clubs that use several venues, or come to you, are at the end.';
+  function near(v: string) {
+    if (v !== 'me') { order(PLACES[v] ?? null); say(PLACES[v] ? MSG : ''); return; }
+    if (!navigator.geolocation) { say('Your browser can’t share a location. Try one of the stations instead.'); return; }
+    say('Finding where you are…');
+    navigator.geolocation.getCurrentPosition(
+      (p) => { order([p.coords.latitude, p.coords.longitude]); say(`${MSG} Your location stays on your device.`); },
+      () => { order(null); say('We couldn’t get your location, so nothing has moved. Try one of the stations instead.'); },
+      { maximumAge: 600000, timeout: 10000 },
+    );
   }
 
   if (form) {
@@ -93,6 +145,10 @@ const { hideTown = false, hideCategory = false } = Astro.props;
       else el.value = v;
     }
     form.addEventListener('input', apply);
+    const nearSel = form.elements.namedItem('near') as HTMLSelectElement | null;
+    nearSel?.addEventListener('change', () => near(nearSel.value));
+    if (nearSel?.value === 'me') nearSel.value = ''; // only ever ask for a location when someone picks it
     apply();
+    if (nearSel?.value) near(nearSel.value);
   }
 </script>
