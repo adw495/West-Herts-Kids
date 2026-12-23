@@ -41,6 +41,6 @@ This is a **passive, low-stress side project**, but the owner approved a phased 
 - Accuracy and growth rules (weekly re-check, self-learning schedule, finding new activities): `docs/verification-process.md`
 - What each re-check changed: `docs/verification-log.md`
 - Side income running total (per tax year): `docs/income-log.md`
-- `npm run check:links` (dead/hijacked links) and `npm run check:due` (listings due a re-check)
+- `npm run check:links` (dead/hijacked links), `npm run check:due` (listings due a re-check) and `npm run check:guides` (guides due a re-check, and prices that don't match our listings)
 - Social preview images (`/og/*.png`) for guides, towns and activities are drawn at build time (`src/pages/og/[name].png.ts`, `src/lib/og.ts`), so new guides get one automatically.
 - Guides can carry a `faq:` list in front matter (answers only from facts already in the guide); it renders as "Questions parents ask" with FAQPage markup.

@@ -4,6 +4,7 @@ description: "Lakes, sailing, canal boat trips, nature reserves, a local museum,
 answer: "Rickmansworth Aquadrome has two lakes, two play areas, a café and free parking. Free Three Rivers Museum: Wednesday to Friday 2–4pm, Saturday 10am–2pm. Boat trips from Batchworth Lock: £6 adults, £3 under-16s, £15 family (phone ahead)."
 date: 2026-10-07
 updated: 2026-12-23
+checked: 2026-10-07
 type: guide
 towns: [rickmansworth, croxley-green, chorleywood]
 categories: [days-out, outdoor-nature, swimming, martial-arts]

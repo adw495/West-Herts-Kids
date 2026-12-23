@@ -4,6 +4,7 @@ description: "Soft play, trampolines, climbing, ninja courses, bowling, pools, c
 answer: "Flip Out Watford has 13 attractions for one entry price. Rock Up has climbing walls for ages 4+, and Parents Paradise in Bushey has soft play for up to 12s (book ahead). Toddlers: Ninja Toddlers £6.95 (ages 1–4). Cinema: Vue Watford from £8.99."
 date: 2026-10-03
 updated: 2026-12-23
+checked: 2026-10-07
 type: guide
 towns: [watford, rickmansworth, croxley-green, abbots-langley, bushey, south-oxhey]
 categories: [play-parties, days-out, swimming, gymnastics-trampolining]

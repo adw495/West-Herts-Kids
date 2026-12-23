@@ -5,6 +5,7 @@ description: "Leavesden Country Park, the pirate-themed play area at Primrose Hi
 answer: "Leavesden Country Park has a play area, café, toilets and Sunday junior parkrun (9am, ages 4–14). Manor House Grounds has a zip wire and tube slide. Primrose Hill in Kings Langley has a pirate-themed toddler unit. Parish car parks are free for 3 hours."
 date: 2026-10-23
 updated: 2026-12-23
+checked: 2026-10-23
 type: guide
 towns: [abbots-langley, kings-langley]
 categories: [days-out, outdoor-nature]

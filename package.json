@@ -11,7 +11,8 @@
     "collect:osm": "node scripts/collect-osm.mjs",
     "new:listing": "node scripts/new-listing.mjs",
     "check:links": "node scripts/check-links.mjs",
-    "check:due": "node scripts/due-report.mjs"
+    "check:due": "node scripts/due-report.mjs",
+    "check:guides": "node scripts/guide-check.mjs"
   },
   "engines": {
     "node": ">=22.12.0"
