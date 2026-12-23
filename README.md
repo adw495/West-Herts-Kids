@@ -37,7 +37,7 @@ We host on Cloudflare Pages rather than Vercel. Vercel's free Hobby plan is for 
 2. In Cloudflare, go to **Workers & Pages → Create → Pages → Connect to Git** and pick the repo.
 3. Build settings: framework **Astro**, build command `npm run build`, output directory `dist`.
 4. Add the custom domain `westhertskids.co.uk` and redirect `.com` and `www` to it.
-5. Turn on **Cloudflare Web Analytics**, which is free and cookie-free. That's why the privacy page says there are no tracking cookies.
+5. Turn on **Cloudflare Web Analytics**, which is free and cookie-free. Choose "Enable with JS Snippet installation" (see `docs/visitor-counting.md`). That's why the privacy page says there are no tracking cookies.
 
 ## 3. Day-to-day
 
