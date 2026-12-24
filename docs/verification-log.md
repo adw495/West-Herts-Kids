@@ -5,6 +5,9 @@ the schedule can learn which providers change often. Format: date · listing · 
 
 | Date | Listing | Change | Source |
 | --- | --- | --- | --- |
+| 2026-12-24 | dynamic-badminton-bushey-chorleywood | New, requested by the club on 28 Nov through our form (request found late in the forwarding inbox). Times, venues and prices from its junior sessions page; ages 7–18 from the request | https://www.dynamicbadminton.co.uk/junior-sessions |
+| 2026-12-24 | activ8-pilates-mum-baby-bushey | New, requested on 17 Dec: Wednesday postnatal classes with babies 0–1, £12 or £15.50 a week | https://www.activ8pilates.com/postnatal-classes |
+| 2026-12-24 | progressive-watford-holiday-camps | New, requested on 27 Oct. Its request gave 15–19 Feb, Chater Junior School, 8.30am–5.30pm and £25 a day, but no dates or prices were on its own pages, so they're left out until confirmed | https://progressive-uk.co.uk/location/watford/ |
 | 2026-12-24 | south-oxhey-leisure-centre, william-penn-leisure-centre | No change (swimming guide check): family swim £3.35 junior / £5.70 adult / under-5s free; lessons £37.29 a month. Family swim times shown on 24 Dec look like the Christmas holiday timetable, so the term-time times in the listings weren't re-checked | https://www.everyoneactive.com/centre/south-oxhey-leisure-centre/ |
 | 2026-12-24 | watford-leisure-centre-central, watford-leisure-centre-woodside | No change: family swim £4.60 / £7.60; lessons £48.96 a month. Both run Stage 1 skills crash courses in school holidays (Woodside's next from 28 Dec), now in the swimming guide | https://www.everyoneactive.com/centre/watford-leisure-centre-woodside/ |
 | 2026-12-24 | watford-swim-school | Lessons-prices page no longer shows "£37 after 3.30pm and at weekends"; removed from the swimming guide. £35 one-to-one, from £20 two-to-one, £17 Parent & Baby, £16 four-to-one and crash courses £122.50 / £185 unchanged | https://watfordswimschool.com/lessons-prices/ |
