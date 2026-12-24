@@ -48,6 +48,7 @@ Weekly log from the Thursday growth review. We look, learn and adapt formats; we
 2. Same guide: corrected Odds Farm SEN dates and Dobbies start date, removed Willows prices not shown for 2026, and replaced the expired panto "£20 until October" line with the current flat £25.
 
 **Did it work?** (filled in by the review 3–4 weeks later): Christmas guide position and CTR on 3 Nov baseline: 28 clicks, 435 impressions, CTR 6.4%, position 6.5 (28 days to 31 Oct).
+- **Checked 24 Dec 2026** (Search Console, 28 days to about 23 Dec): 153 clicks, 4,112 impressions, CTR 3.7%, position 7.3. **Verdict: worked for reach, but mostly season.** Clicks rose more than fivefold and the guide is now our biggest page by far, but the peak of Christmas searching would have lifted it anyway; CTR fell as it began showing for broader "santa grotto" searches, and position held at about 7. The table can't be credited on its own, but the format fits what people searched (grotto names, dates, prices), so keep it for future seasonal guides.
 
 ## 5 November 2026 (pushed 10 November)
 
@@ -75,6 +76,7 @@ Weekly log from the Thursday growth review. We look, learn and adapt formats; we
 3. Xtra Time line in the guide corrected to the venues its own page names (Fullerians in summer, Willow Tree Primary in October half term) and Friday Fun Day price £16.
 
 **Did it work?** (filled in by the review 3–4 weeks later): baseline for /whats-on/holiday-camps-watford/ before the change: 12 clicks, 270 impressions, position 14.5 (Search Console, 28 days to 7 Nov).
+- **Checked 24 Dec 2026** (28 days to about 23 Dec): 28 clicks, 332 impressions, CTR 8.4%, position 12.1. **Verdict: worked.** Clicks more than doubled on modestly higher impressions, CTR roughly doubled (about 4.4% to 8.4%) and position improved by about 2.4 places. A dated title plus a section for the next holiday is the clearest win we can measure so far; the 12 Nov HAPpy update on the same page is included in this result.
 
 ## 12 November 2026
 
@@ -230,3 +232,34 @@ Weekly log from the Thursday growth review. We look, learn and adapt formats; we
 1. None on the site this week. A February half term 2027 guide (15–19 Feb) is planned for early January, once local camps and shows publish dates; building it now would give a thin page. Nothing from this review has been merged since 10 Nov.
 
 **Did it work?** (filled in by the review 3–4 weeks later): Search Console still isn't reachable from this task (ninth week). The 29 Oct and 5 Nov actions (live on main) are old enough to judge but need Search Console; still open. The 12 Nov and 19 Nov actions are old enough but not live (not merged), so they can't be judged.
+
+## 24 December 2026
+
+Real UK Google results (google.co.uk, en-GB, not personalised), from the Windows Chrome. Ten searches, no CAPTCHA.
+
+| Search | Top domains (in order) | Us |
+|---|---|---|
+| half term activities watford | watford.gov.uk (activities for children), dayoutwiththekids, tripadvisor, harlequinwatford, facebook group | not in first 9 |
+| february half term watford kids (seasonal) | xtratime (Feb half term ideas), thegrove, watfordtoday (Feb half term 2027), **westhertskids /category/holiday-camps/**, fieldjm.herts.sch.uk | **4th** (holiday camps category, not /whats-on/half-term/) |
+| christmas events watford 2026 | watfordtowncentre (lights switch-on 2026), watford-fc-events, boombattlebar, watfordcolosseum, watfordpalacetheatre (panto) | not in first 9 |
+| what's on watford this weekend kids | eventbrite, dayoutwiththekids, hertscommunitynews (this week), facebook group, watford.gov.uk | not in first 9 |
+| kids party venues watford | dayoutwiththekids, flipout, tastybean, tagvenue, instagram | not in first 9 |
+| holiday camps watford | barracudas, xtratime, lets-play, junioradventuresgroup, watfordfccsetrust | not in first 8 |
+| toddler groups watford | theplaymap, happity, hertsfamilycentres, parentsparadise, hartbeeps | not in first 9 |
+| soft play watford | parentsparadise, dayoutwiththekids, rock-up, flipout, busheygroveleisurecentre | not in first 7 |
+| things to do with kids watford (monthly) | dayoutwiththekids, tripadvisor, flipout, watford.gov.uk, thegrove | not in first 9 |
+| hertfordshire term dates 2026/27 (monthly) | hertfordshire.gov.uk, primarytimes, herts.ac.uk, galleyhill.herts.sch.uk, parentglow | not in first 9 |
+
+Also checked "rickmansworth school term dates" (our biggest quick-win query, 176 impressions at position 8.3 in Search Console): the school's own pages, rickmansworthpark, hertfordshire.gov.uk, termsync and school-term-dates.co.uk; we're not in the first 8 of today's results.
+
+**Movement since 23 Dec baselines:** February half term holds 4th, but Google now shows our holiday camps category rather than the homepage; /whats-on/half-term/ had only 2 impressions in 28 days because its February 2027 content went live on 23 Dec, after Google's last crawl. hertscommunitynews.co.uk ("events and activities this week") and tastybean.co.uk are new in tracked top 5s. For holiday camps, providers' own pages (Barracudas, Xtra Time, Let's Play) have pushed out last week's jotform and eequ.
+
+**Watford Today:** published "Watford February Half Term 2027: 15-19 Feb, Shows From £14" on 15 December, two months ahead, and it ranks 3rd for "february half term watford kids". Format: dated title with a starting price, a one-paragraph answer, an overview list, sections by weekend/week/Sunday after, "Last checked" date and a sources list. It also has New Year's Eve, ice rinks and the Pancake Race (9 Feb) up already. It still leaves out holiday camps, and covers only Watford town (no Rickmansworth, Bushey or South Oxhey). Our /whats-on/half-term/ already covers camps and Watersmeet films, which it doesn't.
+
+**Formats:** dated titles with a price ("from £14", "from £28") lead the seasonal results; providers' own camp pages beat directories for "holiday camps watford".
+
+**Actions taken:**
+1. Hertfordshire term dates guide: new "West Herts College term dates 2026/27" section and FAQ answer from the college's own calendar (checked 24 Dec), because about 100 impressions in 28 days on our two term-date pages come from "west herts term dates" and "westherts term dates" searches that our pages didn't answer. The secondary schools guide links to it. Also corrected "nine" to "ten" local secondaries.
+2. Search Console: requested indexing for /whats-on/half-term/ (last crawled before its February update), the holiday camps guide (last crawled 20 Dec, before the February and Easter update) and the printable 2026/27 calendar (crawled, not indexed).
+
+**Did it work?** (filled in by the review 3–4 weeks later): baselines, Search Console 28 days to about 23 Dec: Herts term dates guide 0 clicks, 1,184 impressions, position 18.3; secondary schools guide 1 click, 1,812 impressions, CTR 0.1%, position 9.2; /whats-on/half-term/ 0 clicks, 2 impressions; holiday camps guide 28 clicks, 332 impressions, CTR 8.4%, position 12.1. Note the ten single-school term-date pages went live on 23 Dec and will pull school-name searches away from the secondary guide, so judge the two term-date guides on "west herts" and county-wide searches, not totals. The 12 Nov to 17 Dec actions only went live on 20 Dec, so judge them from mid-January.

@@ -4,7 +4,7 @@ seoTitle: "auto:next-holiday"
 answer: "auto:next-holiday"
 description: "Every Hertfordshire school holiday for 2026/27 and 2027/28 at a glance, which local secondaries differ, a printable calendar and a free phone calendar."
 date: 2026-10-07
-updated: 2026-12-23
+updated: 2026-12-24
 type: guide
 towns: [rickmansworth, croxley-green, chorleywood, watford, abbots-langley, kings-langley, bushey, south-oxhey]
 categories: [holiday-camps]
@@ -22,6 +22,8 @@ faq:
     a: "The council's summer holiday runs from Friday 23 July to Tuesday 31 August 2027, so the last day of the summer term is Thursday 22 July 2027. May half term is Monday 31 May to Friday 4 June 2027."
   - q: "Do all Hertfordshire schools use these term dates?"
     a: "No. Community and voluntary-controlled schools must use them, adding 5 INSET days and 1 occasional day chosen by each school. Academies, free, voluntary-aided and foundation schools don't have to follow them, so check your own school's calendar."
+  - q: "When are West Herts College's term dates for 2026/27?"
+    a: "West Herts College's calendar has the spring term from Monday 4 January to Thursday 25 March 2027, with half term on 15 to 19 February. The summer term starts on Monday 12 April 2027, with half term on 31 May to 4 June, and Further Education ends on Friday 25 June 2027."
 ---
 
 ## 2026/27 school holidays at a glance
@@ -87,8 +89,19 @@ The council publishes the first day of each autumn term and the dates of every h
 
 - **INSET days are set by each school.** Community and voluntary-controlled schools must follow the dates above, plus 5 INSET (staff training) days and 1 occasional day, which each school chooses. That means your child may start a term later, or finish earlier, than the table shows.
 - **Academies, free, voluntary-aided and foundation schools can set their own dates.** The council says they don't have to follow its term dates. Independent schools set their own dates too. If your child is at a secondary school such as one of the Watford Grammar Schools, or at any academy or independent school, go by the school's own calendar rather than this table.
-- **Local secondaries compared:** we've checked nine Watford, Rickmansworth and Three Rivers secondary schools against their own sites. See [which local schools differ from the county dates](/whats-on/secondary-school-term-dates-watford-rickmansworth/), including INSET days and summer end dates.
+- **Local secondaries compared:** we've checked ten Watford, Rickmansworth, Three Rivers, Bushey and Kings Langley secondary schools against their own sites. See [which local schools differ from the county dates](/whats-on/secondary-school-term-dates-watford-rickmansworth/), including INSET days and summer end dates.
 - The safest check is your school's website or newsletter, especially before booking a holiday camp or a trip.
+
+## West Herts College term dates 2026/27
+
+Looking for the college rather than a school? West Herts College sets its own dates, so they don't match the county's exactly. From its [college calendar](https://www.westherts.ac.uk/students/college-calendar), checked on 24 December 2026:
+
+| Term | Starts | Half term | Ends |
+|---|---|---|---|
+| Spring 2027 | Monday 4 January 2027 | Monday 15 – Friday 19 February 2027 | Thursday 25 March 2027 |
+| Summer 2027 | Monday 12 April 2027 | Monday 31 May – Friday 4 June 2027 | Further Education: Friday 25 June 2027 |
+
+Higher Education finishes earlier, on Friday 21 May 2027, and some Further Education courses end in early or mid June. The calendar gives the exact date for each.
 
 ## What's on each holiday
 

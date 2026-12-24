@@ -4,7 +4,7 @@ seoTitle: "Secondary school term dates: Watford & Rickmansworth"
 description: "Ten local secondaries side by side: February half term, Easter, INSET days and last days for 2027, with a page for each school and 2027/28 dates where they’re out."
 answer: "February half term 2027 is 15 to 19 February at nine of the ten local secondaries we checked. Parmiter's is also closed on Monday 22 February. Five schools finish for summer on Friday 16 July 2027: Rickmansworth School, Watford Boys, Watford Girls, Parmiter's and Queens'."
 date: 2026-10-17
-updated: 2026-12-23
+updated: 2026-12-24
 type: guide
 towns: [watford, rickmansworth, croxley-green, chorleywood, bushey, kings-langley]
 categories: []
@@ -66,6 +66,7 @@ Watford Grammar School for Girls has a 2027/28 PDF on [its term dates page](http
 ## Planning the holidays
 
 - See every county holiday at a glance, and add them to your phone, in our [Hertfordshire term dates guide](/whats-on/herts-school-term-dates-2026-27/).
+- Looking for West Herts College? Its 2026/27 term dates are in [the same guide](/whats-on/herts-school-term-dates-2026-27/#west-herts-college-term-dates-202627).
 - Compare [holiday camps](/whats-on/holiday-camps-watford/), or see [what's on in half term](/whats-on/half-term/).
 - Our [school holiday planner](/whats-on/school-holiday-planner/) lists rainy-day ideas and free days out for each break.
 
