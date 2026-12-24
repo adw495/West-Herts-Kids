@@ -1,10 +1,10 @@
 ---
 title: "Kids' swimming lessons in Watford & Rickmansworth: 10 compared (2026)"
-seoTitle: "Swimming lessons Watford & Rickmansworth: 10 compared"
-description: "Leisure centres from £37.29 a month, swim schools from £143 a term, baby classes and crash courses: 10 options around Watford and Rickmansworth, checked October 2026."
+seoTitle: "Swimming lessons & family swims Watford & Rickmansworth"
+description: "Lessons from £37.29 a month, swim schools from £143 a term, baby classes, crash courses and family swims from £3.35: Watford and Rickmansworth pools compared, checked December 2026."
 answer: "Cheapest regular lessons: William Penn and South Oxhey leisure centres at £37.29 a month. Smallest groups: Watford Swim School (one-to-one from £35 per 30 minutes). Holiday crash courses: Watford Swim School and Active Swim. SEN lessons: Active Swim."
 date: 2026-09-24
-updated: 2026-10-17
+updated: 2026-12-24
 type: guide
 towns: [watford, rickmansworth, croxley-green, chorleywood, south-oxhey, bushey]
 categories: [swimming]
@@ -18,6 +18,8 @@ faq:
     a: "Water Babies in Bushey teaches from newborn. Watford Swim School takes babies from 4 months, Active Swim and SwimFitz from 6 months, and Swim4Life runs a Saturday Parent + Toddler class from age one. The leisure centres' Adult & Child lessons are another option."
   - q: "Are there swimming crash courses in the school holidays?"
     a: "Yes. Watford Swim School runs five-day holiday crash courses of 30 minutes a day: £122.50 two-to-one or £185 one-to-one. Active Swim School also runs holiday crash courses, so ask it for the next dates."
+  - q: "How much is family swimming in Watford and Rickmansworth?"
+    a: "At William Penn (Rickmansworth) and South Oxhey a family swim costs £3.35 for juniors and £5.70 for adults, and under-5s swim free. At Watford Central and Woodside it's £4.60 for juniors and £7.60 for adults. Swim times change in the school holidays, so check the centre's timetable before you go."
   - q: "Is there free swimming for children in Watford and Three Rivers?"
     a: "In the summer holidays, yes. In 2026 Watford Borough Council and Three Rivers District Council both ran free swims for residents aged 19 and under from 27 July to 27 August at Woodside, Watford Central, William Penn and South Oxhey."
 ---
@@ -39,7 +41,7 @@ Waiting lists for children's swimming lessons can be long, so it's worth knowing
 | [Water Babies](/activities/water-babies-bushey-meadow-wood/) | Meadow Wood School, Bushey | Newborn to pre-school | See website | Parent and baby |
 | [SwimFitz](/activities/swimfitz-home-swimming-lessons/) | Your own pool | From 6 months | By arrangement | 1:1, 2:1, small group |
 
-Leisure centre lessons are billed monthly by Direct Debit on a 50-week course; swim schools mostly follow school terms. Checked October 2026.
+Leisure centre lessons are billed monthly by Direct Debit on a 50-week course, and joining fees apply; swim schools mostly follow school terms. Prices checked on the providers' own websites on 24 December 2026.
 
 ## Leisure centre lessons (Everyone Active)
 
@@ -48,11 +50,24 @@ All four leisure centres run Everyone Active's children's programme, starting wi
 - **[William Penn](/activities/william-penn-leisure-centre/)** (Mill End, Rickmansworth) and **[South Oxhey](/activities/south-oxhey-leisure-centre/)** are the cheapest at **£37.29 a month**.
 - **[Watford Central](/activities/watford-leisure-centre-central/)** and **[Woodside](/activities/watford-leisure-centre-woodside/)** (Garston) cost **£48.96 a month**. Both have two pools.
 
+## Family swims: which pool, and what it costs
+
+Not after lessons, just a splash? These are the public pools with family swim sessions. Prices are per person for a family or public swim, from Everyone Active's centre pages.
+
+| Pool | Where | Pools | Junior | Adult | Under 5s |
+|---|---|---|---|---|---|
+| [William Penn Leisure Centre](/activities/william-penn-leisure-centre/) | Mill End, Rickmansworth | Swimming pool | £3.35 | £5.70 | Free |
+| [South Oxhey Leisure Centre](/activities/south-oxhey-leisure-centre/) | South Oxhey | 25m four-lane pool and a teaching pool | £3.35 | £5.70 | Free |
+| [Watford Leisure Centre Central](/activities/watford-leisure-centre-central/) | Central Watford | Two pools | £4.60 | £7.60 | Check when you book |
+| [Watford Leisure Centre Woodside](/activities/watford-leisure-centre-woodside/) | Garston | Two pools | £4.60 | £7.60 | Check when you book |
+
+Each centre's page on this site lists its usual weekly family swim times, including sessions with an inflatable. **Times change in the school holidays**, so check the centre's timetable on the Everyone Active website or app before you go.
+
 ## Swim schools in Watford
 
 - **[Aqua Swim School](/activities/aqua-swim-school-watford/)** has taught in Watford since 1990, at Watford Grammar School for Girls. Beginners start from 3½, lessons run Monday to Friday from 4.15pm and on Saturday mornings, and it costs **£143 for an 11-week term**. Parents wait outside rather than poolside.
 - **[Swim4Life](/activities/swim4life-watford/)** is a family-run school with small classes from age one: a **Saturday Parent + Toddler class** at Watford Grammar School for Girls (11.30am), stages 1–7 after school at Cassio Metro Leisure Centre on Wednesdays and Thursdays, and one-to-one and two-to-one lessons on Tuesdays.
-- **[Watford Swim School](/activities/watford-swim-school/)** teaches in a small private pool at Stud Green, Garston, with parents poolside. A 30-minute lesson is **£35 one-to-one** (£37 after 3.30pm and at weekends), **from £20 two-to-one**, and **£17 for Parent & Baby**. Its £16 four-to-one lessons run at Abbot's Hill School in Hemel Hempstead.
+- **[Watford Swim School](/activities/watford-swim-school/)** teaches in a small private pool at Stud Green, Garston, with parents poolside. A 30-minute lesson is **£35 one-to-one**, **from £20 two-to-one**, and **£17 for Parent & Baby**. Its £16 four-to-one lessons run at Abbot's Hill School in Hemel Hempstead.
 
 ## Swimming lessons in Rickmansworth and Croxley Green
 
@@ -70,6 +85,7 @@ All four leisure centres run Everyone Active's children's programme, starting wi
 
 - **[Watford Swim School](/activities/watford-swim-school/):** five consecutive days, 30 minutes a day. **£122.50** two-to-one or **£185** one-to-one per child.
 - **[Active Swim School](/activities/active-swim-school-rickmansworth/):** holiday crash courses at Rickmansworth School. Ask for the next dates.
+- **[Watford Woodside](/activities/watford-leisure-centre-woodside/)** and **[Watford Central](/activities/watford-leisure-centre-central/)** run **Stage 1 skills crash courses** in the school holidays, normally over four or five days. The price per day is shown when you book.
 - In the summer holidays, Watford and Three Rivers councils have run **free swims for under-19s** at the leisure centres (27 July to 27 August in 2026). See the [Watford](https://www.watford.gov.uk/news/article/1031/free-gym-and-swim-returns-to-watford-this-summer) and [Three Rivers](https://www.threerivers.gov.uk/services/leisure-parks-culture/sport/sport-children-and-young-people/free-swim-under-19) pages.
 
 ## One-to-one lessons at home

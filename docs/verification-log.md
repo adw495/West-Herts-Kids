@@ -5,6 +5,10 @@ the schedule can learn which providers change often. Format: date · listing · 
 
 | Date | Listing | Change | Source |
 | --- | --- | --- | --- |
+| 2026-12-24 | south-oxhey-leisure-centre, william-penn-leisure-centre | No change (swimming guide check): family swim £3.35 junior / £5.70 adult / under-5s free; lessons £37.29 a month. Family swim times shown on 24 Dec look like the Christmas holiday timetable, so the term-time times in the listings weren't re-checked | https://www.everyoneactive.com/centre/south-oxhey-leisure-centre/ |
+| 2026-12-24 | watford-leisure-centre-central, watford-leisure-centre-woodside | No change: family swim £4.60 / £7.60; lessons £48.96 a month. Both run Stage 1 skills crash courses in school holidays (Woodside's next from 28 Dec), now in the swimming guide | https://www.everyoneactive.com/centre/watford-leisure-centre-woodside/ |
+| 2026-12-24 | watford-swim-school | Lessons-prices page no longer shows "£37 after 3.30pm and at weekends"; removed from the swimming guide. £35 one-to-one, from £20 two-to-one, £17 Parent & Baby, £16 four-to-one and crash courses £122.50 / £185 unchanged | https://watfordswimschool.com/lessons-prices/ |
+| 2026-12-24 | aqua-swim-school-watford | No change: £143 for an 11-week term, Monday–Friday from 4.15pm | https://theaquaswimschool.co.uk/ |
 | 2026-12-23 | langleybury-childrens-farm | Closed for the winter: last open day of 2026 was Sat 24 Oct; no 2027 dates yet; £6.25 per person unchanged (read in Chrome) | https://www.langleyburychildrensfarm.org.uk/ |
 | 2026-12-23 | barracudas-bushey | New (added in the holiday camps PR): Easter and summer camps 4–14 at St Margaret's School, from £47.40 a day | https://www.barracudas.co.uk/camps/bushey |
 | 2026-12-23 | fizzbug-holiday-club-south-oxhey | New: holiday club 4–11, 8.30am–5.30pm, from £31.50, every school holiday (read in Chrome) | https://fizzbug.co.uk/locations/south-oxhey-leisure-centre/ |
