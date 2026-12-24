@@ -3,6 +3,8 @@
 // Data and sources: src/data/schools.ts. Independent guide, not a school website, and the page says so.
 import Base from '../../layouts/Base.astro';
 import HalfTermLink from '../../components/HalfTermLink.astro';
+import WeekendLink from '../../components/WeekendLink.astro';
+import CalendarButtons from '../../components/CalendarButtons.astro';
 import NewsletterForm from '../../components/NewsletterForm.astro';
 import { SCHOOLS, breaksOf, fmtDay, fmtShort, type School, type Break } from '../../data/schools';
 import { HOLIDAYS } from '../../data/term-dates';
@@ -57,6 +59,11 @@ const ld = [breadcrumbLd([['Home', '/'], ['Secondary school term dates', '/whats
       <h1 style="max-width:18em">{s.name} <em>term dates</em> {years}</h1>
       <p class="answer-box" role="note">{answer}</p>
       <p class="small muted" style="margin-top:12px">West Herts Kids is an independent local guide, not the school’s website. We took them from <a href={y0.source} rel="noopener">{s.short}</a>. Schools sometimes change INSET days, so check with the school before you book anything.</p>
+      <section class="cal-box" aria-labelledby="cal-title">
+        <h2 id="cal-title">Put these holidays in your phone</h2>
+        <p>Every holiday and INSET day on this page, in your calendar. Subscribe once and it updates itself when the school publishes new dates and we add them.</p>
+        <CalendarButtons path={`/calendar/schools/${s.slug}.ics`} />
+      </section>
       <HalfTermLink />
 
       {s.years.map((y) => (
@@ -102,6 +109,7 @@ const ld = [breadcrumbLd([['Home', '/'], ['Secondary school term dates', '/whats
           <li><a href="/whats-on/half-term/">What’s on in half term</a></li>
           <li><a href="/whats-on/school-holiday-planner/">School holiday planner</a></li>
         </ul>
+        <WeekendLink />
         <aside class="nl-early" aria-label="Newsletter">
           <p><strong>Free weekly email:</strong> what’s on for kids this weekend, plus new guides. No spam, unsubscribe any time.</p>
           <NewsletterForm source="article-top" compact />
@@ -124,4 +132,7 @@ const ld = [breadcrumbLd([['Home', '/'], ['Secondary school term dates', '/whats
   .st-note { display: block; font-size: 14px; color: var(--ink-3); }
   .st .gone { color: var(--ink-3); }
   .st .gone th { font-weight: 500; }
+  .cal-box { margin-top: 28px; padding: 20px 22px; border: 1.5px solid var(--ink); border-radius: 12px; max-width: 760px; }
+  .cal-box h2 { margin: 0; font-size: 1.25rem; }
+  .cal-box p { margin: 8px 0 0; }
 </style>
