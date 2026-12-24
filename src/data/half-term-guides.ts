@@ -33,6 +33,7 @@ export const HALF_TERM_GUIDES: Record<string, HalfTermGuide> = {
     ],
     campsNote: 'These camps run in many school holidays but hadn’t published February dates when we last checked (14 to 23 December 2026). We add dates as they appear.',
     waiting: [
+      { name: 'Progressive Watford', href: '/activities/progressive-watford-holiday-camps/' },
       { name: 'Let’s Play, Watford Woodside', href: '/activities/lets-play-watford-woodside/' },
       { name: 'Watford FC Trust football camps', href: '/activities/watford-fc-cse-trust-football-camps/' },
       { name: 'We Make Footballers', href: '/activities/we-make-footballers-watford/' },
@@ -44,6 +45,7 @@ export const HALF_TERM_GUIDES: Record<string, HalfTermGuide> = {
       {
         heading: 'The weekend before: 13 and 14 February',
         events: [
+          { name: 'Chitty Chitty Bang Bang', url: 'https://watfordpalacetheatre.co.uk/events/chitty-chitty-bang-bang/', when: 'Saturday 13 February, 2.30pm and 7.30pm. Also Tuesday 9 to Friday 12 February, 7.30pm.', where: 'Watford Palace Theatre, 20 Clarendon Road, WD17 1JZ', cost: '£24 to £28', good: 'Family musical from Abbots Langley Gilbert & Sullivan Society, with two teams of young performers. For all ages.', ld: [{ start: '2027-02-13T14:30', ...PALACE, price: 24 }, { start: '2027-02-13T19:30', ...PALACE, price: 24 }] },
           { name: 'Mega Fun Weekend', url: 'https://www.tickettailor.com/events/megafundays/2459880', when: 'Sunday 14 February, 10.30am to 4.30pm. Saturday 13 February is sold out.', where: 'Watford Woodside Leisure Centre, WD25 7HH', cost: 'Early bird £10.99 a person, all activities included', good: 'Inflatables and games for ages 2 to 11. Toddler tickets cover the toddler section only, and it’s stay and play, so grown-ups supervise.', ld: [{ start: '2027-02-14T10:30', end: '2027-02-14T16:30', venue: 'Watford Woodside Leisure Centre', street: 'Horseshoe Lane', town: 'Watford', postcode: 'WD25 7HH', price: 10.99 }] },
           { name: 'Film: Forgotten Island (U)', url: 'https://www.watersmeet.co.uk/forgotten-island', when: 'Sunday 14 February, 11am and 3pm', where: 'Watersmeet, High Street, Rickmansworth, WD3 1EH', cost: '£3.50 children, £4.50 adults', good: 'Animated adventure, 109 minutes.', ld: [{ start: '2027-02-14T11:00', ...WATERSMEET, price: 3.5 }, { start: '2027-02-14T15:00', ...WATERSMEET, price: 3.5 }] },
         ],
