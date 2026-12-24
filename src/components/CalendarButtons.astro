@@ -1,0 +1,11 @@
+---
+// "Add to your phone" buttons for a subscribable .ics calendar. `path` is the site path, e.g. /calendar/herts-school-holidays.ics
+interface Props { path: string; label?: string }
+const { path, label = 'Add to iPhone or Mac calendar' } = Astro.props;
+const webcal = `webcal://westhertskids.co.uk${path}`;
+---
+<p class="btn-row" style="margin-top:14px">
+  <a class="btn" href={webcal}>{label}</a>
+  <a class="btn ghost" href={`https://calendar.google.com/calendar/r?cid=${webcal}`} rel="noopener" target="_blank">Add to Google Calendar</a>
+  <a class="btn link" href={path}>Download (.ics)</a>
+</p>
