@@ -34,7 +34,8 @@ venue:
   address: Watford
 website: https://theaquaswimschool.co.uk/
 source: provider website
-verified: '2026-09-25'
+verified: '2026-12-28'
+checkEvery: 135
 claimed: false
 visit:
   parking: 'School car park: enter off Vicarage Road, not Lady''s Close, and follow the one-way system'

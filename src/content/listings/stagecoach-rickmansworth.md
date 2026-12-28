@@ -14,13 +14,17 @@ season:
 - holidays
 schedule:
 - day: fri
-  note: At Little Green School, Croxley Green
+  start: '16:00'
+  end: '19:30'
+  note: At Little Green School, Croxley Green. Early Stages (4–6) 4–5.30pm; Main Stages (6–18) 4.30–7.30pm
 venue:
   name: Little Green School
-  address: Croxley Green
+  address: Lincoln Drive, Croxley Green
+  postcode: WD3 3NJ
 website: https://www.stagecoach.co.uk/rickmansworth
 source: provider website
-verified: '2026-09-25'
+verified: '2026-12-28'
+checkEvery: 135
 claimed: false
 ---
 

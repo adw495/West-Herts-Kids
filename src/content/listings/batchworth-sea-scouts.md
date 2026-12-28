@@ -19,7 +19,9 @@ venue:
   lon: -0.4688
 website: https://www.batchworth.org/
 source: provider website; OpenStreetMap
-verified: '2026-09-25'
+verified: '2026-12-28'
+checkEvery: 30
+lastChanged: '2026-12-28'
 claimed: false
 schedule:
 - day: tue
@@ -40,16 +42,16 @@ schedule:
   note: Beavers (Seals), ages 6–8, term time
 - day: sat
   start: '10:30'
-  end: '13:30'
+  end: '13:00'
   note: Scouts (Endeavour Troop), ages 10–14
 - day: sat
   start: '14:00'
   end: '17:00'
   note: Scouts (Discovery Troop), ages 10–14
 visit:
-  visitLength: Beavers 1 hour 15 minutes; Cubs 1 hour 30 minutes; Scouts 3 hours
+  visitLength: Beavers 1 hour 15 minutes; Cubs 1 hour 30 minutes; Scouts 2½ hours (Endeavour) or 3 hours (Discovery)
   notes: Off Batchworth roundabout, down the lane from Riverside Drive towards the household waste centre. There is a waiting list
-  source: https://www.batchworth.org/contact/; https://www.batchworth.org/beavers/ (checked 15 Oct 2026)
+  source: https://www.batchworth.org/contact/; https://www.batchworth.org/beavers/; https://www.batchworth.org/scouts/ (checked 28 Dec 2026)
 ---
 
 Batchworth Sea Scouts is part of The Scout Association, with active **Beavers, Cubs, Scouts and Explorers** sections for ages **6 to 18**.

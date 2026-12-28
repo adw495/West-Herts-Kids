@@ -27,7 +27,8 @@ schedule:
 website: https://www.hartbeeps.com/rickmansworth-northwood-chorleywood-croxley
 instagram: hartbeeps_with_vikki
 source: provider website
-verified: '2026-09-25'
+verified: '2026-12-28'
+checkEvery: 135
 claimed: false
 ---
 
