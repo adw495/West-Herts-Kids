@@ -1,21 +1,22 @@
 ---
 title: "SEND-friendly activities for kids in Watford & West Herts (2026)"
 description: "Inclusive sport, swimming, sailing, relaxed theatre and holiday clubs for children with SEND around Watford, Rickmansworth and Abbots Langley, checked against organisers' own details."
-answer: "Weekly SEND swimming: Sea Lion Swimming Club, Saturdays 3:45–4:45pm at Watford Leisure Centre Central (£45 a year, free trial). Free: Dolphina Gymnastics SEND stay and play, last Tuesday monthly, 12–1pm (booking essential). Next Relaxed Tour at Warner Bros. Studio Tour: 5 December 2026."
+answer: "Weekly SEND swimming: Sea Lion Swimming Club, Saturdays 4:45–5:45pm at Watford Leisure Centre Central (£45 a year, free trial). Free: Dolphina Gymnastics SEND stay and play, last Tuesday monthly, 12–1pm (booking essential). Next Relaxed Tour at Warner Bros. Studio Tour: Saturday 6 February 2027."
 date: 2026-09-27
 type: guide
+updated: 2026-12-28
 towns: [watford, rickmansworth, abbots-langley]
 categories: [gymnastics-trampolining, swimming, football-sport, outdoor-nature, holiday-camps, days-out]
 related: [dolphina-gymnastics-watford, watford-gymnastics-club, warner-bros-studio-tour-london]
 faq:
   - q: "Is there SEND swimming in Watford?"
-    a: "Sea Lion Swimming Club has exclusive use of the pool at Watford Leisure Centre Central for disabled swimmers of any age and their families on Saturdays, 3:45pm to 4:45pm. Membership is £45 a year (£90 for a family) with no weekly charge, there's a free trial session, and a hoist is available."
+    a: "Sea Lion Swimming Club has exclusive use of the pool at Watford Leisure Centre Central for disabled swimmers of any age and their families on Saturdays, 4:45pm to 5:45pm. Membership is £45 a year (£90 for a family) with no weekly charge, there's a free trial session, and a hoist is available."
   - q: "Are there SEND gymnastics sessions in Watford?"
     a: "Dolphina Gymnastics Club in Garston runs free SEND stay and play sessions on the last Tuesday of every month, 12pm to 1pm, and booking is essential. Watford Gymnastics Club runs SEND gymnastics classes, which had a waiting list when we checked."
   - q: "Does Watford Palace Theatre have relaxed performances?"
-    a: "Yes. This year's panto, A Christmas Carol, has relaxed performances on Wednesday 9 December and Sunday 13 December at 2:30pm. The lights stay on, loud noises are softened, there's a chill-out space, and there's a free companion ticket for nearly all shows."
+    a: "Yes, for some shows. The lights stay on, loud and sudden noises are turned down, there's a chill-out space with sensory toys and ear defenders, and a visual guide is sent in advance. There's a free companion ticket for nearly all shows. The theatre's access page lists upcoming relaxed performances."
   - q: "When is the next relaxed tour at Warner Bros. Studio Tour London?"
-    a: "The next Relaxed Tour is on Saturday 5 December 2026, from 8am to 10am, with fewer visitors, adjusted lighting and quieter sound. On any day there are two sensory rooms, and one free companion ticket per paying disabled visitor (proof required)."
+    a: "The next Relaxed Tour is on Saturday 6 February 2027, from 8am to 10am, with fewer visitors, adjusted lighting and quieter sound. Later 2027 dates are 16 May, 9 October and 5 December. On any day there are two sensory rooms, and one free companion ticket per paying disabled visitor (proof required)."
   - q: "What are Hertfordshire Short Breaks?"
     a: "A county council scheme of holiday and Saturday clubs for 5 to 19-year-olds with SEND. You don't need a formal diagnosis, as eligibility is based on DLA, PIP or a letter from a GP, SENCo or other professional, and it's up to 40 hours a year at £3.50 an hour. Some Watford Mencap sessions can be paid for with Short Breaks hours."
 ---
@@ -26,14 +27,14 @@ Finding activities where a child with special educational needs or a disability 
 
 - **[Dolphina Gymnastics Club](/activities/dolphina-gymnastics-watford/)**, Garston, Watford: free SEND "stay and play" sessions with soft play and gymnastics equipment, just for children with SEND. The last Tuesday of every month, 12–1pm. Open to members and non-members, but spaces are very limited and booking is essential. [Details](https://dolphinagymnastics.com/index.php/colibri-7543/)
 - **[Watford Gymnastics Club](/activities/watford-gymnastics-club/)**, Watford Business Park: runs SEND gymnastics classes, which had a waiting list when we checked. Contact the club to ask about places. [Details](https://www.watfordgymnastics.co.uk/watford-site)
-- **Sea Lion Swimming Club**, Watford Leisure Centre Central: a volunteer-run club with exclusive use of the pool for disabled swimmers of any age and their families and carers. Saturdays 3:45–4:45pm, all year except Christmas. Membership is £45 a year (£90 for a family) with no weekly charge, and a free trial session is offered. A carer goes in the water with the swimmer, and there's a hoist. [Details](https://www.sealionswimmingclub.org.uk/)
+- **Sea Lion Swimming Club**, Watford Leisure Centre Central: a volunteer-run club with exclusive use of the pool for disabled swimmers of any age and their families and carers. Saturdays 4:45–5:45pm, all year except Christmas. Membership is £45 a year (£90 for a family) with no weekly charge, and a free trial session is offered. A carer goes in the water with the swimmer, and there's a hoist. [Details](https://www.sealionswimmingclub.org.uk/)
 - **Everett Rovers Inclusive Teams**, Dodd Road, Watford: pan-disability football for boys and girls aged 6 to 19, including players with Down's syndrome, autism, ADHD, learning difficulties and physical disabilities. Youth training is on Saturdays, 9–10am. Contact the club before your first session. [Details](https://everettroversfc.co.uk/our-teams/inclusive-teams/)
-- **Colne Valley Special Sailors**, Rickmansworth Aquadrome: a volunteer charity offering sailing in adapted boats for disabled people of all ages, including autistic children and those with sensory difficulties, with a hoist available. The 2026 season ended on 21 October, so it's one to note for spring. Annual membership applies and there's an application form. [Details](https://cvssailors.org.uk/)
+- **Colne Valley Special Sailors**, Rickmansworth Aquadrome: a volunteer charity offering sailing in adapted boats for disabled people of all ages, including autistic children and those with sensory difficulties, with a hoist available. The 2027 season runs from Tuesday 4 May to Wednesday 20 October. Annual membership applies and there's an application form. [Details](https://cvssailors.org.uk/)
 
 ## Theatre and days out
 
-- **Watford Palace Theatre** runs **relaxed performances**: the lights stay on, loud noises and bright lights are softened, and you can move around and come and go. There's a chill-out space, a visual story sent in advance, and a free companion ticket for nearly all shows. This year's panto, *A Christmas Carol*, has relaxed performances on **Wednesday 9 December** and **Sunday 13 December** at 2:30pm. [Access information](https://watfordpalacetheatre.co.uk/about-us/your-visit/access/)
-- **[Warner Bros. Studio Tour London](/activities/warner-bros-studio-tour-london/)**, Leavesden: the next **Relaxed Tour** is on **Saturday 5 December 2026**, with fewer visitors, adjusted lighting and quieter sound from 8am to 10am. On any day there are two sensory rooms, sensory support bags from the Information Desk, a changing room with a hoist, and one free companion ticket per paying disabled visitor (proof required). [Details](https://www.wbstudiotour.co.uk/the-experience/whats-on/relaxed-tours/)
+- **Watford Palace Theatre** runs **relaxed performances**: the lights stay on, loud noises and bright lights are softened, and you can move around and come and go. There's a chill-out space with sensory toys, cushions and ear defenders, a visual guide sent in advance, familiarisation tours, and a free companion ticket for nearly all shows. The access page links to the upcoming relaxed performances. [Access information](https://watfordpalacetheatre.co.uk/about-us/your-visit/access/)
+- **[Warner Bros. Studio Tour London](/activities/warner-bros-studio-tour-london/)**, Leavesden: the next **Relaxed Tour** is on **Saturday 6 February 2027**, with fewer visitors, adjusted lighting and quieter sound from 8am to 10am (doors open 7:30am). Later 2027 dates are 16 May, 9 October and 5 December. On any day there are two sensory rooms, sensory support bags from the Information Desk, a changing room with a hoist, and one free companion ticket per paying disabled visitor (proof required). [Details](https://www.wbstudiotour.co.uk/the-experience/whats-on/relaxed-tours/)
 
 ## Clubs and holiday schemes
 
