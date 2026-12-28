@@ -1,13 +1,36 @@
 # Verification queue
 
-Last worked through: **21 Dec 2026**. Everything below was checked against providers' own websites or official class finders.
+Last worked through: **28 Dec 2026**. Everything below was checked against providers' own websites or official class finders.
 
 ## Flagged
+
+### Needs the owner's eyes (28 Dec 2026)
+| Listing | What's open | Source to check |
+|---|---|---|
+| watford-leisure-centre-central | **Unconfirmed twice in a row:** the children's swim timetable is only inside Everyone Active's booking widget. Centre hours and prices were confirmed on 24 Dec | everyoneactive.com centre page → Swimming Timetable |
+| chorleywood-lawn-tennis-club-juniors | Spring 2027 junior courses not visible (ClubSpark junior filter didn't load) | chorleywoodtennis.com/Coaching |
 
 ### Still flagged (26 Oct 2026)
 | Listing | What's open | Source to check |
 |---|---|---|
 | water-babies-bushey-meadow-wood | **Needs the owner's eyes (unconfirmed three times).** Swimvincibles (4+) text on the pool page is still template copy; whether it runs here is only in the JS class finder, which asks for a child's date of birth (the weekly check won't enter one) | waterbabies.co.uk class finder (Meadow Wood School pool) |
+
+## Done on 28 Dec 2026 (weekly check)
+
+Twelve due listings and two guides re-checked; two new junior parkrun listings. Read in Papa's Windows Chrome where sites block automated checks.
+
+| Listing | Outcome |
+|---|---|
+| batchworth-sea-scouts | **Updated:** Endeavour Troop now ends 1pm |
+| watford-school-of-music | **Updated:** instrument hire £32 a term; venue added |
+| Stagecoach Rickmansworth, Watford Palace Young Company | **Confirmed**, times added |
+| Aqua Swim School, Freestyle Martial Arts, Hartbeeps, Monkey Music, Stagecoach Watford, Watford Miniature Railway | **Confirmed** unchanged |
+| watford-leisure-centre-central, chorleywood-lawn-tennis-club-juniors | **Not refreshed** (see Needs the owner's eyes) |
+| Cassiobury junior parkrun, Leavesden junior parkrun | **Published** (new) |
+
+## New leads (28 Dec 2026)
+
+- **Mini Athletics Watford**: dropped for now. The official class finder (miniathletics.com/find-a-class) lists no Watford or Hertfordshire-west franchise, only third-party listings.
 
 ## New leads (23 Dec 2026)
 
