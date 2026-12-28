@@ -15,9 +15,17 @@ priceUnit: term
 priceNote: £100 per term for each additional sibling
 schedule:
 - day: sat
-  note: Term time
+  start: '09:45'
+  end: '11:30'
+  note: Ages 7–11, term time
+- day: sat
+  start: '11:45'
+  end: '13:30'
+  note: Ages 11–14, term time
 - day: tue
-  note: Term time
+  start: '18:30'
+  end: '20:30'
+  note: Ages 14–18, term time
 venue:
   name: Watford Palace Theatre
   address: Clarendon Road, Watford
@@ -26,7 +34,8 @@ venue:
   lon: -0.39717
 website: https://watfordpalacetheatre.co.uk/take-part/young-company/
 source: provider website
-verified: '2026-09-25'
+verified: '2026-12-28'
+checkEvery: 135
 claimed: false
 photo:
   src: /images/listings/watford-palace-young-company.webp

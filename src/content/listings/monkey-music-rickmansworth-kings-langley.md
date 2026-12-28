@@ -37,7 +37,8 @@ phone: 01753 889481
 email: berkhamsted.rickmansworth@monkeymusic.co.uk
 website: https://www.monkeymusic.co.uk/area/berkhamsted-chesham-hemel-hempstead-kings-langley-rickmansworth
 source: provider website
-verified: '2026-09-25'
+verified: '2026-12-28'
+checkEvery: 135
 claimed: false
 ---
 
