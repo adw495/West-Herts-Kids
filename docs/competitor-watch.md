@@ -155,6 +155,8 @@ Weekly log from the Thursday growth review. We look, learn and adapt formats; we
 
 **Did it work?** (filled in by the review 3–4 weeks later): Search Console hasn't been reachable from this task for five weeks, so the baselines are the latest known figures (28 days to 7 Nov): Christmas guide 42 clicks, position 6.3; holiday camps guide 12 clicks, 270 impressions, position 14.5. The 29 Oct grotto-table action is now old enough to judge but needs Search Console; still open.
 
+**Result (checked 31 Dec 2026, Search Console 28 days to about 29 Dec):** Christmas guide 42 → 158 clicks, 4,106 impressions, CTR 3.8%, position 6.3 → 7.2; holiday camps guide 12 → 29 clicks, 270 → 439 impressions, CTR about 4.4% → 6.6%, position 14 → 18.6. Verdict: no clear change from these actions. They only went live on 20 Dec (merged with PR #38), so most of the rise is the season itself, not the edits.
+
 ## 3 December 2026
 
 | Search | Top domains (in order) | Us |
@@ -182,6 +184,8 @@ Weekly log from the Thursday growth review. We look, learn and adapt formats; we
 2. Holiday camps guide: added Xtra Time's Christmas camp (21–23 Dec, Willow Tree Primary School); HAPpy booking-code wording updated now that "mid to late November" has passed; all Christmas camp dates re-checked on 3 Dec.
 
 **Did it work?** (filled in by the review 3–4 weeks later): Search Console still isn't reachable from this task (seventh week), so the baselines remain the latest known figures (28 days to 7 Nov): Christmas guide 42 clicks, position 6.3; holiday camps guide 12 clicks, 270 impressions, position 14.5. The 29 Oct and 5 Nov actions are old enough to judge but need Search Console; still open.
+
+**Result (checked 31 Dec 2026):** same pages and figures as the 26 Nov entry above. Verdict: no clear change we can put down to the edits. They went live on 20 Dec, five days before Christmas, so the Big Skate section had little time to earn clicks.
 
 ## 10 December 2026
 
@@ -263,3 +267,32 @@ Also checked "rickmansworth school term dates" (our biggest quick-win query, 176
 2. Search Console: requested indexing for /whats-on/half-term/ (last crawled before its February update), the holiday camps guide (last crawled 20 Dec, before the February and Easter update) and the printable 2026/27 calendar (crawled, not indexed).
 
 **Did it work?** (filled in by the review 3–4 weeks later): baselines, Search Console 28 days to about 23 Dec: Herts term dates guide 0 clicks, 1,184 impressions, position 18.3; secondary schools guide 1 click, 1,812 impressions, CTR 0.1%, position 9.2; /whats-on/half-term/ 0 clicks, 2 impressions; holiday camps guide 28 clicks, 332 impressions, CTR 8.4%, position 12.1. Note the ten single-school term-date pages went live on 23 Dec and will pull school-name searches away from the secondary guide, so judge the two term-date guides on "west herts" and county-wide searches, not totals. The 12 Nov to 17 Dec actions only went live on 20 Dec, so judge them from mid-January.
+
+## 31 December 2026
+
+Real UK Google results (google.co.uk, en-GB, not personalised), from the Windows Chrome. Eight searches, no CAPTCHA. The Christmas search is dropped now the season has ended; February half term takes its place.
+
+| Search | Top domains (in order) | Us |
+|---|---|---|
+| half term activities watford | watford.gov.uk, dayoutwiththekids, harlequinwatford, tripadvisor, facebook group | not in first 9 |
+| february half term watford kids (seasonal) | xtratime, **westhertskids /whats-on/half-term/**, watfordbrew (new), thegrove, redkitedays | **2nd** (up from 4th, and now the right page) |
+| what's on watford this weekend kids | eventbrite, dayoutwiththekids, hertscommunitynews, watfordpalacetheatre, whatson4kids (new) | not in first 9 |
+| kids party venues watford | dayoutwiththekids, flipout, tastybean, parentsparadise, instagram | not in first 9 |
+| holiday camps watford | barracudas, xtratime, lets-play, campbeaumont (new), watfordfccsetrust | not in first 8 |
+| toddler groups watford | theplaymap, happity, hertsfamilycentres, hartbeeps, parentsparadise | not in first 9 |
+| soft play watford | parentsparadise, dayoutwiththekids, rock-up, flipout, busheygroveleisurecentre | not in first 8 (Search Console: position 11.8) |
+| things to do in abbots langley (monthly) | dayoutwiththekids, tripadvisor, expedia, picniq, hertscommunitynews | not in first 8 (Search Console: position 17.7) |
+
+**Movement since 24 Dec:** /whats-on/half-term/ went from 2 impressions to 2nd place for "february half term watford kids" after the recrawl request on 24 Dec. Watford Today has dropped out of that top 9, and watfordbrew.co.uk ("February half term in Watford" guide) is new. campbeaumont.co.uk is new in the holiday camps top 5, and whatson4kids.co.uk is new in the this-weekend results. The other top 5s are almost unchanged.
+
+**Watford Today:** a quiet week. Its What's On is now dated listings (New Year's Eve, Big Skate, Cassiobury parkrun on New Year's Day, Watford v QPR). The newest family pages are the Chinese New Year Culture Show (21 Feb, from £15) and the February half term 2027 page, both from 15 Dec, and "Things to do in Watford in January" from 3 Dec. It still has no holiday camps and nothing outside Watford town.
+
+**Formats:** the travel sites that lead "things to do in abbots langley" (Expedia, Tripadvisor) are thin, generic pages, so a plain local title should be able to compete there. Dated pages with a date range in the title still lead the seasonal searches.
+
+**Search Console finding:** /calendar/2027-28/ had 295 impressions at about position 8 but no clicks. It was showing for "herts school holidays 2027", "hertfordshire easter holidays 2027" and "herts feb half term 2027", but those dates belong to the 2026/27 school year, and the "2027/28" title put searchers off. That's the wrong page for the search.
+
+**Actions taken:**
+1. Printable calendars: each title now names the February half term and Easter year ("Herts school holidays 2026/27: February half term & Easter 2027 dates"), and the description and intro give both date ranges from the county dates already in src/data/term-dates.ts. The 2027/28 sheet now has a note pointing anyone after the 2027 dates to the 2026/27 calendar. The school holiday planner and /whats-on/half-term/ now link to the 2026/27 calendar.
+2. Abbots Langley & Kings Langley guide: the title and meta lead with "Things to do in Abbots Langley", which is the search (76 impressions, position 17.7). The out-of-date "(2026)" and "2026 events" wording is gone, and the description now uses only facts already in the guide.
+
+**Did it work?** (filled in by the review 3–4 weeks later): baselines, Search Console 28 days to about 29 Dec: /calendar/2027-28/ 0 clicks, 295 impressions, position 8.1; /calendar/2026-27/ 0 clicks, 164 impressions, position 20.3; Abbots Langley guide 2 clicks, 203 impressions, CTR 1.0%, position 16.0 ("things to do in abbots langley" 0 clicks, 76 impressions, position 17.7); /whats-on/half-term/ (7 days) 1 click, 32 impressions.

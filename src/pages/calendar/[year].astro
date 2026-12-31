@@ -41,8 +41,16 @@ const months = Array.from({ length: 12 }, (_, i) => {
   };
 });
 const day = (x: string, y = false) => new Date(`${x}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', ...(y ? { year: 'numeric' } : {}), timeZone: 'UTC' }).replace(',', '').replace('Sept', 'Sep');
-const title = `Herts school holidays ${label}: printable calendar`;
-const description = `A free one-page calendar of Hertfordshire school holidays and bank holidays for ${label}. Print it for the fridge or save it as a PDF.`;
+// February half term and Easter for a school year, so the title says which calendar year's dates are on the page
+// (searches like "herts easter holidays 2027" were landing on the 2027/28 sheet).
+const short = (x: string) => new Date(`${x}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }).replace('Sept', 'Sep');
+const span = (h?: { start: string; end: string }) => (!h ? '' : h.start.slice(0, 7) === h.end.slice(0, 7) ? `${Number(h.start.slice(8))}–${short(h.end)} ${h.end.slice(0, 4)}` : `${short(h.start)}–${short(h.end)} ${h.end.slice(0, 4)}`);
+const keyHols = (y: number) => ({ feb: HOLIDAYS.find((h) => h.id === `${y + 1}-feb-half-term`), easter: HOLIDAYS.find((h) => h.id === `${y + 1}-easter`) });
+const { feb, easter } = keyHols(from);
+const otherFrom = Number(other.slice(0, 4));
+const otherHols = keyHols(otherFrom);
+const title = `Herts school holidays ${label}: February half term & Easter ${from + 1} dates`;
+const description = `Free printable calendar of Hertfordshire school holidays for ${label} (September ${from} to August ${from + 1}): February half term ${span(feb)}, Easter ${span(easter)}, plus every other holiday and bank holiday.`;
 ---
 <Base title={title} description={description} jsonLd={breadcrumbLd([['Home', '/'], ['Herts term dates', '/whats-on/herts-school-term-dates-2026-27/'], [`Printable calendar ${label}`, `/calendar/${year}/`]])}>
   <div class="container">
@@ -50,7 +58,8 @@ const description = `A free one-page calendar of Hertfordshire school holidays a
     <header class="page-head no-print">
       <p class="plate">One for the fridge</p>
       <h1>Herts school holidays {label}: <em>printable calendar</em></h1>
-      <p class="lead">Every Hertfordshire school holiday and bank holiday on one A4 page. Print it, or choose “Save as PDF” in the print window.</p>
+      <p class="lead">Every Hertfordshire school holiday and bank holiday for September {from} to August {from + 1} on one A4 page. February half term is <strong>{span(feb)}</strong> and the Easter holidays are <strong>{span(easter)}</strong>. Print it, or choose “Save as PDF” in the print window.</p>
+      {otherFrom < from && otherHols.feb && <p class="note no-print">Looking for February half term or Easter {otherFrom + 1}? They’re in the {other.replace('-', '/')} school year: February half term {span(otherHols.feb)}, Easter {span(otherHols.easter)}. <a href={`/calendar/${other}/`}>See the {other.replace('-', '/')} calendar</a>.</p>}
       <div class="btn-row" style="margin-top:20px"><button class="btn" type="button" id="print-btn">Print or save as PDF</button> <a class="btn ghost" href={`/calendar/${other}/`}>{other.replace('-', '/')} calendar</a></div>
     </header>
 
@@ -82,6 +91,7 @@ const description = `A free one-page calendar of Hertfordshire school holidays a
 <script>document.getElementById('print-btn')?.addEventListener('click', () => window.print());</script>
 <style>
   .sheet { margin-top: 36px; padding: 28px; background: #fff; color: #23262A; border: 1.5px solid var(--ink); border-radius: 12px; }
+  .note { margin-top: 14px; padding: 10px 14px; border-left: 4px solid var(--brick); background: var(--brick-soft); border-radius: 6px; }
   .sheet-title { margin: 0; font-family: var(--display); font-weight: 600; font-size: 1.7rem; line-height: 1.15; }
   .sheet-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 4px 24px; font-size: 15px; }
   .key { margin: 14px 0 0; font-size: 14px; display: flex; align-items: center; gap: 8px; }

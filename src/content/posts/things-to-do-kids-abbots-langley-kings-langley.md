@@ -1,10 +1,10 @@
 ---
-title: "Things to do with kids in Abbots Langley & Kings Langley (2026)"
-seoTitle: "Things to do with kids in Abbots Langley & Kings Langley"
-description: "Leavesden Country Park, the pirate-themed play area at Primrose Hill, zip wires, junior parkrun, libraries, the Harry Potter studio tour and 2026 events in Abbots Langley and Kings Langley."
+title: "Things to do with kids in Abbots Langley & Kings Langley"
+seoTitle: "Things to Do in Abbots Langley & Kings Langley With Kids"
+description: "Leavesden Country Park, the pirate play area at Primrose Hill, zip wires, Sunday junior parkrun, libraries and free 3-hour parking in Abbots Langley and Kings Langley."
 answer: "Leavesden Country Park has a play area, café, toilets and Sunday junior parkrun (9am, ages 4–14). Manor House Grounds has a zip wire and tube slide. Primrose Hill in Kings Langley has a pirate-themed toddler unit. Parish car parks are free for 3 hours."
 date: 2026-10-23
-updated: 2026-12-23
+updated: 2026-12-31
 checked: 2026-10-23
 type: guide
 towns: [abbots-langley, kings-langley]
